@@ -1,5 +1,5 @@
 {
- "savedAt": 1797376095758,
+ "savedAt": 1797378683739,
  "layout": {
   "nav": {
    "life": [
@@ -699,7 +699,7 @@
    },
    {
     "title": "Catalyst Layer Design for Improved AEMWE Performance: Lessons Learned from Commercial Materials",
-    "event": "ECS Meeting (invited)",
+    "event": "Electrochemical Society Meeting (invited) · ECS Meeting Abstracts 249, 1758",
     "date": "2026",
     "kind": "Co-authored abstract",
     "link": "",
@@ -722,7 +722,7 @@
     "photo": ""
    },
    {
-    "title": "Improving Cobalt Stability and Activity via Strategic Synthesis of Cobalt-Dilute Bimetallic Thin-Film Electrocatalysts",
+    "title": "Improving Cobalt Stability and Activity via Strategic Synthesis of Cobalt-Dilute Bimetallic Thin-Film Electrocatalysts for Acidic Sustainable Energy Technologies",
     "event": "2025 AIChE Annual Meeting",
     "date": "2025",
     "kind": "Co-authored abstract",
@@ -730,7 +730,7 @@
     "photo": ""
    },
    {
-    "title": "Operando Insights Highlight the Impact of Iron Impurities on Nickel Catalysts for Alcohol Oxidation",
+    "title": "Operando Insights Highlight the Impact of Iron Impurities on the Electrocatalytic Performance of Nickel Catalysts for Alcohol Oxidation",
     "event": "2025 AIChE Annual Meeting",
     "date": "2025",
     "kind": "Co-authored abstract",
@@ -746,7 +746,7 @@
     "photo": ""
    },
    {
-    "title": "Probing the Electrode–Electrolyte Dynamics of Metal Electrocatalysts for Oxygen Reduction",
+    "title": "Probing the Electrode–Electrolyte Dynamics of Metal Electrocatalysts for Oxygen Reduction with Multimodal X-Ray Scattering and Mass Spectrometry Techniques",
     "event": "ECS PRiME 2024",
     "date": "2024",
     "kind": "Co-authored abstract",
@@ -768,21 +768,21 @@
     "org": "",
     "year": "2025 – 2026",
     "kind": "Honor",
-    "link": ""
+    "link": "https://stvp.stanford.edu/emerson-consequential-scholars-program/"
    },
    {
     "title": "OpenMinds Next Gen Leaders Program",
     "org": "",
     "year": "2025 – 2026",
     "kind": "Honor",
-    "link": ""
+    "link": "https://openminds203x.org/apply-for-the-2025-class-of-openminds-nextgen-leaders/"
    },
    {
     "title": "Hydrogen Rising Stars",
     "org": "",
     "year": "Apr 2025",
     "kind": "Honor",
-    "link": ""
+    "link": "https://info.greenpowerglobal.com/hydrogen-rising-stars-form-2025/"
    },
    {
     "title": "Chemical Engineering Service Award",
@@ -803,7 +803,7 @@
     "org": "",
     "year": "May 2024",
     "kind": "Honor",
-    "link": ""
+    "link": "https://alumni.stanford.edu/students/grad/graduate-awards/"
    },
    {
     "title": "Dean's List",
@@ -817,7 +817,7 @@
     "org": "",
     "year": "Nov 2021",
     "kind": "Honor",
-    "link": ""
+    "link": "https://www.fortefoundation.org/"
    },
    {
     "title": "Engineering Science Poster Symposium, Honorable Mention",
@@ -841,6 +841,13 @@
     "link": ""
    },
    {
+    "title": "FWD.us Special Projects Intern",
+    "org": "",
+    "year": "Jan 2021",
+    "kind": "Honor",
+    "link": ""
+   },
+   {
     "title": "Tripods NSF REU",
     "org": "",
     "year": "Jul 2020",
@@ -859,42 +866,42 @@
     "org": "",
     "year": "2024 – Present",
     "kind": "Fellowship",
-    "link": ""
+    "link": "https://vpge.stanford.edu/fellowships-funding/RAISE"
    },
    {
     "title": "Stanford Graduate Fellowship",
     "org": "",
     "year": "2022 – Present",
     "kind": "Fellowship",
-    "link": ""
+    "link": "https://vpge.stanford.edu/fellowships-funding/sgf"
    },
    {
     "title": "GEM Consortium Fellowship",
     "org": "",
     "year": "2022 – Present",
     "kind": "Fellowship",
-    "link": ""
+    "link": "https://www.gemfellowship.org/gem-fellowship-program/"
    },
    {
     "title": "EDGE Fellowship",
     "org": "",
     "year": "2022 – Present",
     "kind": "Fellowship",
-    "link": ""
+    "link": "https://vpge.stanford.edu/fellowships-funding/EDGE"
    },
    {
     "title": "Posse Foundation Scholarship",
     "org": "Full-tuition leadership and merit scholarship",
     "year": "2018 – 2022",
     "kind": "Fellowship",
-    "link": ""
+    "link": "https://www.possefoundation.org/about-posse"
    },
    {
     "title": "DREAM Scholarship",
     "org": "",
     "year": "2018 – 2022",
     "kind": "Fellowship",
-    "link": ""
+    "link": "https://dream-project.org/scholarship/"
    },
    {
     "title": "Darla Ellis Memorial Scholarship",
@@ -922,7 +929,7 @@
     "org": "",
     "year": "Jan 2019",
     "kind": "Fellowship",
-    "link": ""
+    "link": "https://www.applefcu.org/community/applescholarships"
    }
   ],
   "experience": [
@@ -944,8 +951,8 @@
     "text": "",
     "points": [
      "Developed a nuclear supply-chain investment thesis through market and capital-gap analysis, identifying opportunities for syndicated investments under $5M.",
-     "Conducted 40+ expert interviews and reviewed startup pitches, building market projections and an investment opportunity book of expert-referred prospects.",
-     "Built a global market-intelligence platform tracking 1,116 reactor projects, 329 supply-chain entities and 67 investors and financiers."
+     "Conducted 40+ expert interviews and reviewed startup pitches, translating insights into market projections and an investment opportunity book of expert-referred prospects.",
+     "Built a global market-intelligence platform tracking 1,116 reactor projects, 329 supply-chain entities and 67 investors and financiers to support investment screening."
     ]
    },
    {
@@ -956,8 +963,8 @@
     "icon": "key",
     "text": "",
     "points": [
-     "Evaluate early-stage technologies for commercial and investment potential through market, patent and competitive analyses.",
-     "Develop marketing briefs and investor-ready materials with inventors and licensing associates."
+     "Evaluate early-stage technologies for commercial and investment potential through market, patent and competitive analyses that guide licensing and spinout strategy.",
+     "Develop marketing briefs and investor-ready materials with inventors and licensing associates to position Stanford IP for industry and VC engagement."
     ]
    },
    {
@@ -968,9 +975,9 @@
     "icon": "spark",
     "text": "",
     "points": [
-     "Ran a nationwide bottleneck analysis of U.S. nuclear projects, identifying capital, permitting and supply-chain constraints.",
+     "Ran a nationwide bottleneck analysis of nuclear energy projects, identifying the capital, permitting and supply-chain constraints limiting U.S. deployment.",
      "Synthesized 35+ expert interviews to inform Microsoft's energy investment strategy for grid-scale, low-carbon power.",
-     "Designed an implementation plan for nuclear demonstration projects: capital needs, stakeholder pathways and risk-mitigation levers."
+     "Designed an implementation plan for nuclear demonstration projects, mapping capital requirements, stakeholder pathways and risk-mitigation levers to accelerate deployment."
     ]
    },
    {
@@ -981,8 +988,9 @@
     "icon": "mic",
     "text": "",
     "points": [
-     "Interview industry executives, founders and academic experts on hydrogen markets, innovation and commercialization.",
-     "1,000+ listeners per episode from around the world; oversee interview prep, audio editing and marketing."
+     "Lead interviews with industry executives, founders and academic experts on market trends, innovation and commercialization in the hydrogen sector.",
+     "Foster global dialogue in the hydrogen community, with 1,000+ listeners per episode tuning in from around the world.",
+     "Oversee end-to-end production, including interview prep, audio editing and marketing materials."
     ]
    },
    {
@@ -993,8 +1001,8 @@
     "icon": "people",
     "text": "",
     "points": [
-     "Organize workshops, field trips and networking events connecting students, researchers and industry.",
-     "Build relationships with startups and corporate partners in the regional hydrogen ecosystem."
+     "Lead cross-campus engagement by organizing workshops, field trips and networking events that connect students, researchers and industry leaders working on hydrogen technologies.",
+     "Build relationships with startups and corporate partners to strengthen Stanford's ties to the regional hydrogen innovation ecosystem."
     ]
    },
    {
@@ -1006,8 +1014,8 @@
     "text": "",
     "points": [
      "Co-led technical research for an early-stage metal-hydride hydrogen storage startup, including proof-of-concept design and technology landscaping.",
-     "Conducted 100+ stakeholder interviews to inform market fit and commercialization strategy.",
-     "Built the investor pitch and a techno-economic analysis grounded in TRLs and component cost modeling."
+     "Ran 100+ stakeholder interviews with customers, researchers and industry experts alongside teammates to inform market fit, customer segmentation and commercialization strategy.",
+     "Built the investor pitch and a techno-economic analysis (TEA) grounded in technology readiness levels (TRLs) and component cost modeling."
     ]
    },
    {
@@ -1018,8 +1026,9 @@
     "icon": "chart",
     "text": "",
     "points": [
-     "Evaluated quantum computing for pipeline optimization in collaboration with Quantinuum, including field visits to North Dakota wells.",
-     "Assessed electrification technologies for offshore assets in Guyana to cut upstream emissions."
+     "Evaluated emerging quantum computing solutions for pipeline optimization in collaboration with Quantinuum.",
+     "Visited North Dakota oil wells to understand field infrastructure and identify applications for quantum-enhanced optimization.",
+     "Assessed electrification technologies for offshore assets in Guyana to support decarbonization and cut upstream emissions."
     ]
    },
    {
@@ -1030,8 +1039,9 @@
     "icon": "people",
     "text": "",
     "points": [
-     "Coordinated and booked 100+ flights for refugees and asylum seekers, supporting family reunification.",
-     "Designed a new onboarding and training program for incoming interns."
+     "Coordinated and booked 100+ flights for refugees and asylum seekers worldwide, supporting family reunification through donor-funded travel.",
+     "Managed sensitive client and donor data in Salesforce, Jira and Excel, following privacy and security protocols.",
+     "Designed and launched a new onboarding and training program for incoming interns to streamline operations and knowledge transfer."
     ]
    },
    {
@@ -1066,7 +1076,8 @@
     "icon": "leaf",
     "text": "",
     "points": [
-     "Nanomaterials for sustainable energy applications; surface modification of nanocatalysts for SEM imaging.",
+     "Researched nanomaterials for sustainable energy applications.",
+     "Performed surface modifications of nanocatalysts for SEM imaging.",
      "Wrote MATLAB code to monitor catalyst selectivity over time."
     ]
    },
@@ -1078,8 +1089,9 @@
     "icon": "spark",
     "text": "",
     "points": [
-     "Studied N-tolyl pyridinium additives in copper-catalyzed CO₂ reduction to improve selectivity and efficiency.",
-     "Ran 100+ membrane electrode assembly experiments and tested silver-doped copper electrode designs."
+     "Investigated N-tolyl pyridinium additives in copper-catalyzed CO₂ reduction to improve selectivity and efficiency.",
+     "Ran 100+ membrane electrode assembly (MEA) experiments with cyclic voltammetry and chronoamperometry to evaluate kinetics and stability.",
+     "Proposed and tested electrode modifications, including silver-doped copper, to improve catalytic performance."
     ]
    },
    {
@@ -1088,8 +1100,11 @@
     "place": "Virtual",
     "dates": "Aug – Sept 2020",
     "icon": "chart",
-    "text": "Graduate-level probability and Python coursework applied to data-science case studies in finance, engineering and economics.",
-    "points": []
+    "text": "",
+    "points": [
+     "Took graduate-level probability and Python programming courses.",
+     "Explored finance, engineering and economics case studies for data-science applications with program mentors and faculty."
+    ]
    },
    {
     "org": "George Washington University",
@@ -1097,8 +1112,12 @@
     "place": "Washington, D.C.",
     "dates": "May – Aug 2020",
     "icon": "book",
-    "text": "Simulated electrodialysis cells in COMSOL Multiphysics and studied interfacial processes in electrochemical water treatment and resource recovery.",
-    "points": []
+    "text": "",
+    "points": [
+     "Built simulations of electrodialysis cells in COMSOL Multiphysics.",
+     "Studied interfacial processes in electrochemical water treatment and resource recovery.",
+     "Presented research progress at bi-weekly group meetings."
+    ]
    }
   ],
   "outreach": [
@@ -1110,8 +1129,8 @@
     "icon": "people",
     "text": "",
     "points": [
-     "Founded and lead a summer mentorship program pairing undocumented high school seniors with Stanford graduate students for college applications.",
-     "Oversee mentor recruitment, curriculum, marketing, budgeting and operations."
+     "Founded and lead a summer mentorship program connecting undocumented high school seniors with Stanford graduate students to support college applications and access to higher education.",
+     "Oversee program development end to end: mentor recruitment, curriculum design, marketing, budgeting and operations."
     ]
    },
    {
@@ -1122,8 +1141,8 @@
     "icon": "leaf",
     "text": "",
     "points": [
-     "Created comprehensive resource guides for undocumented students.",
-     "Served on the hiring committee for the Student Success Coordinator supporting undocumented students."
+     "Created comprehensive resource sheets for undocumented students.",
+     "Served on the hiring committee for the Student Success Coordinator, a role dedicated to supporting undocumented students."
     ]
    },
    {
@@ -1132,16 +1151,28 @@
     "place": "Stanford, CA",
     "dates": "Mar 2023 – Present",
     "icon": "key",
-    "text": "Organize orientation and year-round events that build connection among residents, and provide emergency support.",
+    "text": "",
+    "points": [
+     "Organize orientation and year-round events that foster connection and inclusion among residents.",
+     "Provide emergency support, uphold residence policies, and handle event planning and documentation."
+    ]
+   },
+   {
+    "org": "Summer Undergraduate Research Fellowship",
+    "role": "Mentor",
+    "place": "Stanford, CA",
+    "dates": "Jun – Sept 2024",
+    "icon": "flask",
+    "text": "Mentored and supervised two summer undergraduate researchers.",
     "points": []
    },
    {
     "org": "Summer Undergraduate Research Fellowship",
-    "role": "Mentor & admissions committee",
+    "role": "Admissions committee",
     "place": "Stanford, CA",
-    "dates": "2023 – 2024",
+    "dates": "May – Jun 2023",
     "icon": "flask",
-    "text": "Mentored two summer undergraduate researchers and read 100+ applications for a program with a ~3% acceptance rate.",
+    "text": "Read 100+ applications for a highly competitive Stanford summer program with a ~3% acceptance rate.",
     "points": []
    },
    {
@@ -1157,51 +1188,57 @@
     "org": "Society of Hispanic Professional Engineers, University of Rochester",
     "role": "President",
     "place": "Rochester, NY",
-    "dates": "2018 – 2022",
+    "dates": "Sept 2018 – May 2022",
     "icon": "people",
-    "text": "Ran weekly professional workshops and fundraised $18,000+ to attend the SHPE National Convention.",
-    "points": []
+    "text": "",
+    "points": [
+     "Ran weekly professional workshops for college students.",
+     "Fundraised $18,000+ to attend the SHPE National Convention."
+    ]
    },
    {
     "org": "UR DREAMers",
     "role": "Vice President",
     "place": "Rochester, NY",
-    "dates": "2018 – 2022",
+    "dates": "Sept 2018 – May 2022",
     "icon": "leaf",
-    "text": "Planned advocacy events and worked with legal aides and advisors to connect students with legal resources.",
-    "points": []
+    "text": "",
+    "points": [
+     "Planned events advocating for undocumented students.",
+     "Worked with legal aides and advisors to connect students facing immigration challenges with legal resources."
+    ]
    }
   ],
   "teaching": [
    {
     "course": "CHEMENG 475 · Electrochemical Wastewater Treatment (TA)",
     "where": "Stanford University",
-    "dates": "Fall 2024"
+    "dates": "Sept – Dec 2024"
    },
    {
     "course": "CHEMENG 432 · Electrochemical Energy Conversion (TA)",
     "where": "Stanford University",
-    "dates": "Fall 2023"
+    "dates": "Sept – Dec 2023"
    },
    {
     "course": "MTH 141 · Calculus I (TA)",
     "where": "University of Rochester",
-    "dates": "Fall 2020"
+    "dates": "Aug – Dec 2020"
    },
    {
-    "course": "Calculus II & III (Tutor)",
+    "course": "MTH 142/143 · Calculus II & III (Tutor)",
     "where": "University of Rochester",
-    "dates": "2019 – 2022"
+    "dates": "Jan 2019 – Dec 2022"
    },
    {
-    "course": "Physics I & II (Tutor)",
+    "course": "PHY 121/122 · Physics I & II (Tutor)",
     "where": "University of Rochester",
-    "dates": "2019 – 2022"
+    "dates": "Jan 2019 – Dec 2022"
    },
    {
-    "course": "Chemistry I & II (Tutor)",
+    "course": "CHM 131/132 · Chemistry I & II (Tutor)",
     "where": "University of Rochester",
-    "dates": "2019 – 2022"
+    "dates": "Jan 2019 – Dec 2022"
    }
   ],
   "affiliations": [
