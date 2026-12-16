@@ -1,5 +1,5 @@
 {
- "savedAt": 1797451437521,
+ "savedAt": 1797451902485,
  "layout": {
   "nav": {
    "life": [
@@ -2563,7 +2563,9 @@
     "moreTitle": "More opportunities",
     "giveTitle": "Resources I’ve built",
     "orgsTitle": "Organizations I support",
-    "orgsIntro": "Organizations I’ve worked with that I think are especially valuable. If you’re able to, consider donating."
+    "orgsIntro": "Organizations I’ve worked with that I think are especially valuable. If you’re able to, consider donating.",
+    "pull": "Education is a fundamental right.",
+    "badges": "First-generation · Low-income · DACA recipient · From Bolivia"
    },
    "publications": {
     "eyebrow": "Publications",
