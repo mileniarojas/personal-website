@@ -1,5 +1,5 @@
 {
- "savedAt": 1797379301176,
+ "savedAt": 1797379507955,
  "layout": {
   "nav": {
    "life": [
@@ -1991,8 +1991,9 @@
     "quote": "",
     "research": "",
     "cta": "",
-    "awards": "",
-    "podcast": ""
+    "awards": "img/me-awards.jpg",
+    "podcast": "img/me-podcast.jpg",
+    "portrait": "img/me-portrait.jpg"
    },
    "phd": {
     "overview": {
