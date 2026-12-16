@@ -1,5 +1,5 @@
 {
- "savedAt": 1797456256800,
+ "savedAt": 1797457163111,
  "layout": {
   "nav": {
    "life": [
@@ -2629,6 +2629,15 @@
     "kind": "Investor pitch · 32 slides",
     "text": "Made the case for solid-state metal hydride hydrogen storage, from the storage gap in green hydrogen and expert interviews to first markets in data-center backup power and green ammonia, plus the business model.",
     "image": "images/deliverables/h2ive.jpg",
+    "file": ""
+   },
+   {
+    "title": "Introduction to Quantum Computing Opportunities at Hess",
+    "client": "Hess Corporation",
+    "date": "Aug 2022",
+    "kind": "Final presentation · 59 slides",
+    "text": "Assessed what quantum computing can and can't yet do for oil and gas operations and optimization, supported a tech pilot with Quantinuum, and recommended next steps.",
+    "image": "images/deliverables/hess.jpg",
     "file": ""
    }
   ]
