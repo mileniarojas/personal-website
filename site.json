@@ -1,5 +1,5 @@
 {
- "savedAt": 1797459147522,
+ "savedAt": 1797459295588,
  "layout": {
   "nav": {
    "life": [
@@ -1055,7 +1055,7 @@
    },
    {
     "org": "Nuclear Team with Microsoft",
-    "role": "Team Lead",
+    "role": "Co-lead",
     "place": "Stanford, CA",
     "dates": "Jun – Nov 2025",
     "icon": "spark",
@@ -1680,7 +1680,8 @@
     "link": "",
     "linkLabel": "",
     "photo": "",
-    "art": "rings"
+    "art": "rings",
+    "site": "https://wealthing.vc/"
    },
    {
     "org": "Beyond Earth Ventures",
@@ -1704,18 +1705,18 @@
    },
    {
     "org": "OpenMinds × Microsoft",
-    "headline": "Led a nuclear deployment study for Microsoft's CTO office",
+    "headline": "Co-led a nuclear deployment study for Microsoft's CTO office",
     "result": "35+ | expert interviews behind the recommendations",
     "start": "2025-06",
     "end": "2025-11",
     "match": "microsoft",
     "kind": "Strategy consulting",
-    "role": "Team Lead, Nuclear Team · OpenMinds consultant",
+    "role": "Co-lead, Nuclear Team · OpenMinds consultant",
     "place": "Stanford, CA",
     "dates": "Jun – Nov 2025",
     "brief": "Why aren't U.S. nuclear projects getting built faster, and where could Microsoft act to speed up clean, firm power?",
     "points": [
-     "Led a student consulting team through the OpenMinds NextGen Leaders program on a project with Microsoft's CTO office.",
+     "Co-led a student consulting team through the OpenMinds NextGen Leaders program on a project with Microsoft's CTO office.",
      "Ran a nationwide bottleneck analysis of U.S. nuclear projects, pinpointing the capital, permitting and supply-chain constraints holding back deployment.",
      "Synthesized 35+ expert interviews into recommendations for Microsoft's energy investment strategy for grid-scale, low-carbon power.",
      "Designed an implementation plan for nuclear demonstration projects, mapping capital needs, stakeholder pathways and risk-mitigation levers."
@@ -1729,7 +1730,8 @@
     "link": "",
     "linkLabel": "",
     "photo": "",
-    "art": "contours"
+    "art": "contours",
+    "site": "https://openminds203x.org/"
    },
    {
     "org": "Stanford Office of Technology Licensing",
@@ -1755,7 +1757,8 @@
     "link": "",
     "linkLabel": "",
     "photo": "",
-    "art": "grid"
+    "art": "grid",
+    "site": "https://otl.stanford.edu/"
    },
    {
     "org": "H2IVE",
@@ -1808,7 +1811,8 @@
     "link": "",
     "linkLabel": "",
     "photo": "",
-    "art": "lattice"
+    "art": "lattice",
+    "site": "https://www.hess.com/"
    }
   ],
   "capabilities": [
@@ -2571,7 +2575,7 @@
     "title": "Team & event leadership",
     "icon": "people",
     "text": "Lead teams and run programs that bring students, researchers and industry together, from small workshops to 200+ person events.",
-    "where": "Stanford Events Coordinator · Microsoft team lead · Hydrogen Club",
+    "where": "Stanford Events Coordinator · Microsoft team co-lead · Hydrogen Club",
     "short": "Lead teams and run 200+ person events."
    },
    {
@@ -2719,7 +2723,7 @@
     "icon": "people",
     "short": "Teams that deliver.",
     "points": [
-     "Led a student consulting team on a Microsoft nuclear study",
+     "Co-led a student consulting team on a Microsoft nuclear study",
      "SHPE chapter president for four years",
      "President of the Stanford Hydrogen Club"
     ]
