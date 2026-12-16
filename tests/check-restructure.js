@@ -23,7 +23,7 @@ const ok = (c, m) => { if (!c) fails.push(m); };
   ok(!(await p.$('#tab-research .lab-row')) && (await p.$$('#tab-research .lab-pub')).length >= 5, 'research shows only the publication list');
   ok(JSON.stringify(await visible('nifeco-rde')) === '["research"]', 'old chapter links open research');
   for (const [h, t] of [['contact', 'contact'], ['impact', 'impact'], ['resources', 'impact'], ['students', 'impact'], ['experience', 'experience'], ['podcast', 'podcast']]) ok(JSON.stringify(await visible(h)) === JSON.stringify([t]), `#${h} -> ${t}`);
-  ok(await p.$('#tab-podcast iframe[src*="open.spotify.com/embed/show/5zJWIeiaqXqe5r1tQQzyUE"]'), 'spotify iframe');
+  ok((await p.$$('#tab-podcast .pe-list li')).length > 0, 'podcast episode list');
   ok(await p.$('#tab-podcast a[href*="open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE"]'), 'spotify button');
   ok(!(await p.$('#tab-experience #honors')), 'no honors on industry');
   const m = await b.newPage({ viewport: { width: 390, height: 844 } });
@@ -31,7 +31,7 @@ const ok = (c, m) => { if (!c) fails.push(m); };
   { await m.goto(BASE + '#resources'); await m.waitForTimeout(400); const [nsw, ncw] = await m.$eval('.links.work-only', e => [e.scrollWidth, e.clientWidth]); ok(nsw <= ncw, `phone menu fits (${nsw}>${ncw})`); }
   { const q = await b.newPage({ viewport: { width: 1280, height: 900 } }); await q.route(/spotify/, r => r.abort()); await q.goto(BASE + '#podcast'); await q.waitForTimeout(500);
     const btn = q.locator('#tab-podcast a[href*="open.spotify.com/show/"]'); ok(await btn.isVisible(), 'spotify button visible when embed blocked');
-    const [by, fy] = await q.evaluate(() => [document.querySelector('#tab-podcast a[href*="open.spotify.com/show/"]').getBoundingClientRect().top, document.querySelector('#tab-podcast .pw-spotify').getBoundingClientRect().top]); ok(by < fy, 'spotify button above player'); await q.close(); }
+    await q.close(); }
   if (process.env.SHOTS) { await p.goto(BASE + '#home'); await p.waitForTimeout(500); await p.screenshot({ path: process.env.SHOTS + '/home.png', fullPage: true }); await p.goto(BASE + '#podcast'); await p.waitForTimeout(1500); await p.screenshot({ path: process.env.SHOTS + '/podcast.png', fullPage: true }); await m.goto(BASE + '#home'); await m.waitForTimeout(400); await m.screenshot({ path: process.env.SHOTS + '/home-phone.png', fullPage: true }); }
   ok(errs.length === 0, 'console errors: ' + errs.join(' | '));
   await b.close();
