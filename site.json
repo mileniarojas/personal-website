@@ -1,5 +1,5 @@
 {
- "savedAt": 1797400956173,
+ "savedAt": 1797449410249,
  "layout": {
   "nav": {
    "life": [
@@ -1218,7 +1218,8 @@
      "Founded and lead a summer mentorship program connecting undocumented high school seniors with Stanford graduate students to support college applications and access to higher education.",
      "Oversee program development end to end: mentor recruitment, curriculum design, marketing, budgeting and operations."
     ],
-    "group": "mentorship"
+    "group": "mentorship",
+    "why": "Undocumented students apply to college with less guidance and fewer funding options. A mentor who has been through it makes the process less lonely and more possible."
    },
    {
     "org": "Associated Students of Stanford University",
@@ -1231,63 +1232,8 @@
      "Created comprehensive resource sheets for undocumented students.",
      "Served on the hiring committee for the Student Success Coordinator, a role dedicated to supporting undocumented students."
     ],
-    "group": "advocacy"
-   },
-   {
-    "org": "Graduate Life Office",
-    "role": "Community Associate",
-    "place": "Stanford, CA",
-    "dates": "Mar 2023 – Present",
-    "icon": "key",
-    "text": "",
-    "points": [
-     "Organize orientation and year-round events that foster connection and inclusion among residents.",
-     "Provide emergency support, uphold residence policies, and handle event planning and documentation."
-    ],
-    "group": "mentorship"
-   },
-   {
-    "org": "Summer Undergraduate Research Fellowship",
-    "role": "Mentor",
-    "place": "Stanford, CA",
-    "dates": "Jun – Sept 2024",
-    "icon": "flask",
-    "text": "Mentored and supervised two summer undergraduate researchers.",
-    "points": [],
-    "group": "mentorship"
-   },
-   {
-    "org": "Summer Undergraduate Research Fellowship",
-    "role": "Admissions committee",
-    "place": "Stanford, CA",
-    "dates": "May – Jun 2023",
-    "icon": "flask",
-    "text": "Read 100+ applications for a highly competitive Stanford summer program with a ~3% acceptance rate.",
-    "points": [],
-    "group": "mentorship"
-   },
-   {
-    "org": "Stanford School of Engineering",
-    "role": "Graduate Recruiter",
-    "place": "",
-    "dates": "Mar 2023 – Nov 2024",
-    "icon": "spark",
-    "text": "Recruited prospective graduate students at conferences including SHPE and AIChE.",
-    "points": [],
-    "group": "mentorship"
-   },
-   {
-    "org": "Society of Hispanic Professional Engineers, University of Rochester",
-    "role": "President",
-    "place": "Rochester, NY",
-    "dates": "Sept 2018 – May 2022",
-    "icon": "people",
-    "text": "",
-    "points": [
-     "Ran weekly professional workshops for college students.",
-     "Fundraised $18,000+ to attend the SHPE National Convention."
-    ],
-    "group": "advocacy"
+    "group": "advocacy",
+    "why": "Undocumented students at Stanford needed clear, centralized information and a staff member dedicated to their success."
    },
    {
     "org": "UR DREAMers",
@@ -1300,7 +1246,69 @@
      "Planned events advocating for undocumented students.",
      "Worked with legal aides and advisors to connect students facing immigration challenges with legal resources."
     ],
-    "group": "advocacy"
+    "group": "advocacy",
+    "why": "Undocumented students often face legal and financial uncertainty on their own. A visible community and a path to legal help make that load lighter."
+   },
+   {
+    "org": "Society of Hispanic Professional Engineers, University of Rochester",
+    "role": "President",
+    "place": "Rochester, NY",
+    "dates": "Sept 2018 – May 2022",
+    "icon": "people",
+    "text": "",
+    "points": [
+     "Ran weekly professional workshops for college students.",
+     "Fundraised $18,000+ to attend the SHPE National Convention."
+    ],
+    "group": "advocacy",
+    "why": "National conventions and professional workshops are where internships and mentors are found, and cost shouldn’t keep students out."
+   },
+   {
+    "org": "Stanford School of Engineering",
+    "role": "Graduate Recruiter",
+    "place": "",
+    "dates": "Mar 2023 – Nov 2024",
+    "icon": "spark",
+    "text": "Recruited prospective graduate students at conferences including SHPE and AIChE.",
+    "points": [],
+    "group": "mentorship",
+    "why": "Many students from underrepresented backgrounds don’t see a place like Stanford as an option until someone shows them it is."
+   },
+   {
+    "org": "Summer Undergraduate Research Fellowship",
+    "role": "Admissions committee",
+    "place": "Stanford, CA",
+    "dates": "May – Jun 2023",
+    "icon": "flask",
+    "text": "Read 100+ applications for a highly competitive Stanford summer program with a ~3% acceptance rate.",
+    "points": [],
+    "group": "mentorship",
+    "why": "A careful, fair read gives students from every background a real chance at a competitive program."
+   },
+   {
+    "org": "Summer Undergraduate Research Fellowship",
+    "role": "Mentor",
+    "place": "Stanford, CA",
+    "dates": "Jun – Sept 2024",
+    "icon": "flask",
+    "text": "Mentored and supervised two summer undergraduate researchers.",
+    "points": [],
+    "group": "mentorship",
+    "why": "Hands-on research early in college is one of the strongest paths into graduate school."
+   },
+   {
+    "org": "Graduate Life Office",
+    "role": "Community Associate",
+    "place": "Stanford, CA",
+    "dates": "Mar 2023 – Present",
+    "icon": "key",
+    "text": "",
+    "points": [
+     "Organize orientation and year-round events that foster connection and inclusion among residents.",
+     "Provide emergency support, uphold residence policies, and handle event planning and documentation."
+    ],
+    "group": "mentorship",
+    "why": "Graduate school can be isolating, especially far from home. Community events and a reliable person to turn to help people feel they belong."
    }
   ],
   "teaching": [
@@ -1903,8 +1911,9 @@
     "kind": "College access",
     "title": "Posse Foundation",
     "audience": "First-gen, Low-income",
-    "text": "Full-tuition leadership scholarships through partner colleges. I was a Posse Scholar at the University of Rochester.",
-    "link": "https://www.possefoundation.org/"
+    "text": "Full-tuition leadership scholarships through partner colleges, nominated through your high school or community organization.",
+    "link": "https://www.possefoundation.org/",
+    "mine": "yes"
    },
    {
     "kind": "College access",
@@ -1928,18 +1937,77 @@
     "link": "https://www.pdsoros.org/"
    },
    {
-    "kind": "Fellowships",
-    "title": "Graduate STEM fellowships I've held",
-    "audience": "First-gen, Low-income",
-    "text": "GEM Consortium, EDGE, the Stanford Graduate Fellowship and RAISE. Citizenship and eligibility rules differ by program, so read each one carefully.",
-    "link": ""
-   },
-   {
     "kind": "Guides & support",
     "title": "Immigrants Rising resource library",
     "audience": "Undocumented",
     "text": "Guides on legal terms, in-state tuition and financial aid policies, and mental health support for undocumented students.",
     "link": "https://immigrantsrising.org/resources/"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "Hispanic Scholarship Fund",
+    "audience": "First-gen, Low-income, Undocumented",
+    "text": "Scholarships and support services for students of Hispanic heritage. DACA recipients can apply. Check current eligibility.",
+    "link": "https://www.hsf.net/"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "SHPE Scholarships",
+    "audience": "First-gen, Low-income",
+    "text": "Scholarships for Hispanic students in STEM from the Society of Hispanic Professional Engineers.",
+    "link": "https://shpe.org/",
+    "mine": "yes"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "DREAM Project Scholarship",
+    "audience": "Undocumented",
+    "text": "Scholarships for undocumented students and DACA recipients in Virginia.",
+    "link": "https://dream-project.org/scholarship/",
+    "mine": "yes"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "Ascend Educational Fund",
+    "audience": "Undocumented, Immigrants",
+    "text": "Scholarships for immigrant students in New York, regardless of immigration status.",
+    "link": "https://ascendfundny.org/"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "The Gates Scholarship",
+    "audience": "Low-income, First-gen",
+    "text": "Full cost-of-attendance scholarships for high-achieving, Pell-eligible high school seniors from minority backgrounds. Requires U.S. citizenship, national or permanent resident status.",
+    "link": "https://www.thegatesscholarship.org/"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "Jack Kent Cooke College Scholarship",
+    "audience": "Low-income, First-gen",
+    "text": "Large last-dollar scholarships plus advising for high-achieving high school seniors with financial need.",
+    "link": "https://www.jkcf.org/"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "Dell Scholars",
+    "audience": "Low-income, First-gen",
+    "text": "A scholarship plus a laptop, textbook credits and ongoing support for Pell-eligible students in college-readiness programs.",
+    "link": "https://www.dellscholars.org/"
+   },
+   {
+    "kind": "Fellowships",
+    "title": "GEM Fellowship",
+    "audience": "First-gen, Low-income",
+    "text": "Funded master’s and Ph.D. study in engineering and science, with paid summer internships at partner employers.",
+    "link": "https://www.gemfellowship.org/",
+    "mine": "yes"
+   },
+   {
+    "kind": "College access",
+    "title": "McNair Scholars Program",
+    "audience": "First-gen, Low-income",
+    "text": "A federal program on many campuses that prepares first-generation and low-income undergraduates for Ph.D. programs through research and mentoring. Requires U.S. citizenship or permanent residency.",
+    "link": ""
    }
   ],
   "podcastSpotify": "https://open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE",
@@ -2101,6 +2169,24 @@
     "teaser": "Performance claims for new energy technologies are hard to compare. Shared testing protocols help investors and engineers separate signal from noise.",
     "published": false
    }
+  ],
+  "equityNext": [
+   {
+    "title": "Funding without citizenship requirements",
+    "text": "Federal financial aid and many scholarships and graduate fellowships still require citizenship or permanent residency, which leaves undocumented students out. We need more funding that is open to every student."
+   },
+   {
+    "title": "Mentorship that starts early",
+    "text": "First-generation students often don’t have someone at home who has been through college applications, financial aid or graduate school. Mentorship should start in high school and continue after admission."
+   },
+   {
+    "title": "Support after getting in",
+    "text": "Getting in is only the start. Students also need housing, emergency funding, mental health care and community to finish their degrees."
+   },
+   {
+    "title": "More voices in STEM and clean energy",
+    "text": "The people building the clean energy transition should reflect the communities it serves. That means opening doors into research, engineering and industry."
+   }
   ]
  },
  "pages": {
@@ -2213,12 +2299,18 @@
    },
    "impact": {
     "eyebrow": "Community",
-    "title": "Teaching & <em>outreach</em>",
-    "intro": "I care about who gets to build the clean energy transition. I mentor, advocate and create programs that open doors to higher education, STEM and climate.",
+    "title": "Education equity &amp; <em>access</em>",
+    "intro": "I’m passionate about education equity and access because scholarships, mentors and people who opened doors changed the course of my own education. Talent is everywhere, but opportunity is not, especially for first-generation, low-income and undocumented students. Since 2018, from UR DREAMers and SHPE at Rochester to founding Pathways to Dreams at Stanford, I’ve worked to help students get in, get funded and feel they belong.",
     "note": "More access. More voices. A stronger tomorrow.",
     "quote": "Energy solutions are stronger when more people are at the table.",
     "subtitle": "Opening doors to science, engineering and higher education.",
-    "teachIntro": "I've taught electrochemistry at Stanford and tutored math, physics and chemistry at the University of Rochester."
+    "teachIntro": "I've taught electrochemistry at Stanford and tutored math, physics and chemistry at the University of Rochester.",
+    "doneTitle": "What I’ve done",
+    "nextTitle": "The work that still needs to be done",
+    "resTitle": "Resources",
+    "resIntro": "Scholarships, fellowships and programs for first-generation, low-income and undocumented students. Eligibility rules and deadlines change, so always check each program’s own page before you apply.",
+    "mineTitle": "Scholarships & fellowships I’ve received",
+    "moreTitle": "More opportunities"
    },
    "publications": {
     "eyebrow": "Publications",
