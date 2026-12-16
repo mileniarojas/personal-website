@@ -1,5 +1,5 @@
 {
- "savedAt": 1797459639313,
+ "savedAt": 1797459814786,
  "layout": {
   "nav": {
    "life": [
@@ -1667,8 +1667,7 @@
     "points": [
      "Evaluated nuclear startups and pitches for technical, market and execution risk.",
      "Built a nuclear supply-chain investment thesis through market and capital-gap analysis, identifying syndicated deal opportunities under $5M.",
-     "Interviewed 40+ experts and turned their insights into market projections and an opportunity book of expert-referred prospects.",
-     "Built a global market-intelligence platform tracking 1,116 reactor projects, 329 supply-chain entities and 67 investors and financiers to screen deals."
+     "Interviewed 40+ experts and turned their insights into market projections and an opportunity book of expert-referred prospects."
     ],
     "outcome": "Investment thesis, opportunity book and a market-intelligence platform for deal screening.",
     "metrics": [
@@ -1681,7 +1680,8 @@
     "linkLabel": "",
     "photo": "",
     "art": "rings",
-    "site": "https://wealthing.vc/"
+    "site": "https://wealthing.vc/",
+    "impact": "Gave the club a nuclear investment thesis and a pipeline of syndicated deals under $5M."
    },
    {
     "org": "Beyond Earth Ventures",
@@ -1691,9 +1691,7 @@
     "dates": "",
     "match": "beyond earth",
     "brief": "",
-    "points": [
-     "Assessed the technology, risks and claims behind a potential investment for the fund."
-    ],
+    "points": [],
     "outcome": "",
     "skills": "Technical due diligence",
     "link": "",
@@ -1703,7 +1701,8 @@
     "result": "",
     "metrics": [],
     "site": "https://beyondearth.vc/",
-    "logo": "beyondearth.vc"
+    "logo": "beyondearth.vc",
+    "impact": "Gave the fund a technical read on the technology, risks and claims behind a potential investment."
    },
    {
     "org": "OpenMinds × Microsoft",
@@ -1718,7 +1717,6 @@
     "dates": "Jun – Nov 2025",
     "brief": "Why aren't U.S. nuclear projects getting built faster, and where could Microsoft act to speed up clean, firm power?",
     "points": [
-     "Co-led a student consulting team through the OpenMinds NextGen Leaders program on a project with Microsoft's CTO office.",
      "Ran a nationwide bottleneck analysis of U.S. nuclear projects, pinpointing the capital, permitting and supply-chain constraints holding back deployment.",
      "Synthesized 35+ expert interviews into recommendations for Microsoft's energy investment strategy for grid-scale, low-carbon power.",
      "Designed an implementation plan for nuclear demonstration projects, mapping capital needs, stakeholder pathways and risk-mitigation levers."
@@ -1733,7 +1731,8 @@
     "linkLabel": "",
     "photo": "",
     "art": "contours",
-    "site": "https://www.openminds203x.org/resources"
+    "site": "https://www.openminds203x.org/resources",
+    "impact": "Delivered recommendations and a demonstration-project roadmap to Microsoft's CTO office."
    },
    {
     "org": "Stanford Office of Technology Licensing",
@@ -1750,8 +1749,7 @@
     "points": [
      "Evaluate early-stage inventions for commercial and investment potential through market, patent and competitive analyses.",
      "Work with patents and the IP landscape to guide licensing and spinout strategy.",
-     "Translate technical disclosures across fields into clear marketing briefs and investor-ready materials, working with inventors and licensing associates.",
-     "Position Stanford IP for outreach to industry licensees and venture investors."
+     "Translate technical disclosures across fields into clear marketing briefs and investor-ready materials, working with inventors and licensing associates."
     ],
     "outcome": "Market and patent assessments and marketing briefs for Stanford technologies.",
     "metrics": [],
@@ -1766,7 +1764,8 @@
       "label": "Techfinder",
       "url": "https://techfinder.stanford.edu/"
      }
-    ]
+    ],
+    "impact": "Wrote marketing abstracts for 20 Stanford inventions to reach licensees and investors."
    },
    {
     "org": "H2IVE",
@@ -1794,7 +1793,8 @@
     "link": "",
     "linkLabel": "",
     "photo": "",
-    "art": "bubbles"
+    "art": "bubbles",
+    "impact": "Took a hydrogen storage startup from proof of concept to investor pitch."
    },
    {
     "org": "Hess Corporation",
@@ -1820,7 +1820,8 @@
     "linkLabel": "",
     "photo": "",
     "art": "lattice",
-    "site": "https://www.hess.com/"
+    "site": "https://www.hess.com/",
+    "impact": "Recommended where quantum computing could help Hess's operations, after a pilot with Quantinuum."
    }
   ],
   "capabilities": [
@@ -2714,26 +2715,35 @@
      "Design and test AEM water electrolyzers",
      "Technical due diligence on nuclear and hydrogen startups",
      "Techno-economic and patent analysis"
-    ]
+    ],
+    "tools": "AEM electrolyzer design & testing, Electrocatalyst synthesis, Electrochemistry, Operando X-ray spectroscopy, Materials characterization (XPS / SEM / XRD / ICP-MS), Python, MATLAB, COMSOL Multiphysics, Salesforce, Jira, Excel"
    },
    {
-    "title": "Planning",
+    "title": "Planning & strategy",
     "icon": "spark",
-    "short": "From idea to a well-run program.",
+    "short": "From idea to a well-run plan.",
     "points": [
-     "Hosted 60+ Stanford events, some with 200+ attendees",
-     "Raised $20K+ to bring 20 students to a national conference",
-     "Built an implementation roadmap for nuclear demonstration projects"
-    ]
+     "Built an implementation roadmap for nuclear demonstration projects",
+     "Mapped markets, supply chains and capital gaps",
+     "Plan and host events for the Stanford community"
+    ],
+    "tools": "Technical due diligence, Investment theses, Market sizing, Supply-chain analysis, Techno-economic analysis, Patent & competitive analysis, Expert interviews, Pitch decks"
    },
    {
     "title": "Leadership",
     "icon": "people",
-    "short": "Teams that deliver.",
-    "points": [
-     "Co-led a student consulting team on a Microsoft nuclear study",
-     "SHPE chapter president for four years",
-     "President of the Stanford Hydrogen Club"
+    "short": "Teams and communities that deliver.",
+    "stats": [
+     "60+|Stanford events hosted",
+     "200+|attendees at our largest",
+     "$20K+|raised as SHPE president",
+     "20|students I led at a national conference"
+    ],
+    "roles": [
+     "Events Coordinator · Stanford",
+     "Chapter President · SHPE Rochester",
+     "President · Stanford Hydrogen Club",
+     "Co-host · Hydrogen Innovators Podcast"
     ]
    }
   ]
@@ -2841,7 +2851,7 @@
     "sideNote": "I read the data behind the claim, then translate it into market size, risk and the next decision.",
     "capTitle": "How I can help",
     "capIntro": "For VC funds, startups and corporate teams working on hydrogen, nuclear and electrochemical technologies.",
-    "casesTitle": "Roles",
+    "casesTitle": "Roles &amp; impact",
     "casesIntro": "Click any role for details.",
     "ctaTitle": "Need a technical eye on a hard-tech deal?",
     "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027.",
