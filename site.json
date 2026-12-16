@@ -1,5 +1,5 @@
 {
- "savedAt": 1797451124499,
+ "savedAt": 1797451280801,
  "layout": {
   "nav": {
    "life": [
@@ -2119,6 +2119,60 @@
     "link": "https://www.informedimmigrant.com/",
     "stage": "any",
     "note": "Policy updates and finding legal help"
+   },
+   {
+    "kind": "Guides & support",
+    "title": "Path2Papers",
+    "audience": "No citizenship required",
+    "text": "Helps DACA and undocumented students and graduates explore pathways to work authorization and legal status, including employment-based visas.",
+    "link": "https://www.path2papers.org/",
+    "stage": "grad",
+    "note": "Visa and work-authorization pathways after graduation"
+   },
+   {
+    "kind": "Legal aid",
+    "title": "Immigration Legal Services Directory",
+    "audience": "No citizenship required",
+    "text": "Find free or low-cost nonprofit immigration legal services by state.",
+    "link": "https://www.immigrationlawhelp.org/",
+    "stage": "legal",
+    "note": "Find nonprofit legal help near you"
+   },
+   {
+    "kind": "Legal aid",
+    "title": "Immigrant Legal Resource Center",
+    "audience": "No citizenship required",
+    "text": "Know-your-rights and DACA guides from a national nonprofit.",
+    "link": "https://www.ilrc.org/",
+    "stage": "legal",
+    "note": "DACA and know-your-rights guides"
+   },
+   {
+    "kind": "Legal aid",
+    "title": "CLINIC",
+    "audience": "No citizenship required",
+    "text": "A national network of nonprofit immigration legal programs.",
+    "link": "https://www.cliniclegal.org/",
+    "stage": "legal",
+    "note": "Network of nonprofit legal programs"
+   },
+   {
+    "kind": "Legal aid",
+    "title": "Immigrants Rising legal intake",
+    "audience": "No citizenship required",
+    "text": "A free, confidential online legal screening for undocumented young people.",
+    "link": "https://immigrantsrising.org/",
+    "stage": "legal",
+    "note": "Free, confidential online legal screening"
+   },
+   {
+    "kind": "Legal aid",
+    "title": "USCIS: Find legal services",
+    "audience": "No citizenship required",
+    "text": "Official guidance on finding accredited legal help and avoiding immigration scams.",
+    "link": "https://www.uscis.gov/scams-fraud-and-misconduct/avoid-scams/find-legal-services",
+    "stage": "legal",
+    "note": "Find accredited help and avoid notario scams"
    }
   ],
   "podcastSpotify": "https://open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE",
@@ -2347,6 +2401,13 @@
     "ask": "Any stage",
     "path": "",
     "helped": []
+   },
+   {
+    "key": "legal",
+    "label": "Legal aid",
+    "ask": "Free and low-cost immigration help",
+    "path": "",
+    "helped": []
    }
   ],
   "giveBack": [
@@ -2365,6 +2426,11 @@
     "name": "SHPE",
     "text": "The Society of Hispanic Professional Engineers supports Hispanic students and professionals in STEM through scholarships, chapters and conventions. I led SHPE at Rochester and received two SHPE scholarships.",
     "link": "https://shpe.org/"
+   },
+   {
+    "name": "Path2Papers",
+    "text": "Helps DACA and undocumented students and graduates find pathways to work authorization and legal status after college.",
+    "link": "https://www.path2papers.org/"
    }
   ]
  },
