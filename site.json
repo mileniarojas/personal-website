@@ -1,5 +1,5 @@
 {
- "savedAt": 1797452311999,
+ "savedAt": 1797453141759,
  "layout": {
   "nav": {
    "life": [
@@ -2438,61 +2438,88 @@
     "org": "Pathways to Dreams",
     "role": "Founder",
     "dates": "May 2023 – Present",
-    "what": "A summer mentorship program pairing undocumented high school seniors with Stanford graduate students to support college applications."
+    "what": "A summer mentorship program pairing undocumented high school seniors with Stanford graduate students to support college applications.",
+    "era": "stanford"
    },
    {
     "org": "IDEAS at Stanford",
     "role": "Member",
     "dates": "",
-    "what": "A student organization that supports the undocumented community at Stanford."
+    "what": "A student organization that supports the undocumented community at Stanford.",
+    "era": "stanford"
    },
    {
     "org": "Associated Students of Stanford University",
     "role": "Director of DEI",
     "dates": "May 2023 – Jun 2024",
-    "what": "Created resource sheets for undocumented students and served on the hiring committee for a Student Success Coordinator dedicated to supporting them."
+    "what": "Created resource sheets for undocumented students and served on the hiring committee for a Student Success Coordinator dedicated to supporting them.",
+    "era": "stanford"
    },
    {
     "org": "Miles4Migrants · FWD.us",
     "role": "Intern",
     "dates": "Jan – May 2021",
-    "what": "Booked 100+ donor-funded flights for refugees and asylum seekers to reunite with their families, and built a new intern onboarding program."
+    "what": "Booked 100+ donor-funded flights for refugees and asylum seekers to reunite with their families, and built a new intern onboarding program.",
+    "era": "beyond"
    },
    {
     "org": "UR DREAMers",
     "role": "Vice President",
     "dates": "Sept 2018 – May 2022",
-    "what": "Planned advocacy events for undocumented students and connected students facing immigration challenges with legal resources."
+    "what": "Planned advocacy events for undocumented students and connected students facing immigration challenges with legal resources.",
+    "era": "rochester"
    },
    {
     "org": "SHPE, University of Rochester",
     "role": "President",
     "dates": "Sept 2018 – May 2022",
-    "what": "Ran weekly professional workshops and fundraised $18,000+ to send students to the SHPE National Convention."
+    "what": "Ran weekly professional workshops and fundraised $18,000+ to send students to the SHPE National Convention.",
+    "era": "rochester"
    },
    {
     "org": "Stanford School of Engineering",
     "role": "Graduate Recruiter",
     "dates": "Mar 2023 – Nov 2024",
-    "what": "Recruited prospective graduate students at conferences including SHPE and AIChE."
+    "what": "Recruited prospective graduate students at conferences including SHPE and AIChE.",
+    "era": "stanford"
    },
    {
     "org": "Graduate Life Office, Stanford",
     "role": "Community Associate",
     "dates": "Mar 2023 – Present",
-    "what": "Organize events and provide support that build connection and inclusion among graduate residents."
+    "what": "Organize events and provide support that build connection and inclusion among graduate residents.",
+    "era": "stanford"
    },
    {
     "org": "Summer Undergraduate Research Fellowship",
     "role": "Mentor",
     "dates": "Jun – Sept 2024",
-    "what": "Mentored and supervised two summer undergraduate researchers."
+    "what": "Mentored and supervised two summer undergraduate researchers.",
+    "era": "stanford"
    },
    {
     "org": "Summer Undergraduate Research Fellowship",
     "role": "Admissions committee",
     "dates": "May – Jun 2023",
-    "what": "Read 100+ applications for a competitive Stanford summer research program."
+    "what": "Read 100+ applications for a competitive Stanford summer research program.",
+    "era": "stanford"
+   }
+  ],
+  "advocacyEras": [
+   {
+    "key": "stanford",
+    "label": "Stanford",
+    "sub": "Ph.D. · 2022 – now"
+   },
+   {
+    "key": "rochester",
+    "label": "University of Rochester",
+    "sub": "B.S. · 2018 – 2022"
+   },
+   {
+    "key": "beyond",
+    "label": "Beyond campus",
+    "sub": "Nonprofit work"
    }
   ]
  },
