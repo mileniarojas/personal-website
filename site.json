@@ -1,5 +1,5 @@
 {
- "savedAt": 1797379507955,
+ "savedAt": 1797380058237,
  "layout": {
   "nav": {
    "life": [
@@ -45,7 +45,40 @@
     }
    ]
   },
-  "blocks": {},
+  "blocks": {
+   "home": [
+    {
+     "id": "quote",
+     "show": false
+    }
+   ],
+   "overview": [
+    {
+     "id": "techniques",
+     "show": false
+    },
+    {
+     "id": "path",
+     "show": false
+    }
+   ],
+   "experience": [
+    {
+     "id": "skills",
+     "show": false
+    },
+    {
+     "id": "affiliations",
+     "show": false
+    }
+   ],
+   "impact": [
+    {
+     "id": "quote",
+     "show": false
+    }
+   ]
+  },
   "variants": {}
  },
  "theme": {},
@@ -1934,7 +1967,7 @@
    "home": {
     "eyebrow": "Research × Investing × Community",
     "title": "Building the <em>clean energy</em> future.",
-    "intro": "I'm a chemical engineer and Ph.D. candidate at Stanford and SLAC working on green hydrogen, with a parallel focus on nuclear energy investment. I bridge research, investment and commercialization to help clean energy technologies reach the real world. I graduate in June 2027 and I'm open to roles in hydrogen, nuclear and hard-tech investing.",
+    "intro": "Chemical engineer and Ph.D. candidate at Stanford and SLAC, working on green hydrogen and nuclear energy investment. I graduate in June 2027 and I'm open to roles in hydrogen, nuclear and hard-tech investing.",
     "note": "Clean energy. Stronger communities. A brighter tomorrow.",
     "cta": "Explore my work",
     "tagline": "People × Planet × Possibility",
