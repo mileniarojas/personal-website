@@ -1,5 +1,5 @@
 {
- "savedAt": 1797384961882,
+ "savedAt": 1797385160708,
  "layout": {
   "nav": {
    "life": [
@@ -529,8 +529,7 @@
     "featured": false,
     "summary": "",
     "areas": [
-     "operando",
-     "beyond"
+     "operando"
     ],
     "toc": "img/toc/pd-orr.jpg",
     "cites": 0,
@@ -604,7 +603,6 @@
     "featured": false,
     "summary": "",
     "areas": [
-     "beyond",
      "fundamentals"
     ],
     "toc": ""
@@ -639,8 +637,7 @@
     "featured": false,
     "summary": "",
     "areas": [
-     "fundamentals",
-     "beyond"
+     "fundamentals"
     ],
     "toc": "img/toc/nioh-xas.jpg",
     "cites": 0,
@@ -2001,20 +1998,6 @@
      "Cell design for X-ray access at SLAC",
      "Tracking oxidation state under current",
      "Connecting structure changes to degradation"
-    ]
-   },
-   {
-    "key": "beyond",
-    "short": "Beyond hydrogen",
-    "title": "Beyond hydrogen",
-    "heading": "Clean chemistry from CO₂, seawater and more",
-    "tab": "more-projects",
-    "figure": "",
-    "text": "Collaborations that use the same electrochemistry toolkit for other clean energy problems, from green methanol to alcohol oxidation and fuel cells.",
-    "points": [
-     "Tandem reactor for methanol from captured CO₂",
-     "Alcohol oxidation and platinum poisoning",
-     "Palladium and oxygen reduction catalysts"
     ]
    }
   ],
