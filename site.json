@@ -1,5 +1,5 @@
 {
- "savedAt": 1797450322295,
+ "savedAt": 1797450496161,
  "layout": {
   "nav": {
    "life": [
@@ -1875,7 +1875,7 @@
    {
     "kind": "Scholarships",
     "title": "Immigrants Rising: List of Scholarships & Fellowships",
-    "audience": "Undocumented",
+    "audience": "No citizenship required",
     "text": "A curated, filterable list of scholarships and fellowships that don't require proof of U.S. citizenship or permanent residency, with eligibility notes for DACA, TPS and in-state tuition.",
     "link": "https://immigrantsrising.org/resource/list-of-scholarships-and-fellowships/",
     "stage": "any",
@@ -1884,7 +1884,7 @@
    {
     "kind": "Scholarships",
     "title": "TheDream.US National Scholarship",
-    "audience": "Undocumented, Low-income, First-gen",
+    "audience": "No citizenship required, Low-income, First-gen",
     "text": "Scholarships for first-generation immigrant students, with or without DACA or TPS, to attend partner colleges. The 2027–28 application round runs Nov 1, 2026 to Feb 28, 2027. Check their page for current eligibility.",
     "link": "https://www.thedream.us/scholarships/national-scholarship/",
     "stage": "hs",
@@ -1893,7 +1893,7 @@
    {
     "kind": "Scholarships",
     "title": "Golden Door Scholars",
-    "audience": "Undocumented",
+    "audience": "No citizenship required",
     "text": "Tuition funding, mentorship and career support for DACA recipients and undocumented students.",
     "link": "https://goldendoorscholars.org/",
     "stage": "hs",
@@ -1902,7 +1902,7 @@
    {
     "kind": "Scholarships",
     "title": "MALDEF Scholarship Resource Guide",
-    "audience": "Undocumented, Low-income",
+    "audience": "No citizenship required, Low-income",
     "text": "A free guide for students, parents and educators listing scholarships, including options for immigrant and undocumented students.",
     "link": "https://www.maldef.org/",
     "stage": "any",
@@ -1930,7 +1930,7 @@
    {
     "kind": "College access",
     "title": "Pathways to Dreams",
-    "audience": "Undocumented",
+    "audience": "No citizenship required",
     "text": "The summer mentorship program I founded at Stanford, pairing undocumented high school seniors with Stanford graduate students for college applications.",
     "link": "",
     "stage": "hs",
@@ -1939,7 +1939,7 @@
    {
     "kind": "Fellowships",
     "title": "Knight-Hennessy Scholars",
-    "audience": "Undocumented",
+    "audience": "No citizenship required",
     "text": "Fully funded graduate study at Stanford. Applicants with DACA, or without formal citizenship or documentation, can apply.",
     "link": "https://knight-hennessy.stanford.edu/",
     "stage": "grad",
@@ -1957,7 +1957,7 @@
    {
     "kind": "Guides & support",
     "title": "Immigrants Rising resource library",
-    "audience": "Undocumented",
+    "audience": "No citizenship required",
     "text": "Guides on legal terms, in-state tuition and financial aid policies, and mental health support for undocumented students.",
     "link": "https://immigrantsrising.org/resources/",
     "stage": "any",
@@ -1966,7 +1966,7 @@
    {
     "kind": "Scholarships",
     "title": "Hispanic Scholarship Fund",
-    "audience": "First-gen, Low-income, Undocumented",
+    "audience": "First-gen, Low-income, No citizenship required",
     "text": "Scholarships and support services for students of Hispanic heritage. DACA recipients can apply. Check current eligibility.",
     "link": "https://www.hsf.net/",
     "stage": "college",
@@ -1985,7 +1985,7 @@
    {
     "kind": "Scholarships",
     "title": "DREAM Project Scholarship",
-    "audience": "Undocumented",
+    "audience": "No citizenship required",
     "text": "Scholarships for undocumented students and DACA recipients in Virginia.",
     "link": "https://dream-project.org/scholarship/",
     "mine": "yes",
@@ -1995,7 +1995,7 @@
    {
     "kind": "Scholarships",
     "title": "Ascend Educational Fund",
-    "audience": "Undocumented, Immigrants",
+    "audience": "No citizenship required, Immigrants",
     "text": "Scholarships for immigrant students in New York, regardless of immigration status.",
     "link": "https://ascendfundny.org/",
     "stage": "hs",
@@ -2424,7 +2424,8 @@
     "resIntro": "Scholarships, fellowships and programs for first-generation, low-income and undocumented students. Eligibility rules and deadlines change, so always check each program’s own page before you apply.",
     "mineTitle": "Scholarships & fellowships I’ve received",
     "moreTitle": "More opportunities",
-    "giveTitle": "Resources I’ve built"
+    "giveTitle": "Resources I’ve built",
+    "tagNote": "Tags show who each program is for: <b>First-gen</b>, <b>Low-income</b>, or <b>No citizenship required</b> (open to students without U.S. citizenship or permanent residency; DACA rules vary, so check each program)."
    },
    "publications": {
     "eyebrow": "Publications",
