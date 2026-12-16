@@ -1,5 +1,5 @@
 {
- "savedAt": 1797390967308,
+ "savedAt": 1797391684557,
  "layout": {
   "nav": {
    "life": [
@@ -2024,6 +2024,70 @@
     "label": "LinkedIn",
     "url": "https://www.linkedin.com/in/mileniarojas/"
    }
+  ],
+  "homeResearch": [
+   {
+    "title": "Low-cost catalysts for clean hydrogen",
+    "label": "First-author paper · EES Catalysis, 2026",
+    "what": "Electrolyzers use electricity to split water into hydrogen. The best ones rely on iridium, one of the rarest metals on Earth. I make catalysts from abundant nickel, iron and cobalt, and test them in real electrolyzers running at high current.",
+    "why": "Moving away from iridium removes a cost and supply bottleneck for scaling green hydrogen.",
+    "use": "Hydrogen for steelmaking, fertilizer and long-duration energy storage.",
+    "image": "img/toc/nifeco.jpg",
+    "link": "https://doi.org/10.1039/D6EY00058D"
+   },
+   {
+    "title": "Making electrolyzer results comparable",
+    "label": "Co-first author · Frontiers in Energy Research, 2026",
+    "what": "Different labs often report electrolyzer results that can't be compared. With national labs and universities, we ran one shared test protocol across five labs to measure how reproducible this technology really is.",
+    "why": "Shared benchmarks help companies and investors trust performance claims.",
+    "use": "Standard testing guidelines for anion exchange membrane electrolyzer developers.",
+    "image": "img/toc/round-robin.jpg",
+    "link": "https://doi.org/10.3389/fenrg.2026.1794912"
+   },
+   {
+    "title": "Why electrolyzers wear out",
+    "label": "Ph.D. focus · degradation and durability",
+    "what": "Electrolyzers slowly lose performance. I study devices while they run, using X-ray, chemical and microscopy techniques, to find which components break down and why.",
+    "why": "Longer-lasting devices lower the cost of every kilogram of hydrogen produced.",
+    "use": "Design rules for more durable catalysts and membranes.",
+    "image": "img/toc/ionomer.jpg",
+    "link": "https://doi.org/10.1039/D5EE03891J"
+   }
+  ],
+  "homeStats": [
+   {
+    "value": "6",
+    "label": "Peer-reviewed papers"
+   },
+   {
+    "value": "175+",
+    "label": "Expert and stakeholder interviews"
+   },
+   {
+    "value": "1,116",
+    "label": "Reactor projects in a market platform I built"
+   },
+   {
+    "value": "1,000+",
+    "label": "Listeners per podcast episode"
+   }
+  ],
+  "perspectives": [
+   {
+    "title": "Iridium is green hydrogen's quiet bottleneck",
+    "teaser": "Scaling electrolyzers means rethinking which metals we depend on. Why earth-abundant catalysts matter as much as cheaper electricity.",
+    "published": false
+   },
+   {
+    "title": "Nuclear's constraint isn't only reactors",
+    "teaser": "Fuel, forgings, components and skilled labor decide how fast new plants get built. Where early-stage capital can make a difference.",
+    "published": false
+   },
+   {
+    "title": "Benchmarks before hype",
+    "teaser": "Performance claims for new energy technologies are hard to compare. Shared testing protocols help investors and engineers separate signal from noise.",
+    "published": false
+   }
   ]
  },
  "pages": {
@@ -2105,7 +2169,15 @@
     "timeTitle": "Timeline",
     "contactTitle": "Let's connect.",
     "contactText": "Questions about research, investing, mentorship or the podcast? I'd love to hear from you.",
-    "heroLine": "I research catalysts for green hydrogen and explore how new energy technologies make their way from the lab to the real world."
+    "heroLine": "I research catalysts for green hydrogen and explore how new energy technologies make their way from the lab to the real world.",
+    "expertise": "Electrochemistry · Hydrogen · Nuclear energy · Technology commercialization",
+    "researchTitle": "Selected research",
+    "researchIntro": "What I study, in plain language, and why it matters outside the lab.",
+    "industryTitle": "Industry & commercialization",
+    "industryIntro": "Analysis, diligence and commercialization work, summarized to respect client confidentiality.",
+    "strengthsTitle": "What I bring to a team",
+    "perspectivesTitle": "Perspectives",
+    "perspectivesIntro": "Short takes on where emerging energy technologies are headed."
    },
    "research": {
     "eyebrow": "Research",
