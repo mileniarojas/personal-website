@@ -1,5 +1,5 @@
 {
- "savedAt": 1797450496161,
+ "savedAt": 1797450688088,
  "layout": {
   "nav": {
    "life": [
@@ -2300,6 +2300,18 @@
    "Created resource sheets for undocumented students at Stanford",
    "Vice President, UR DREAMers",
    "President, SHPE at Rochester"
+  ],
+  "orgs": [
+   {
+    "name": "The DREAM Project",
+    "text": "A Virginia nonprofit that supports undocumented students through scholarships, mentoring and advocacy. I was a DREAM Scholar.",
+    "link": "https://dream-project.org/"
+   },
+   {
+    "name": "SHPE",
+    "text": "The Society of Hispanic Professional Engineers supports Hispanic students and professionals in STEM through scholarships, chapters and conventions. I led SHPE at Rochester and received two SHPE scholarships.",
+    "link": "https://shpe.org/"
+   }
   ]
  },
  "pages": {
@@ -2412,7 +2424,7 @@
    },
    "impact": {
     "eyebrow": "Community · For students",
-    "title": "Your <em>road map</em>",
+    "title": "Education equity &amp; <em>access</em>",
     "intro": "I’ve always believed that education is a fundamental right, regardless of where you were born, your immigration status, or your family’s income. As a first-generation, low-income student and DACA recipient from Bolivia, I quickly realized how few resources were available to students like me. When I couldn’t find them within my own institutions, I sought them out elsewhere. When they didn’t exist, I created them.<br><br>Much of my community work stems from a desire to give back and make navigating higher education a little easier for those who come after me. Below, I’ve compiled resources that supported me throughout my education, along with others I wish I had known about sooner.",
     "note": "More access. More voices. A stronger tomorrow.",
     "quote": "Energy solutions are stronger when more people are at the table.",
@@ -2425,7 +2437,9 @@
     "mineTitle": "Scholarships & fellowships I’ve received",
     "moreTitle": "More opportunities",
     "giveTitle": "Resources I’ve built",
-    "tagNote": "Tags show who each program is for: <b>First-gen</b>, <b>Low-income</b>, or <b>No citizenship required</b> (open to students without U.S. citizenship or permanent residency; DACA rules vary, so check each program)."
+    "tagNote": "Tags show who each program is for: <b>First-gen</b>, <b>Low-income</b>, or <b>No citizenship required</b> (open to students without U.S. citizenship or permanent residency; DACA rules vary, so check each program).",
+    "orgsTitle": "Organizations I support",
+    "orgsIntro": "Organizations I’ve worked with that I think are especially valuable. If you’re able to, consider donating."
    },
    "publications": {
     "eyebrow": "Publications",
