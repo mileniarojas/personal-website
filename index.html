@@ -1332,7 +1332,7 @@ body.editing .rs-fig-empty small { display: block; }
   <div class="ed-tabs" role="group" aria-label="Editor sections"><button type="button" data-edtab="content" aria-pressed="true">Content</button><button type="button" data-edtab="layout" aria-pressed="false">Layout</button><button type="button" data-edtab="colors" aria-pressed="false">Colors</button></div>
   <div class="ed-draft" id="ed-draft" hidden><span>You have unsaved edits from earlier.</span><div class="btns"><button type="button" class="ed-btn primary" data-act="restore">Restore them</button><button type="button" class="ed-btn" data-act="dismissdraft">Ignore</button></div></div>
   <div class="ed-body" id="ed-body"></div>
-  <div class="ed-foot"><span class="ed-status" id="ed-status">All changes saved</span><div class="btns"><button type="button" class="ed-btn primary" data-act="save">Save</button><button type="button" class="ed-btn" data-act="discard">Discard changes</button><button type="button" class="ed-btn" data-act="done">Done</button></div></div>
+  <div class="ed-foot"><span class="ed-status" id="ed-status">All changes saved</span><div class="btns"><button type="button" class="ed-btn primary" data-act="save">Save</button><button type="button" class="ed-btn" data-act="export" title="Save a copy of your edits to send to GitHub">Download edits</button><button type="button" class="ed-btn" data-act="discard">Discard changes</button><button type="button" class="ed-btn" data-act="done">Done</button></div></div>
   <input type="file" id="ed-file" accept="image/*" hidden>
 </aside>
 
@@ -2834,6 +2834,7 @@ drawer.addEventListener("click", async e => {
   else if (act === "navup" || act === "navdown") moveNav(b.dataset.nav, b.dataset.tabKey, act === "navup" ? -1 : 1);
   else if (act === "colorreset") { delete SITE.theme[b.dataset.k]; applyLayout(); markDirty(false); drawEditor(); }
   else if (act === "save") save();
+  else if (act === "export") exportSite();
   else if (act === "done") closeEditor();
   else if (act === "discard") { if (b.dataset.armed) { SITE = normalizeSite(JSON.parse(SAVED_JSON)); renderAll(); markDirty(false); drawEditor(); b.removeAttribute("data-armed"); b.textContent = "Discard changes"; } else { b.dataset.armed = "1"; b.textContent = "Tap again to discard"; } }
   else if (act === "restore") { try { const d = JSON.parse(localStorage.getItem("site-draft")); SITE = normalizeSite(d.site); renderAll(); markDirty(false); drawEditor(); } catch (err) {} document.getElementById("ed-draft").hidden = true; }
@@ -2900,6 +2901,15 @@ function uploadFor(btn) {
 }
 
 /* saving */
+async function exportSite() {
+  const json = JSON.stringify(SITE, null, 2), blob = new Blob([json], { type: "application/json" });
+  try {
+    const dl = window.claude && claude.use ? await claude.use("downloads") : null;
+    if (dl) { await dl.save({ filename: "site.json", data: blob }); setStatus("Downloaded site.json. Send it to Claude to update GitHub."); return; }
+  } catch (err) { if (err && err.code === "declined") return; }
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "site.json"; document.body.appendChild(a); a.click(); a.remove();
+  setStatus("Downloaded site.json. Send it to Claude to update GitHub.");
+}
 async function save() {
   const art = window.claude && claude.use ? await claude.use("artifact") : null;
   if (!art) { setStatus("Saving isn't available in this view.", "err"); return; }
