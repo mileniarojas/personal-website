@@ -1,5 +1,5 @@
 {
- "savedAt": 1797460394278,
+ "savedAt": 1797460938426,
  "layout": {
   "nav": {
    "life": [
@@ -676,7 +676,280 @@
     "use": "Producing hydrogen and renewable plastic building blocks at the same time."
    }
   ],
-  "episodes": [],
+  "episodes": [
+   {
+    "num": "34",
+    "title": "Turning Rock into Hydrogen: GeoKiln's Manufactured Subsurface Hydrogen",
+    "guest": "Lorna Ortiz + Alexei Cherniak",
+    "date": "Nov 2026",
+    "link": "https://www.buzzsprout.com/2121087/episodes/20081469-episode-34-lorna-ortiz-alexei-cherniak-turning-rock-into-hydrogen-geokiln-s-manufactured-subsurface-hydrogen",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "33",
+    "title": "What It Takes to Make Green Hydrogen Bankable with Dolf Gielen",
+    "guest": "Dolf Gielen",
+    "date": "Aug 2026",
+    "link": "https://www.buzzsprout.com/2121087/episodes/19607283-episode-33-dolf-gielen-what-it-takes-to-make-green-hydrogen-bankable-with-dolf-gielen",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "32",
+    "title": "Decoupling the Grid: Building the World's First Off-Grid, Hydrogen-Powered AI Data Centers",
+    "guest": "Yuval Bachar",
+    "date": "Jun 2026",
+    "link": "https://www.buzzsprout.com/2121087/episodes/19362607-episode-32-yuval-bachar-decoupling-the-grid-building-the-world-s-first-off-grid-hydrogen-powered-ai-data-centers",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "31",
+    "title": "Beneath the Surface: Geologic Hydrogen",
+    "guest": "Pete Johnson",
+    "date": "Apr 2026",
+    "link": "https://www.buzzsprout.com/2121087/episodes/19097780-episode-31-pete-johnson-beneath-the-surface-geologic-hydrogen",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "30",
+    "title": "Cracking the Code: Why Ammonia is the Heavy-Duty Hydrogen Hero",
+    "guest": "Seonghoon Woo",
+    "date": "Mar 2026",
+    "link": "https://www.buzzsprout.com/2121087/episodes/18843670-episode-30-seonghoon-woo-cracking-the-code-why-ammonia-is-the-heavy-duty-hydrogen-hero",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "29",
+    "title": "Technical perspective on H2 derivatives",
+    "guest": "Henrik Larsen",
+    "date": "Feb 2026",
+    "link": "https://www.buzzsprout.com/2121087/episodes/18581819-episode-29-henrik-larsen-technical-perspective-on-h2-derivatives",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "28",
+    "title": "How to Build Successful Power-to-X Projects",
+    "guest": "Marc Bednarz",
+    "date": "Dec 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/18321556-episode-28-marc-bednarz-how-to-build-successful-power-to-x-projects",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "27",
+    "title": "Global Progress and the Shift from Ambition to Delivery",
+    "guest": "Ivana Jemelkova",
+    "date": "Oct 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/18092901-episode-27-ivana-jemelkova-global-progress-and-the-shift-from-ambition-to-delivery",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "26",
+    "title": "Steel Wins: Simplifying Hydrogen Storage",
+    "guest": "Kamden Maas",
+    "date": "Sep 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/17935835-episode-26-kamden-maas-steel-wins-simplifying-hydrogen-storage",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "25",
+    "title": "Deploying Fuel Cells and Electrolyzers at Scale",
+    "guest": "Sridhar Kanuri",
+    "date": "Jun 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/17327545-episode-25-sridhar-kanuri-deploying-fuel-cells-and-electrolyzers-at-scale",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "24",
+    "title": "Accelerating the Hydrogen Economy Through Infrastructure Investment",
+    "guest": "Pierre-Etienne Franc",
+    "date": "May 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/17241168-episode-24-pierre-etienne-franc-accelerating-the-hydrogen-economy-through-infrastructure-investment",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "23",
+    "title": "Ammonia: Fueling the Future",
+    "guest": "Patrick Molloy",
+    "date": "May 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/17133795-episode-23-patrick-molloy-ammonia-fueling-the-future",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "22",
+    "title": "High Throughput Electrolyzer Manufacturing",
+    "guest": "Jimmy Rojas",
+    "date": "Mar 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/16861843-episode-22-jimmy-rojas-high-throughput-electrolyzer-manufacturing",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "21",
+    "title": "Key insights on green hydrogen financing",
+    "guest": "Supratim Das",
+    "date": "Mar 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/16721701-episode-21-supratim-das-key-insights-on-green-hydrogen-financing",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "20",
+    "title": "Decarbonizing the maritime industry with MOL Switch",
+    "guest": "Shunichiro Shimamura",
+    "date": "Jan 2025",
+    "link": "https://www.buzzsprout.com/2121087/episodes/16448678-episode-20-shunichiro-shimamura-decarbonizing-the-maritime-industry-with-mol-switch",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "19",
+    "title": "Mitigating hydrogen materials challenges at Questek Innovations",
+    "guest": "Jason Sebastian",
+    "date": "Aug 2024",
+    "link": "https://www.buzzsprout.com/2121087/episodes/15577568-episode-19-jason-sebastian-mitigating-hydrogen-materials-challenges-at-questek-innovations",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "18",
+    "title": "How reinsurance removes barriers in the H2 industry",
+    "guest": "Kathrin Ebner",
+    "date": "Jul 2024",
+    "link": "https://www.buzzsprout.com/2121087/episodes/15390008-episode-18-kathrin-ebner-how-reinsurance-removes-barriers-in-the-h2-industry",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "17",
+    "title": "Data guiding hydrogen investing at Saoradh Enterprise Partners",
+    "guest": "Paul Nelson",
+    "date": "May 2024",
+    "link": "https://www.buzzsprout.com/2121087/episodes/14995183-episode-17-paul-nelson-data-guiding-hydrogen-investing-at-saoradh-enterprise-partners",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "16",
+    "title": "Plug Power as one-stop-shop enabling the green hydrogen industry",
+    "guest": "Andy Marsh",
+    "date": "Mar 2024",
+    "link": "https://www.buzzsprout.com/2121087/episodes/14693553-episode-16-andy-marsh-plug-power-as-one-stop-shop-enabling-the-green-hydrogen-industry",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "15",
+    "title": "High-temperature electrolyzers for industrial hydrogen",
+    "guest": "Florence Lambert",
+    "date": "Feb 2024",
+    "link": "https://www.buzzsprout.com/2121087/episodes/14544117-episode-15-florence-lambert-high-temperature-electrolyzers-for-industrial-hydrogen",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "14",
+    "title": "VERNE: Hydrogen refueling and storage solutions for the heavy-duty sector",
+    "guest": "David Jaramillo",
+    "date": "Jan 2024",
+    "link": "https://www.buzzsprout.com/2121087/episodes/14341502-episode-14-david-jaramillo-verne-hydrogen-refueling-and-storage-solutions-for-the-heavy-duty-sector",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "13",
+    "title": "Hydrogen Project Development Demystified",
+    "guest": "Sheldon Kimber",
+    "date": "Dec 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/14124095-episode-13-sheldon-kimber-hydrogen-project-development-demystified",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "12",
+    "title": "Hydrogen at Linde: From legacy to pioneering new tech",
+    "guest": "David Burns",
+    "date": "Nov 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/13992627-episode-12-david-burns-hydrogen-at-linde-from-legacy-to-pioneering-new-tech",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "11",
+    "title": "Net-zero carbon aviation by 2050",
+    "guest": "Amanda Simpson",
+    "date": "Sep 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/13639750-episode-11-amanda-simpson-net-zero-carbon-aviation-by-2050",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "10",
+    "title": "Unique time in history for energy and hydrogen",
+    "guest": "Dr. Arun Majumdar",
+    "date": "Aug 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/13363124-episode-10-dr-arun-majumdar-unique-time-in-history-for-energy-and-hydrogen",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "9",
+    "title": "Fueling the path to net zero agriculture with hydrogen and ammonia",
+    "guest": "Lorenzo Rosa",
+    "date": "Jun 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/13095107-episode-9-lorenzo-rosa-fueling-the-path-to-net-zero-agriculture-with-hydrogen-and-ammonia",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "8",
+    "title": "Hydrogen to decarbonize industry with existing infrastructure",
+    "guest": "Mothusi Pahl",
+    "date": "Jun 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12976542-episode-8-mothusi-pahl-hydrogen-to-decarbonize-industry-with-existing-infrastructure",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "7",
+    "title": "Economics of clean hydrogen",
+    "guest": "Prof. Stefan Reichelstein",
+    "date": "May 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12790973-episode-7-prof-stefan-reichelstein-economics-of-clean-hydrogen",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "6",
+    "title": "The climate impact of hydrogen leaks demystified",
+    "guest": "Ken Caldeira",
+    "date": "Apr 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12652828-episode-6-ken-caldeira-the-climate-impact-of-hydrogen-leaks-demystified",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "5",
+    "title": "How DoE's bold Hydrogen Shot will advance the industry",
+    "guest": "Dr. Sunita Satyapal",
+    "date": "Mar 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12507343-episode-5-dr-sunita-satyapal-how-doe-s-bold-hydrogen-shot-will-advance-the-industry",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "4",
+    "title": "Where to Use and Not Use Hydrogen to Decarbonize Our Power Sector",
+    "guest": "Tom Linebarger",
+    "date": "Mar 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12416860-episode-4-tom-linebarger-where-to-use-and-not-use-hydrogen-to-decarbonize-our-power-sector",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "3",
+    "title": "Transforming the Steel Industry as Ultimate Climate Challenge",
+    "guest": "Professor Leora Dresselhaus-Marais",
+    "date": "Feb 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12321329-episode-3-professor-leora-dresselhaus-marais-transforming-the-steel-industry-as-ultimate-climate-challenge",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "2",
+    "title": "Hydrogen as enabler to decarbonize the mother of all industries from within",
+    "guest": "Dr. Ilham Kadri",
+    "date": "Feb 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12226465-episode-2-dr-ilham-kadri-hydrogen-as-enabler-to-decarbonize-the-mother-of-all-industries-from-within",
+    "source": "buzzsprout"
+   },
+   {
+    "num": "1",
+    "title": "Hydrogen Electrolysis as Flagship Technology for Decarbonization",
+    "guest": "Professor Tom Jaramillo",
+    "date": "Jan 2023",
+    "link": "https://www.buzzsprout.com/2121087/episodes/12106192-episode-1-professor-tom-jaramillo-hydrogen-electrolysis-as-flagship-technology-for-decarbonization",
+    "source": "buzzsprout"
+   }
+  ],
   "contact": [
    {
     "label": "Email",
@@ -3012,7 +3285,7 @@
    "podcast": {
     "eyebrow": "Podcast",
     "title": "Stanford Hydrogen <em>Innovators</em> Podcast.",
-    "intro": "I co-host conversations with industry executives, founders and academic experts about hydrogen markets, innovation and commercialization. Each episode reaches 1,000+ listeners around the world.",
+    "intro": "Emma Kerr, Karen Baert and I co-host the podcast.",
     "ctaTitle": "Know someone we should talk to?",
     "ctaText": "I'm always looking for guests working on hydrogen, electrolysis, storage and clean-energy commercialization."
    },
