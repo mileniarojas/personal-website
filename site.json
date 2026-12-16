@@ -1,5 +1,5 @@
 {
- "savedAt": 1797459639313,
+ "savedAt": 1797459963962,
  "layout": {
   "nav": {
    "life": [
@@ -2714,28 +2714,38 @@
      "Design and test AEM water electrolyzers",
      "Technical due diligence on nuclear and hydrogen startups",
      "Techno-economic and patent analysis"
-    ]
+    ],
+    "tools": "AEM electrolyzer design & testing, Electrocatalyst synthesis, Electrochemistry, Operando X-ray spectroscopy, Materials characterization (XPS / SEM / XRD / ICP-MS), Python, MATLAB, COMSOL Multiphysics, Salesforce, Jira, Excel"
    },
    {
     "title": "Planning",
     "icon": "spark",
     "short": "From idea to a well-run program.",
     "points": [
-     "Hosted 60+ Stanford events, some with 200+ attendees",
-     "Raised $20K+ to bring 20 students to a national conference",
-     "Built an implementation roadmap for nuclear demonstration projects"
-    ]
+     "Built an implementation roadmap for nuclear demonstration projects",
+     "Planned SHPE's national conference trip for 20 students",
+     "Run end-to-end production for the Hydrogen Innovators Podcast"
+    ],
+    "tools": "Technical due diligence, Investment theses, Market sizing, Supply-chain analysis, Techno-economic analysis, Patent & competitive analysis, Expert interviews, Pitch decks"
    },
    {
     "title": "Leadership",
     "icon": "people",
     "short": "Teams that deliver.",
     "points": [
-     "Co-led a student consulting team on a Microsoft nuclear study",
-     "SHPE chapter president for four years",
-     "President of the Stanford Hydrogen Club"
-    ]
+     "Events Coordinator · Stanford",
+     "Chapter President · SHPE, Univ. of Rochester",
+     "President · Stanford Hydrogen Club",
+     "Co-lead · OpenMinds × Microsoft nuclear team"
+    ],
+    "toolsLabel": "Roles"
    }
+  ],
+  "expStats": [
+   "60+|Stanford events hosted",
+   "200+|attendees at our largest events",
+   "$20K+|raised as SHPE president",
+   "20|students I led at a national conference"
   ]
  },
  "pages": {
