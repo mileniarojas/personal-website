@@ -1,0 +1,33 @@
+// Playwright check for the professional-site restructure. Run: node tests/check-restructure.js (server on :8765)
+const { chromium } = require('playwright');
+const BASE = process.env.BASE || 'http://localhost:8765/';
+const fails = [];
+const ok = (c, m) => { if (!c) fails.push(m); };
+(async () => {
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1280, height: 900 } });
+  const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/spotify|Failed to load resource/i.test(m.text())) errs.push(m.text()); });
+  await p.goto(BASE); await p.waitForTimeout(800);
+  const labels = await p.$$eval('.links.work-only a', as => as.filter(a => a.offsetParent).map(a => a.textContent.trim()));
+  ok(JSON.stringify(labels) === JSON.stringify(['Home', 'Research', 'Industry', 'Community', 'Podcast', 'Awards & News', 'For Students']), 'nav labels: ' + JSON.stringify(labels));
+  const toc = await p.$$eval('#tab-home .pw-toc', as => as.map(a => a.dataset.tab));
+  ok(JSON.stringify(toc) === JSON.stringify(['research', 'experience', 'impact', 'podcast', 'awards', 'resources']), 'home toc: ' + JSON.stringify(toc));
+  ok(await p.$('#tab-home a[data-tab="contact"]'), 'home contact link');
+  ok(await p.$('footer a[data-tab="contact"]'), 'footer contact link');
+  const visible = async (hash) => { await p.goto(BASE + '#' + hash); await p.waitForTimeout(400); return p.evaluate(() => [...document.querySelectorAll('.panel')].filter(x => !x.hidden).map(x => x.dataset.tab)); };
+  ok(JSON.stringify(await visible('publications')) === '["research"]', '#publications -> research');
+  ok(await p.$eval('#tab-research .subpane[data-sub="publications"]', x => !x.hidden).catch(() => false), 'publications subpane visible');
+  ok(await p.$('#tab-research .rs-tabs a[data-tab="publications"][aria-current="page"]'), 'publications rs-tab current');
+  ok(await p.$('#tab-research .subpane[data-sub="publications"] .rs-talks'), 'talks shown');
+  ok(await p.$('#tab-research .subpane[data-sub="more-projects"] .rs-pager a[data-tab="publications"]'), 'pager reaches publications');
+  for (const [h, t] of [['contact', 'contact'], ['impact', 'impact'], ['resources', 'resources'], ['experience', 'experience'], ['podcast', 'podcast']]) ok(JSON.stringify(await visible(h)) === JSON.stringify([t]), `#${h} -> ${t}`);
+  ok(await p.$('#tab-podcast iframe[src*="open.spotify.com/embed/show/5zJWIeiaqXqe5r1tQQzyUE"]'), 'spotify iframe');
+  ok(await p.$('#tab-podcast a[href*="open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE"]'), 'spotify button');
+  ok(!(await p.$('#tab-experience #honors')), 'no honors on industry');
+  const m = await b.newPage({ viewport: { width: 390, height: 844 } });
+  for (const h of ['home', 'research', 'podcast']) { await m.goto(BASE + '#' + h); await m.waitForTimeout(400); const [sw, iw] = await m.evaluate(() => [document.documentElement.scrollWidth, innerWidth]); ok(sw <= iw, `no h-scroll at 390 on ${h} (${sw}>${iw})`); }
+  if (process.env.SHOTS) { await p.goto(BASE + '#home'); await p.waitForTimeout(500); await p.screenshot({ path: process.env.SHOTS + '/home.png', fullPage: true }); await p.goto(BASE + '#podcast'); await p.waitForTimeout(1500); await p.screenshot({ path: process.env.SHOTS + '/podcast.png', fullPage: true }); await m.goto(BASE + '#home'); await m.waitForTimeout(400); await m.screenshot({ path: process.env.SHOTS + '/home-phone.png', fullPage: true }); }
+  ok(errs.length === 0, 'console errors: ' + errs.join(' | '));
+  await b.close();
+  if (fails.length) { console.log('FAIL\n- ' + fails.join('\n- ')); process.exit(1); } console.log('PASS (all checks)');
+})();

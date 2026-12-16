@@ -1,5 +1,5 @@
 {
- "savedAt": 1797378683739,
+ "savedAt": 1797379301176,
  "layout": {
   "nav": {
    "life": [
@@ -1864,7 +1864,8 @@
     "text": "Guides on legal terms, in-state tuition and financial aid policies, and mental health support for undocumented students.",
     "link": "https://immigrantsrising.org/resources/"
    }
-  ]
+  ],
+  "podcastSpotify": "https://open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE"
  },
  "pages": {
   "home": {
@@ -1942,7 +1943,9 @@
     "nowText": "Ph.D. candidate · Stanford & SLAC",
     "prevLabel": "Previously",
     "prevText": "Wealthing VC · Nuclear team with Microsoft · Hess",
-    "timeTitle": "Timeline"
+    "timeTitle": "Timeline",
+    "contactTitle": "Let's connect.",
+    "contactText": "Questions about research, investing, mentorship or the podcast? I'd love to hear from you."
    },
    "research": {
     "eyebrow": "Research",
@@ -1951,7 +1954,7 @@
     "note": "Science for a cleaner, fairer tomorrow."
    },
    "experience": {
-    "eyebrow": "Experience",
+    "eyebrow": "Industry",
     "title": "What I've done, <em>at a glance</em>.",
     "intro": "Stanford PhD electrochemist who turns hard tech into investment and business decisions: VC diligence on nuclear startups, a nuclear deployment study for Microsoft, patent commercialization at Stanford, and a hydrogen startup launch.",
     "timeTitle": "Timeline",
@@ -1964,7 +1967,7 @@
     "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027."
    },
    "impact": {
-    "eyebrow": "Community impact",
+    "eyebrow": "Community",
     "title": "People-powered <em>climate</em> solutions.",
     "intro": "I care about who gets to build the clean energy transition. I mentor, advocate and create programs that open doors to higher education, STEM and climate.",
     "note": "More access. More voices. A stronger tomorrow.",
@@ -2113,7 +2116,7 @@
     "ctaText": "I'm always looking for guests working on hydrogen, electrolysis, storage and clean-energy commercialization."
    },
    "resources": {
-    "eyebrow": "Resources",
+    "eyebrow": "For students",
     "title": "Scholarships, fellowships and <em>opportunities</em>.",
     "intro": "A growing list of scholarships, fellowships and programs for first-generation, low-income and undocumented students, from college applications through graduate school. Eligibility rules and deadlines change, so always check each program's own page before you apply.",
     "ctaTitle": "Know a resource that should be here?",
