@@ -1,5 +1,5 @@
 {
- "savedAt": 1797400589801,
+ "savedAt": 1797400956173,
  "layout": {
   "nav": {
    "life": [
@@ -1815,24 +1815,7 @@
     "proof": "Hydrogen Innovators Podcast · 1,000+ listeners per episode"
    }
   ],
-  "proof": [
-   {
-    "value": "175+",
-    "label": "Expert and stakeholder interviews"
-   },
-   {
-    "value": "1,116",
-    "label": "Reactor projects in the market-intelligence platform I built"
-   },
-   {
-    "value": "40+",
-    "label": "Nuclear experts interviewed for an investment thesis"
-   },
-   {
-    "value": "6",
-    "label": "Peer-reviewed papers in electrocatalysis"
-   }
-  ],
+  "proof": [],
   "podcastInfo": [
    {
     "title": "What we talk about",
@@ -2218,7 +2201,7 @@
    "experience": {
     "eyebrow": "Industry",
     "title": "What I've done, <em>at a glance</em>.",
-    "intro": "Stanford PhD electrochemist who turns hard tech into investment and business decisions: VC diligence on nuclear startups, a nuclear deployment study for Microsoft, patent commercialization at Stanford, and a hydrogen startup launch.",
+    "intro": "VC diligence on nuclear startups, a nuclear deployment study for Microsoft, patent commercialization at Stanford, and a hydrogen startup launch.",
     "timeTitle": "Timeline",
     "sideNote": "I read the data behind the claim, then translate it into market size, risk and the next decision.",
     "capTitle": "How I can help",
