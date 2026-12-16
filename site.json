@@ -1,5 +1,5 @@
 {
- "savedAt": 1797457514661,
+ "savedAt": 1797458442298,
  "layout": {
   "nav": {
    "life": [
@@ -1258,7 +1258,7 @@
     "text": "",
     "points": [
      "Ran weekly professional workshops for college students.",
-     "Fundraised $18,000+ to attend the SHPE National Convention."
+     "Fundraised $20,000+ to attend the SHPE National Convention."
     ],
     "group": "advocacy",
     "why": "National conventions and professional workshops are where internships and mentors are found, and cost shouldn’t keep students out."
@@ -1681,6 +1681,26 @@
     "linkLabel": "",
     "photo": "",
     "art": "rings"
+   },
+   {
+    "org": "Beyond Earth Ventures",
+    "headline": "Technical due diligence on an early-stage deal",
+    "kind": "Venture capital",
+    "role": "Technical due diligence",
+    "dates": "",
+    "match": "beyond earth",
+    "brief": "",
+    "points": [
+     "Assessed the technology, risks and claims behind a potential investment for the fund."
+    ],
+    "outcome": "",
+    "skills": "Technical due diligence",
+    "link": "",
+    "linkLabel": "",
+    "photo": "",
+    "art": "lattice",
+    "result": "",
+    "metrics": []
    },
    {
     "org": "OpenMinds × Microsoft",
@@ -2473,7 +2493,7 @@
     "org": "SHPE, University of Rochester",
     "role": "President",
     "dates": "Sept 2018 – May 2022",
-    "what": "Ran weekly professional workshops and fundraised $18,000+ to send students to the SHPE National Convention.",
+    "what": "Ran weekly professional workshops and fundraised $20,000+ to send students to the SHPE National Convention.",
     "era": "rochester"
    },
    {
@@ -2577,6 +2597,17 @@
     ]
    },
    {
+    "org": "SHPE, University of Rochester",
+    "role": "Chapter President",
+    "dates": "Sept 2018 – May 2022",
+    "feature": true,
+    "stats": [
+     "$20K+|raised for the national convention",
+     "20|students I led at the conference"
+    ],
+    "points": []
+   },
+   {
     "org": "Stanford Hydrogen Initiative",
     "role": "Hydrogen Club President",
     "dates": "May 2024 – Present",
@@ -2660,6 +2691,38 @@
     "file": "",
     "case": "technology licensing",
     "badge": "20|abstracts"
+   }
+  ],
+  "pillars": [
+   {
+    "title": "Technical",
+    "icon": "flask",
+    "short": "Ph.D.-level depth in energy hardware.",
+    "points": [
+     "Design and test AEM water electrolyzers",
+     "Technical due diligence on nuclear and hydrogen startups",
+     "Techno-economic and patent analysis"
+    ]
+   },
+   {
+    "title": "Planning",
+    "icon": "spark",
+    "short": "From idea to a well-run program.",
+    "points": [
+     "Hosted 60+ Stanford events, some with 200+ attendees",
+     "Raised $20K+ to bring 20 students to a national conference",
+     "Built an implementation roadmap for nuclear demonstration projects"
+    ]
+   },
+   {
+    "title": "Leadership",
+    "icon": "people",
+    "short": "Teams that deliver.",
+    "points": [
+     "Led a student consulting team on a Microsoft nuclear study",
+     "SHPE chapter president for four years",
+     "President of the Stanford Hydrogen Club"
+    ]
    }
   ]
  },
@@ -2770,8 +2833,8 @@
     "casesIntro": "Click any role for details.",
     "ctaTitle": "Need a technical eye on a hard-tech deal?",
     "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027.",
-    "compTitle": "What I can do",
-    "leadTitle": "Leadership",
+    "compTitle": "What I bring",
+    "leadTitle": "Leadership & events",
     "toolTitle": "Toolkit",
     "delivTitle": "Selected deliverables"
    },
