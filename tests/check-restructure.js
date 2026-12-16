@@ -13,7 +13,7 @@ const ok = (c, m) => { if (!c) fails.push(m); };
   const toc = await p.$$eval('#tab-home .pw-toc', as => as.map(a => a.dataset.tab));
   ok(JSON.stringify(toc) === JSON.stringify(['research', 'experience', 'impact', 'podcast', 'awards', 'resources']), 'home toc: ' + JSON.stringify(toc));
   ok(await p.$('#tab-home a[data-tab="contact"]'), 'home contact link');
-  ok(await p.$('#tab-home img.pw-portrait[src*="me-portrait"]'), 'home portrait');
+  ok(await p.$('#tab-home img.lab-portrait[src*="me-portrait"]'), 'home portrait');
   ok(await p.$('footer a[data-tab="contact"]'), 'footer contact link');
   const visible = async (hash) => { await p.goto(BASE + '#' + hash); await p.waitForTimeout(400); return p.evaluate(() => [...document.querySelectorAll('.panel')].filter(x => !x.hidden).map(x => x.dataset.tab)); };
   ok(JSON.stringify(await visible('publications')) === '["research"]', '#publications -> research');
