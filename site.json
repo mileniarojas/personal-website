@@ -1,5 +1,5 @@
 {
- "savedAt": 1797459963962,
+ "savedAt": 1797460020302,
  "layout": {
   "nav": {
    "life": [
@@ -2714,8 +2714,7 @@
      "Design and test AEM water electrolyzers",
      "Technical due diligence on nuclear and hydrogen startups",
      "Techno-economic and patent analysis"
-    ],
-    "tools": "AEM electrolyzer design & testing, Electrocatalyst synthesis, Electrochemistry, Operando X-ray spectroscopy, Materials characterization (XPS / SEM / XRD / ICP-MS), Python, MATLAB, COMSOL Multiphysics, Salesforce, Jira, Excel"
+    ]
    },
    {
     "title": "Planning",
@@ -2725,8 +2724,7 @@
      "Built an implementation roadmap for nuclear demonstration projects",
      "Planned SHPE's national conference trip for 20 students",
      "Run end-to-end production for the Hydrogen Innovators Podcast"
-    ],
-    "tools": "Technical due diligence, Investment theses, Market sizing, Supply-chain analysis, Techno-economic analysis, Patent & competitive analysis, Expert interviews, Pitch decks"
+    ]
    },
    {
     "title": "Leadership",
@@ -2741,12 +2739,7 @@
     "toolsLabel": "Roles"
    }
   ],
-  "expStats": [
-   "60+|Stanford events hosted",
-   "200+|attendees at our largest events",
-   "$20K+|raised as SHPE president",
-   "20|students I led at a national conference"
-  ]
+  "expStats": []
  },
  "pages": {
   "home": {
