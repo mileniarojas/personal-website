@@ -1,5 +1,5 @@
 {
- "savedAt": 1797451280801,
+ "savedAt": 1797451437521,
  "layout": {
   "nav": {
    "life": [
@@ -2364,7 +2364,8 @@
      "DREAM Scholarship",
      "Darla Ellis Memorial Scholarship",
      "Apple Federal Credit Union Scholarship"
-    ]
+    ],
+    "when": "Before 2018"
    },
    {
     "key": "college",
@@ -2379,7 +2380,8 @@
      "Greene Center Summer Internship Funding Award",
      "Forte Foundation Award",
      "Posse Summer Leadership Award"
-    ]
+    ],
+    "when": "2018 – 2022"
    },
    {
     "key": "grad",
@@ -2393,21 +2395,24 @@
      "RAISE Fellowship",
      "Emerson Consequential Scholars Program",
      "OpenMinds Next Gen Leaders Program"
-    ]
+    ],
+    "when": "2022 – now"
    },
    {
     "key": "any",
     "label": "Guides & support",
     "ask": "Any stage",
     "path": "",
-    "helped": []
+    "helped": [],
+    "when": "Anytime"
    },
    {
     "key": "legal",
     "label": "Legal aid",
     "ask": "Free and low-cost immigration help",
     "path": "",
-    "helped": []
+    "helped": [],
+    "when": "Anytime"
    }
   ],
   "giveBack": [
