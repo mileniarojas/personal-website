@@ -2265,7 +2265,11 @@ const areaCol = k => AREA_COLORS[k] || ["#17643E", "#DDF4E4"];
 /* live publications from OpenAlex (Google Scholar has no API). Never deletes; stored list is the fallback. */
 const LIVE = { patch: {}, extra: [], at: 0 };
 const pubKey = p => (p.link || p.title || "").toLowerCase();
-const allPubs = () => LIVE.extra.concat((PUBLICATIONS || []).map(p => LIVE.patch[pubKey(p)] ? Object.assign({}, p, LIVE.patch[pubKey(p)]) : p));
+/* order: my author position (first author first; co-first counts as first), then published before in-progress, then newest */
+const myPos = p => { if (p.first) return 1; const a = String(p.authors || "").split(";").map(x => x.trim()).filter(Boolean); const i = a.findIndex(x => /rojas\s+mendoza/i.test(x)); return i < 0 ? 99 : i + 1; };
+const STATUS_RANK = { "Peer-reviewed": 0, "Preprint": 1, "Under review": 2, "In preparation": 3 };
+const pubOrder = (a, b) => ((a.cofirst ? 1.5 : myPos(a)) - (b.cofirst ? 1.5 : myPos(b))) || ((STATUS_RANK[a.kind] ?? 4) - (STATUS_RANK[b.kind] ?? 4)) || ((+b.year || 0) - (+a.year || 0));
+const allPubs = () => LIVE.extra.concat((PUBLICATIONS || []).map(p => LIVE.patch[pubKey(p)] ? Object.assign({}, p, LIVE.patch[pubKey(p)]) : p)).sort(pubOrder);
 function liveSync() {
   const id = SITE.data.openalexAuthor; if (!id || window.__editing) return;
   const ctl = new AbortController(); setTimeout(() => ctl.abort(), 12000);
