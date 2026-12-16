@@ -1,5 +1,5 @@
 {
- "savedAt": 1797455657212,
+ "savedAt": 1797455945996,
  "layout": {
   "nav": {
    "life": [
@@ -2517,7 +2517,112 @@
     "sub": "B.S. · 2018 – 2022"
    }
   ],
-  "substack": ""
+  "substack": "",
+  "competencies": [
+   {
+    "title": "Technical due diligence",
+    "icon": "flask",
+    "text": "Pressure-test claims on electrolyzers, catalysts and energy hardware. I build and test these systems myself, so I know which numbers matter.",
+    "where": "Wealthing VC Club · Stanford & SLAC Ph.D."
+   },
+   {
+    "title": "Market & supply-chain strategy",
+    "icon": "chart",
+    "text": "Map value chains, capital gaps and bottlenecks to show where a technology can win and where capital should go.",
+    "where": "Wealthing VC Club · Microsoft nuclear study"
+   },
+   {
+    "title": "IP & commercialization",
+    "icon": "key",
+    "text": "Patent, competitive and market assessments that guide licensing and go-to-market for new technologies.",
+    "where": "Stanford OTL · H2IVE"
+   },
+   {
+    "title": "Techno-economic analysis",
+    "icon": "leaf",
+    "text": "Cost and market models grounded in technology readiness, to test whether an idea can scale.",
+    "where": "H2IVE · Stanford OTL"
+   },
+   {
+    "title": "Team & event leadership",
+    "icon": "people",
+    "text": "Lead teams and run programs that bring students, researchers and industry together, from small workshops to 200+ person events.",
+    "where": "Stanford Events Coordinator · Microsoft team lead · Hydrogen Club"
+   },
+   {
+    "title": "Communication & storytelling",
+    "icon": "mic",
+    "text": "Turn deep science into clear briefs, pitch decks, talks and conversations that non-specialists can act on.",
+    "where": "Hydrogen Innovators Podcast · conference talks"
+   }
+  ],
+  "leadership": [
+   {
+    "org": "Stanford University",
+    "role": "Events Coordinator",
+    "dates": "",
+    "feature": true,
+    "stats": [
+     "60+|events hosted",
+     "200+|attendees at our largest events"
+    ],
+    "points": [
+     "Plan and host events for the Stanford community, from small gatherings to events with 200+ attendees."
+    ]
+   },
+   {
+    "org": "Stanford Hydrogen Initiative",
+    "role": "Hydrogen Club President",
+    "dates": "May 2024 – Present",
+    "points": [
+     "Organize workshops, field trips and networking events that connect students, researchers and industry leaders working on hydrogen.",
+     "Build relationships with startups and corporate partners in the regional hydrogen ecosystem."
+    ]
+   },
+   {
+    "org": "Stanford Hydrogen Innovators Podcast",
+    "role": "Co-host",
+    "dates": "Mar 2025 – Present",
+    "points": [
+     "Interview executives, founders and researchers on hydrogen markets, innovation and commercialization.",
+     "Run end-to-end production: interview prep, audio editing and marketing."
+    ]
+   }
+  ],
+  "toolkit": [
+   {
+    "group": "Business",
+    "items": "Technical due diligence, Investment theses, Market sizing, Supply-chain analysis, Techno-economic analysis, Patent & competitive analysis, Expert interviews, Pitch decks"
+   },
+   {
+    "group": "Technical",
+    "items": "AEM electrolyzer design & testing, Electrocatalyst synthesis, Electrochemistry, Operando X-ray spectroscopy, Materials characterization (XPS, SEM, XRD, ICP-MS)"
+   },
+   {
+    "group": "Software",
+    "items": "Python, MATLAB, COMSOL Multiphysics, Salesforce, Jira, Excel"
+   }
+  ],
+  "deliverables": [
+   {
+    "title": "Accelerating Nuclear Deployment in the U.S.: Addressing Bottlenecks Across the Value Chain",
+    "client": "OpenMinds × Microsoft",
+    "date": "Dec 2025",
+    "kind": "Final report · 25 slides",
+    "text": "Mapped permitting, supply-chain and capital bottlenecks for U.S. light-water and small modular reactors, built capacity projections, and laid out an implementation roadmap for policymakers, investors and operators.",
+    "image": "images/deliverables/openminds.jpg",
+    "file": ""
+   },
+   {
+    "title": "Investing in Nuclear: Mapping the Next Generation of Opportunities",
+    "client": "Wealthing VC Club",
+    "date": "2026",
+    "kind": "Investor deck · 71 slides",
+    "text": "Mapped the nuclear ecosystem, its bottlenecks and capital constraints to show where smaller venture investors can play a role.",
+    "image": "images/deliverables/wealthing.jpg",
+    "file": ""
+   }
+  ]
  },
  "pages": {
   "home": {
@@ -2616,16 +2721,20 @@
    },
    "experience": {
     "eyebrow": "Industry",
-    "title": "What I've done, <em>at a glance</em>.",
+    "title": "Industry &amp; <em>commercialization</em>",
     "intro": "VC diligence on nuclear startups, a nuclear deployment study for Microsoft, patent commercialization at Stanford, and a hydrogen startup launch.",
     "timeTitle": "Timeline",
     "sideNote": "I read the data behind the claim, then translate it into market size, risk and the next decision.",
     "capTitle": "How I can help",
     "capIntro": "For VC funds, startups and corporate teams working on hydrogen, nuclear and electrochemical technologies.",
-    "casesTitle": "Selected work",
-    "casesIntro": "Tap any role for the details.",
+    "casesTitle": "Experience",
+    "casesIntro": "Click any role for details.",
     "ctaTitle": "Need a technical eye on a hard-tech deal?",
-    "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027."
+    "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027.",
+    "compTitle": "Core competencies",
+    "leadTitle": "Leadership & events",
+    "toolTitle": "Toolkit",
+    "delivTitle": "Selected deliverables"
    },
    "impact": {
     "eyebrow": "Community · For students",
