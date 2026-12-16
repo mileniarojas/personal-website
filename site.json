@@ -1,5 +1,5 @@
 {
- "savedAt": 1797455216988,
+ "savedAt": 1797455591946,
  "layout": {
   "nav": {
    "life": [
@@ -2795,6 +2795,11 @@
     "intro": "A growing list of scholarships, fellowships and programs for first-generation, low-income and undocumented students, from college applications through graduate school. Eligibility rules and deadlines change, so always check each program's own page before you apply.",
     "ctaTitle": "Know a resource that should be here?",
     "ctaText": "Send me a note. I'd love to add programs that helped you or your students."
+   },
+   "perspectives": {
+    "title": "<em>Perspectives</em>",
+    "intro": "Short takes on energy, technology and getting new ideas out of the lab and into the world.",
+    "empty": "My first pieces are on the way. Check back soon!"
    }
   }
  }
