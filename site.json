@@ -1,5 +1,5 @@
 {
- "savedAt": 1797390880319,
+ "savedAt": 1797390967308,
  "layout": {
   "nav": {
    "life": [
@@ -2023,11 +2023,6 @@
     "kind": "linkedin",
     "label": "LinkedIn",
     "url": "https://www.linkedin.com/in/mileniarojas/"
-   },
-   {
-    "kind": "orcid",
-    "label": "ORCID",
-    "url": "https://orcid.org/0000-0002-5532-5991"
    }
   ]
  },
