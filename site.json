@@ -1,5 +1,5 @@
 {
- "savedAt": 1797381366500,
+ "savedAt": 1797382501764,
  "layout": {
   "nav": {
    "life": [
@@ -69,6 +69,10 @@
     },
     {
      "id": "affiliations",
+     "show": false
+    },
+    {
+     "id": "teaching",
      "show": false
     }
    ],
@@ -465,7 +469,12 @@
     "authors": "Rojas Mendoza, B. M.; Hannagan, R. T.; Kimuyu, S.; Crago, C. F.; Vargas, A.; Aleman, A. M.; Schröder, J.; Marin, D. H.; Rios Amador, I.; Shim, J.; Nielander, A. C.; Burke Stevens, M.; Jaramillo, T. F.",
     "venue": "EES Catalysis",
     "link": "https://doi.org/10.1039/D6EY00058D",
-    "summary": "Earth-abundant nickel–iron–cobalt anode catalysts tested at high current in zero-gap AEM electrolyzers."
+    "summary": "Earth-abundant nickel–iron–cobalt anode catalysts tested at high current in zero-gap AEM electrolyzers.",
+    "areas": [
+     "fundamentals",
+     "devices"
+    ],
+    "toc": ""
    },
    {
     "year": 2026,
@@ -477,7 +486,12 @@
     "link": "https://doi.org/10.3389/fenrg.2026.1794912",
     "first": false,
     "summary": "Five labs ran the same AEM electrolyzer protocols to measure how reproducible results are, and why they differ.",
-    "cofirst": true
+    "cofirst": true,
+    "areas": [
+     "testing",
+     "devices"
+    ],
+    "toc": ""
    },
    {
     "year": 2026,
@@ -488,7 +502,12 @@
     "link": "https://doi.org/10.1002/aenm.202504936",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "durability",
+     "fundamentals"
+    ],
+    "toc": ""
    },
    {
     "year": 2026,
@@ -499,7 +518,12 @@
     "link": "https://doi.org/10.1021/acscatal.5c09187",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "operando",
+     "beyond"
+    ],
+    "toc": ""
    },
    {
     "year": 2025,
@@ -510,7 +534,12 @@
     "link": "https://doi.org/10.1021/jacs.4c15365",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "fundamentals",
+     "durability"
+    ],
+    "toc": ""
    },
    {
     "year": 2025,
@@ -521,7 +550,12 @@
     "venue": "Energy & Environmental Science 18 (23), 10195–10204",
     "link": "https://doi.org/10.1039/D5EE03891J",
     "first": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "durability",
+     "devices"
+    ],
+    "toc": ""
    },
    {
     "year": 2026,
@@ -532,7 +566,11 @@
     "link": "https://doi.org/10.26434/chemrxiv.15002268/v1",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "durability"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -543,7 +581,12 @@
     "link": "",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "beyond",
+     "fundamentals"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -554,7 +597,12 @@
     "link": "",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "operando",
+     "devices"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -565,7 +613,12 @@
     "link": "",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "fundamentals",
+     "beyond"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -576,7 +629,12 @@
     "venue": "",
     "link": "",
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "operando",
+     "devices"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -587,7 +645,12 @@
     "link": "",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "durability",
+     "beyond"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -598,7 +661,11 @@
     "link": "",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "beyond"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -609,7 +676,12 @@
     "link": "",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "devices",
+     "durability"
+    ],
+    "toc": ""
    },
    {
     "year": "",
@@ -620,7 +692,12 @@
     "link": "",
     "first": false,
     "featured": false,
-    "summary": ""
+    "summary": "",
+    "areas": [
+     "durability",
+     "devices"
+    ],
+    "toc": ""
    }
   ],
   "episodes": [],
@@ -1164,7 +1241,8 @@
     "points": [
      "Founded and lead a summer mentorship program connecting undocumented high school seniors with Stanford graduate students to support college applications and access to higher education.",
      "Oversee program development end to end: mentor recruitment, curriculum design, marketing, budgeting and operations."
-    ]
+    ],
+    "group": "mentorship"
    },
    {
     "org": "Associated Students of Stanford University",
@@ -1176,7 +1254,8 @@
     "points": [
      "Created comprehensive resource sheets for undocumented students.",
      "Served on the hiring committee for the Student Success Coordinator, a role dedicated to supporting undocumented students."
-    ]
+    ],
+    "group": "advocacy"
    },
    {
     "org": "Graduate Life Office",
@@ -1188,7 +1267,8 @@
     "points": [
      "Organize orientation and year-round events that foster connection and inclusion among residents.",
      "Provide emergency support, uphold residence policies, and handle event planning and documentation."
-    ]
+    ],
+    "group": "mentorship"
    },
    {
     "org": "Summer Undergraduate Research Fellowship",
@@ -1197,7 +1277,8 @@
     "dates": "Jun – Sept 2024",
     "icon": "flask",
     "text": "Mentored and supervised two summer undergraduate researchers.",
-    "points": []
+    "points": [],
+    "group": "mentorship"
    },
    {
     "org": "Summer Undergraduate Research Fellowship",
@@ -1206,7 +1287,8 @@
     "dates": "May – Jun 2023",
     "icon": "flask",
     "text": "Read 100+ applications for a highly competitive Stanford summer program with a ~3% acceptance rate.",
-    "points": []
+    "points": [],
+    "group": "mentorship"
    },
    {
     "org": "Stanford School of Engineering",
@@ -1215,7 +1297,8 @@
     "dates": "Mar 2023 – Nov 2024",
     "icon": "spark",
     "text": "Recruited prospective graduate students at conferences including SHPE and AIChE.",
-    "points": []
+    "points": [],
+    "group": "mentorship"
    },
    {
     "org": "Society of Hispanic Professional Engineers, University of Rochester",
@@ -1227,7 +1310,8 @@
     "points": [
      "Ran weekly professional workshops for college students.",
      "Fundraised $18,000+ to attend the SHPE National Convention."
-    ]
+    ],
+    "group": "advocacy"
    },
    {
     "org": "UR DREAMers",
@@ -1239,7 +1323,8 @@
     "points": [
      "Planned events advocating for undocumented students.",
      "Worked with legal aides and advisors to connect students facing immigration challenges with legal resources."
-    ]
+    ],
+    "group": "advocacy"
    }
   ],
   "teaching": [
@@ -1898,7 +1983,93 @@
     "link": "https://immigrantsrising.org/resources/"
    }
   ],
-  "podcastSpotify": "https://open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE"
+  "podcastSpotify": "https://open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE",
+  "researchAreas": [
+   {
+    "key": "fundamentals",
+    "short": "Catalyst fundamentals",
+    "title": "Catalyst fundamentals",
+    "heading": "How earth-abundant catalysts become active",
+    "tab": "nifeco-rde",
+    "figure": "",
+    "text": "Nickel-based catalysts transform into nickel oxyhydroxide before they make oxygen. I study how iron and cobalt change that transformation, and what it means for activity and selectivity.",
+    "points": [
+     "Rotating disk electrode studies of Ni, NiFe and NiFeCo films",
+     "How iron impurities and content shift oxygen evolution",
+     "Linking surface chemistry to device performance"
+    ]
+   },
+   {
+    "key": "devices",
+    "short": "Electrolyzers",
+    "title": "Zero-gap AEM electrolyzers",
+    "heading": "Testing catalysts the way industry would",
+    "tab": "zero-gap",
+    "figure": "",
+    "text": "I built a platform where only catalyst composition changes, then ran Ni–Fe–Co anodes in zero-gap anion exchange membrane electrolyzers at 1 A cm⁻², the conditions that matter for real hydrogen production.",
+    "points": [
+     "Electron-beam deposited films on porous transport layers",
+     "High-current operation in pure water and dilute KOH",
+     "Iridium-free anodes for affordable green hydrogen"
+    ]
+   },
+   {
+    "key": "durability",
+    "short": "Durability",
+    "title": "Durability & degradation",
+    "heading": "Why electrolyzers wear out, and how to stop it",
+    "tab": "zero-gap",
+    "figure": "",
+    "text": "A cheap catalyst is only useful if it lasts. I track how catalysts dissolve, how ionomers break down and how impurities poison devices, so we can design around those failure modes.",
+    "points": [
+     "Online ICP-MS to watch metals dissolve in real time",
+     "Ionomer degradation during impure-water electrolysis",
+     "Protective interlayers and operating strategies"
+    ]
+   },
+   {
+    "key": "testing",
+    "short": "Reproducibility",
+    "title": "Reproducibility & standards",
+    "heading": "Same cell, five labs",
+    "tab": "round-robin",
+    "figure": "",
+    "text": "AEM electrolysis is new enough that there are no standard test protocols. Five institutions ran identical hardware and protocols to measure how much results vary, and why.",
+    "points": [
+     "Co-designed shared test protocols",
+     "Academia, national labs and industry side by side",
+     "Guidance for comparing results across labs"
+    ]
+   },
+   {
+    "key": "operando",
+    "short": "Operando X-rays",
+    "title": "Operando X-ray methods",
+    "heading": "Watching catalysts change while they work",
+    "tab": "synchrotron",
+    "figure": "",
+    "text": "Many catalyst changes reverse the moment a cell is switched off. I'm building a zero-gap electrolyzer for synchrotron X-ray absorption spectroscopy, to see what happens under realistic operation.",
+    "points": [
+     "Cell design for X-ray access at SLAC",
+     "Tracking oxidation state under current",
+     "Connecting structure changes to degradation"
+    ]
+   },
+   {
+    "key": "beyond",
+    "short": "Beyond hydrogen",
+    "title": "Beyond hydrogen",
+    "heading": "Clean chemistry from CO₂, seawater and more",
+    "tab": "more-projects",
+    "figure": "",
+    "text": "Collaborations that use the same electrochemistry toolkit for other clean energy problems, from green methanol to alcohol oxidation and fuel cells.",
+    "points": [
+     "Tandem reactor for methanol from captured CO₂",
+     "Alcohol oxidation and platinum poisoning",
+     "Palladium and oxygen reduction catalysts"
+    ]
+   }
+  ]
  },
  "pages": {
   "home": {
@@ -2002,21 +2173,23 @@
    },
    "impact": {
     "eyebrow": "Community",
-    "title": "People-powered <em>climate</em> solutions.",
+    "title": "Teaching & <em>outreach</em>",
     "intro": "I care about who gets to build the clean energy transition. I mentor, advocate and create programs that open doors to higher education, STEM and climate.",
     "note": "More access. More voices. A stronger tomorrow.",
-    "quote": "Energy solutions are stronger when more people are at the table."
+    "quote": "Energy solutions are stronger when more people are at the table.",
+    "subtitle": "Opening doors to science, engineering and higher education.",
+    "teachIntro": "I've taught electrochemistry at Stanford and tutored math, physics and chemistry at the University of Rochester."
    },
    "publications": {
     "eyebrow": "Publications",
-    "title": "Papers, preprints and <em>work in progress</em>.",
+    "title": "Publication <em>list</em>",
     "intro": "Six peer-reviewed papers on electrocatalysis and water electrolysis, plus a preprint, three manuscripts under review and five in preparation. My name is in bold.",
     "ctaTitle": "Let's build something meaningful.",
     "ctaText": "Whether it's research, partnership, mentorship or a new idea, I'm always glad to connect with people working toward a cleaner future."
    },
    "contact": {
     "eyebrow": "Contact",
-    "title": "Let's build something <em>meaningful</em>.",
+    "title": "Let's <em>connect!</em>",
     "intro": "I'm happy to talk about hydrogen, nuclear, hard-tech diligence, or roles starting mid-2027.",
     "openTitle": "What I'm open to"
    },
@@ -2032,8 +2205,8 @@
    "phd": {
     "overview": {
      "eyebrow": "Research · Ph.D., Stanford & SLAC",
-     "title": "Making green hydrogen <em>cheaper and longer-lasting</em>.",
-     "intro": "In the Jaramillo Lab at Stanford and SLAC, working with Prof. Thomas Jaramillo and Dr. Michaela Burke Stevens, I ask a practical question: can abundant metals like nickel, iron and cobalt replace iridium in anion exchange membrane water electrolyzers, and what makes them wear out? New to the field? Start with the crash course.",
+     "title": "Research",
+     "intro": "In the Jaramillo Lab at Stanford and SLAC, working with Prof. Thomas Jaramillo and Dr. Michaela Burke Stevens, I ask a practical question: can abundant metals like nickel, iron and cobalt replace iridium in water electrolyzers, and what makes them wear out? My work spans six connected areas.",
      "cvText": "My full CV with publications, presentations, honors and experience.",
      "projectsTitle": "Projects",
      "techTitle": "Techniques I use",
