@@ -1,5 +1,5 @@
 {
- "savedAt": 1797457163111,
+ "savedAt": 1797457514661,
  "layout": {
   "nav": {
    "life": [
@@ -2523,37 +2523,43 @@
     "title": "Technical due diligence",
     "icon": "flask",
     "text": "Pressure-test claims on electrolyzers, catalysts and energy hardware. I build and test these systems myself, so I know which numbers matter.",
-    "where": "Wealthing VC Club · Stanford & SLAC Ph.D."
+    "where": "Wealthing VC Club · Stanford & SLAC Ph.D.",
+    "short": "Vet the science behind energy deals."
    },
    {
     "title": "Market & supply-chain strategy",
     "icon": "chart",
     "text": "Map value chains, capital gaps and bottlenecks to show where a technology can win and where capital should go.",
-    "where": "Wealthing VC Club · Microsoft nuclear study"
+    "where": "Wealthing VC Club · Microsoft nuclear study",
+    "short": "Find where a technology can win."
    },
    {
     "title": "IP & commercialization",
     "icon": "key",
     "text": "Patent, competitive and market assessments that guide licensing and go-to-market for new technologies.",
-    "where": "Stanford OTL · H2IVE"
+    "where": "Stanford OTL · H2IVE",
+    "short": "Turn patents into products and licenses."
    },
    {
     "title": "Techno-economic analysis",
     "icon": "leaf",
     "text": "Cost and market models grounded in technology readiness, to test whether an idea can scale.",
-    "where": "H2IVE · Stanford OTL"
+    "where": "H2IVE · Stanford OTL",
+    "short": "Test whether an idea can scale."
    },
    {
     "title": "Team & event leadership",
     "icon": "people",
     "text": "Lead teams and run programs that bring students, researchers and industry together, from small workshops to 200+ person events.",
-    "where": "Stanford Events Coordinator · Microsoft team lead · Hydrogen Club"
+    "where": "Stanford Events Coordinator · Microsoft team lead · Hydrogen Club",
+    "short": "Lead teams and run 200+ person events."
    },
    {
     "title": "Communication & storytelling",
     "icon": "mic",
     "text": "Turn deep science into clear briefs, pitch decks, talks and conversations that non-specialists can act on.",
-    "where": "Hydrogen Innovators Podcast · conference talks"
+    "where": "Hydrogen Innovators Podcast · conference talks",
+    "short": "Make deep tech clear for decision-makers."
    }
   ],
   "leadership": [
@@ -2611,7 +2617,8 @@
     "kind": "Final report · 25 slides",
     "text": "Mapped permitting, supply-chain and capital bottlenecks for U.S. light-water and small modular reactors, built capacity projections, and laid out an implementation roadmap for policymakers, investors and operators.",
     "image": "images/deliverables/openminds.jpg",
-    "file": ""
+    "file": "",
+    "case": "openminds"
    },
    {
     "title": "Investing in Nuclear: Mapping the Next Generation of Opportunities",
@@ -2620,7 +2627,8 @@
     "kind": "Investor deck · 71 slides",
     "text": "Mapped the nuclear ecosystem, its bottlenecks and capital constraints to show where smaller venture investors can play a role.",
     "image": "images/deliverables/wealthing.jpg",
-    "file": ""
+    "file": "",
+    "case": "wealthing"
    },
    {
     "title": "Metal Hydride Hydrogen Storage: Enabling Firm Renewable Hydrogen Anywhere",
@@ -2629,7 +2637,8 @@
     "kind": "Investor pitch · 32 slides",
     "text": "Made the case for solid-state metal hydride hydrogen storage, from the storage gap in green hydrogen and expert interviews to first markets in data-center backup power and green ammonia, plus the business model.",
     "image": "images/deliverables/h2ive.jpg",
-    "file": ""
+    "file": "",
+    "case": "h2ive"
    },
    {
     "title": "Introduction to Quantum Computing Opportunities at Hess",
@@ -2638,7 +2647,19 @@
     "kind": "Final presentation · 59 slides",
     "text": "Assessed what quantum computing can and can't yet do for oil and gas operations and optimization, supported a tech pilot with Quantinuum, and recommended next steps.",
     "image": "images/deliverables/hess.jpg",
-    "file": ""
+    "file": "",
+    "case": "hess"
+   },
+   {
+    "title": "Techfinder marketing abstracts",
+    "client": "Stanford OTL",
+    "date": "2025 – 2026",
+    "kind": "Techfinder marketing abstracts · 20 inventions",
+    "text": "energy, fusion, critical minerals, materials, medical devices, photonics and AI",
+    "image": "",
+    "file": "",
+    "case": "technology licensing",
+    "badge": "20|abstracts"
    }
   ]
  },
@@ -2740,7 +2761,7 @@
    "experience": {
     "eyebrow": "Industry",
     "title": "Industry &amp; <em>commercialization</em>",
-    "intro": "VC diligence on nuclear startups, a nuclear deployment study for Microsoft, patent commercialization at Stanford, and a hydrogen startup launch.",
+    "intro": "Ph.D. electrochemist who turns hard tech into investment and business decisions.",
     "timeTitle": "Timeline",
     "sideNote": "I read the data behind the claim, then translate it into market size, risk and the next decision.",
     "capTitle": "How I can help",
@@ -2749,8 +2770,8 @@
     "casesIntro": "Click any role for details.",
     "ctaTitle": "Need a technical eye on a hard-tech deal?",
     "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027.",
-    "compTitle": "Core competencies",
-    "leadTitle": "Leadership & events",
+    "compTitle": "What I can do",
+    "leadTitle": "Leadership",
     "toolTitle": "Toolkit",
     "delivTitle": "Selected deliverables"
    },
