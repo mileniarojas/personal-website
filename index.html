@@ -2372,7 +2372,7 @@ function pubCards() {
 function rPubs() {
   const talks = SITE.data.talks || [], sch = (CONTACT || []).find(c => /scholar/i.test(c.label || ""));
   return composePanel("publications", [
-    { id: "intro", name: "Banner + filters", html: `<section class="lab-banner bleed" style="--band:#E2F0FF"><div class="lab-banner-in">${pt("work.publications.title", "h2")}${pt("work.publications.intro", "p", "lab-banner-p")}${pubStats()}${sch && sch.link ? `<p class="lab-banner-p"><a class="lab-btn small" href="${esc(sch.link)}" target="_blank" rel="noopener">My Google Scholar profile →</a></p>` : ""}<p class="lab-src">This list updates itself from OpenAlex, an open index of research papers. Citation counts can differ slightly from Google Scholar.</p></div></section>${areaTimeline(true, "pubs")}` },
+    { id: "intro", name: "Banner + filters", html: `<section class="lab-banner bleed" style="--band:#E2F0FF"><div class="lab-banner-in">${pt("work.publications.title", "h2")}${pt("work.publications.intro", "p", "lab-banner-p")}${pubStats()}${sch && sch.link ? `<p class="lab-banner-p"><a class="lab-btn small" href="${esc(sch.link)}" target="_blank" rel="noopener">My Google Scholar profile →</a></p>` : ""}</div></section>${areaTimeline(true, "pubs")}` },
     { id: "list", name: "Publications", html: `<section class="lab-pubs" id="pub-grid">${pubCards()}</section>` },
     { id: "talks", name: "Talks & presentations", html: talks.length ? `<section class="rs-talks"><h3 class="pw-label">Talks &amp; presentations</h3>${rowsList(talks.map(t => ({ title: t.title, org: [t.kind, t.event].filter(Boolean).join(" · "), date: t.date, link: t.link })), 0)}</section>` : "" }
   ]) + rNext("publications");
