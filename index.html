@@ -2499,7 +2499,6 @@ function renderExperience() {
     { id: "skills", name: "Skills", html: `<section class="pw-skills"><h3 class="pw-label">Toolkit</h3><div>${(SITE.data.skills || []).map(g => `<div><h4>${esc(g.group)}</h4><p>${String(g.items || "").split(",").map(x => `<span class="pw-tag">${esc(x.trim())}</span>`).join("")}</p></div>`).join("")}</div></section>` },
     { id: "teaching", name: "Teaching", html: `<section><h3 class="pw-label">Teaching</h3>${rowsList((SITE.data.teaching || []).map(t => ({ title: t.course, org: t.where, dates: t.dates })), true)}</section>` },
     { id: "affiliations", name: "Professional affiliations", html: `<section><h3 class="pw-label">Professional affiliations</h3><p>${(SITE.data.affiliations || []).map(a => `<span class="pw-tag">${esc(a.name)}${a.since ? ` · since ${esc(a.since)}` : ""}</span>`).join("")}</p></section>` },
-    { id: "cta", name: "Hire me note", html: `<section class="xa-cta"><div>${pt(EP("ctaTitle"), "h3")}${pt(EP("ctaText"), "p")}</div><a class="pw-btn" href="#contact" data-tab="contact">Get in touch →</a></section>` }
   ]);
 }
 
