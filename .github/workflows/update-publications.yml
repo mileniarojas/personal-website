@@ -1,0 +1,35 @@
+name: Update publications
+
+# Every Monday, refresh the stored publication list and citation counts from OpenAlex
+# (the website also refreshes live in visitors' browsers; this keeps the saved copy current).
+on:
+  schedule:
+    - cron: "17 14 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh from OpenAlex
+        run: |
+          cp site.json /tmp/before.json
+          python3 tools/update_publications.py
+          if ! python3 -c "import json,sys; a=json.load(open('/tmp/before.json')); b=json.load(open('site.json')); a.pop('savedAt',None); b.pop('savedAt',None); sys.exit(0 if a==b else 1)"; then
+            python3 tools/sync.py
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site.json index.html
+            git commit -m "Update publications from OpenAlex"
+            git push
+          else
+            git checkout -- site.json
+            echo "No changes"
+          fi

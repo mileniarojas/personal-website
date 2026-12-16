@@ -1,5 +1,5 @@
 {
- "savedAt": 1797382501764,
+ "savedAt": 1797383074394,
  "layout": {
   "nav": {
    "life": [
@@ -474,7 +474,8 @@
      "fundamentals",
      "devices"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 4
    },
    {
     "year": 2026,
@@ -491,7 +492,8 @@
      "testing",
      "devices"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 6
    },
    {
     "year": 2026,
@@ -507,7 +509,8 @@
      "durability",
      "fundamentals"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 7
    },
    {
     "year": 2026,
@@ -523,7 +526,8 @@
      "operando",
      "beyond"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 0
    },
    {
     "year": 2025,
@@ -539,7 +543,8 @@
      "fundamentals",
      "durability"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 25
    },
    {
     "year": 2025,
@@ -555,7 +560,8 @@
      "durability",
      "devices"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 27
    },
    {
     "year": 2026,
@@ -570,7 +576,8 @@
     "areas": [
      "durability"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 0
    },
    {
     "year": "",
@@ -589,12 +596,12 @@
     "toc": ""
    },
    {
-    "year": "",
-    "kind": "Under review",
-    "title": "Tracking Ir Dynamics with Operando X-Ray Absorption Spectroscopy in Pure-Water-Fed Zero-Gap Electrolyzers at Commercially Relevant Conditions",
+    "year": 2026,
+    "kind": "Peer-reviewed",
+    "title": "Insights into Ir dynamics via operando X-ray absorption spectroscopy in industrially relevant zero-gap water electrolyzers",
     "authors": "Hannagan, R. T.; Hersbach, T. J. P.; Marin, D. H.; Lee, S.-W.; Atwa, M.; Rios Amador, I.; Rojas Mendoza, B. M.; Schröder, J.; Kamat, G. A.; Perryman, J. T.; Nelson Weker, J.; Nielander, A. C.; Burke Stevens, M.; Sokaras, D.; Jaramillo, T. F.",
     "venue": "Energy & Environmental Science",
-    "link": "",
+    "link": "https://doi.org/10.1039/d6ee03447k",
     "first": false,
     "featured": false,
     "summary": "",
@@ -602,15 +609,16 @@
      "operando",
      "devices"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 3
    },
    {
-    "year": "",
-    "kind": "Under review",
-    "title": "Material Dynamics of Nickel (Oxy)hydroxide as an Electrochemical Alcohol Oxidation Catalyst",
+    "year": 2026,
+    "kind": "Peer-reviewed",
+    "title": "Identifying Material Dynamics of Nickel (Oxy)hydroxide with X-ray Absorption Spectroscopy during Electrochemical Alcohol and Aldehyde Oxidation Catalysis",
     "authors": "Siboonruang, T.; Hannagan, R. T.; Aleman, A. M.; Crago, C. F.; Schröder, J.; Vargas, A.; Rojas Mendoza, B. M.; Rios Amador, I.; Yan, K.; Jaramillo, T. F.; Hoffman, A.; Tang, M.; Burke Stevens, M.",
     "venue": "Journal of the American Chemical Society",
-    "link": "",
+    "link": "https://doi.org/10.1021/jacs.6c17346",
     "first": false,
     "featured": false,
     "summary": "",
@@ -618,7 +626,8 @@
      "fundamentals",
      "beyond"
     ],
-    "toc": ""
+    "toc": "",
+    "cites": 0
    },
    {
     "year": "",
@@ -2069,7 +2078,8 @@
      "Palladium and oxygen reduction catalysts"
     ]
    }
-  ]
+  ],
+  "openalexAuthor": "A5109766006"
  },
  "pages": {
   "home": {
@@ -2183,7 +2193,7 @@
    "publications": {
     "eyebrow": "Publications",
     "title": "Publication <em>list</em>",
-    "intro": "Six peer-reviewed papers on electrocatalysis and water electrolysis, plus a preprint, three manuscripts under review and five in preparation. My name is in bold.",
+    "intro": "Papers on electrocatalysis, water electrolysis and clean chemistry, from published work to manuscripts in progress. My name is in bold. Filter by research area below.",
     "ctaTitle": "Let's build something meaningful.",
     "ctaText": "Whether it's research, partnership, mentorship or a new idea, I'm always glad to connect with people working toward a cleaner future."
    },
