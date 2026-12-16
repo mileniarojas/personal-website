@@ -1,5 +1,5 @@
 {
- "savedAt": 1797459295588,
+ "savedAt": 1797459361642,
  "layout": {
   "nav": {
    "life": [
@@ -1701,7 +1701,9 @@
     "photo": "",
     "art": "lattice",
     "result": "",
-    "metrics": []
+    "metrics": [],
+    "site": "https://beyondearth.vc/",
+    "logo": "beyondearth.vc"
    },
    {
     "org": "OpenMinds × Microsoft",
@@ -1758,7 +1760,13 @@
     "linkLabel": "",
     "photo": "",
     "art": "grid",
-    "site": "https://otl.stanford.edu/"
+    "site": "https://otl.stanford.edu/",
+    "links": [
+     {
+      "label": "Techfinder",
+      "url": "https://techfinder.stanford.edu/"
+     }
+    ]
    },
    {
     "org": "H2IVE",
