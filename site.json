@@ -1,5 +1,5 @@
 {
- "savedAt": 1797383579301,
+ "savedAt": 1797383779738,
  "layout": {
   "nav": {
    "life": [
@@ -628,85 +628,6 @@
     ],
     "toc": "",
     "cites": 0
-   },
-   {
-    "year": "",
-    "kind": "In preparation",
-    "first": true,
-    "title": "Operando Co Measurements in Industrially Relevant Devices",
-    "authors": "Rojas Mendoza, B. M.; Hannagan, R. T.; Kimuyu, S.; Crago, C. F.; Vargas, A.; Aleman, A. M.; Schröder, J.; Marin, D. H.; Rios Amador, I.; Shim, J.; Nielander, A. C.; Jaramillo, T. F.",
-    "venue": "",
-    "link": "",
-    "featured": false,
-    "summary": "",
-    "areas": [
-     "operando",
-     "devices"
-    ],
-    "toc": ""
-   },
-   {
-    "year": "",
-    "kind": "In preparation",
-    "title": "Poison Control: Mitigation of Platinum Poisoning via Dissolved Gas and Dynamic Potentials for Durable Ethanol Oxidation",
-    "authors": "Crago, C. F.; Vargas, A.; Matthews, J. E.; Rojas Mendoza, B. M.; Cornejo-Carrillo, Y. E.; Zander, J.; Aleman, A. M.; Erdem, E.; Rios Amador, I.; Lee, D. U.; Jaramillo, T. F.",
-    "venue": "",
-    "link": "",
-    "first": false,
-    "featured": false,
-    "summary": "",
-    "areas": [
-     "durability",
-     "beyond"
-    ],
-    "toc": ""
-   },
-   {
-    "year": "",
-    "kind": "In preparation",
-    "title": "Tandem Reactor for Green Methanol Production Using Captured CO₂ and Renewable H₂",
-    "authors": "Chen, J.; Rojas Mendoza, B. M.; Horner, O.; Tran, N.; Erdem, E.; Lee, D. U.; Jaramillo, T. F.",
-    "venue": "",
-    "link": "",
-    "first": false,
-    "featured": false,
-    "summary": "",
-    "areas": [
-     "beyond"
-    ],
-    "toc": ""
-   },
-   {
-    "year": "",
-    "kind": "In preparation",
-    "title": "Concentration-Dependent Electrochemical Performance of Bipolar-Membrane Impure-Water Electrolyzers Using Four-Electrode Probing",
-    "authors": "Marin, D. H.; Rojas Mendoza, B. M.; Rios Amador, I.; Hannagan, R. T.; Vargas, A.; Chen, L.; Lee, D. U.; Nielander, A. C.; Boettcher, S. W.; Jaramillo, T. F.",
-    "venue": "",
-    "link": "",
-    "first": false,
-    "featured": false,
-    "summary": "",
-    "areas": [
-     "devices",
-     "durability"
-    ],
-    "toc": ""
-   },
-   {
-    "year": "",
-    "kind": "In preparation",
-    "title": "Probing Anode Degradation in Anion Exchange Membrane Water Electrolyzers with Online Inductively Coupled Plasma Mass Spectrometry",
-    "authors": "Hannagan, R. T.; Cartagena, V.; Yan, K.; Aleman, A. M.; Marin, D. H.; Rojas Mendoza, B. M.; Rios Amador, I.; Nielander, A. C.; Burke Stevens, M.; Jaramillo, T. F.",
-    "venue": "",
-    "link": "",
-    "first": false,
-    "featured": false,
-    "summary": "",
-    "areas": [
-     "durability",
-     "devices"
-    ],
-    "toc": ""
    }
   ],
   "episodes": [],
