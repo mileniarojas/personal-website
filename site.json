@@ -1,5 +1,5 @@
 {
- "savedAt": 1797390538078,
+ "savedAt": 1797390652887,
  "layout": {
   "nav": {
    "life": [
@@ -2070,7 +2070,7 @@
   "work": {
    "home": {
     "eyebrow": "Chemical engineering · Stanford & SLAC",
-    "title": "Clean energy, from lab to market",
+    "title": "Passionate about innovative energy technology",
     "intro": "I’m a Ph.D. candidate in Chemical Engineering at Stanford, working with Prof. Thomas Jaramillo at the SUNCAT Center. I develop earth-abundant catalysts for anion exchange membrane water electrolysis and study what limits their performance and durability. I earned my B.S. in Chemical Engineering from the University of Rochester in 2022.<br><br>I’m also interested in bringing hydrogen and nuclear technologies to market. At Stanford’s Office of Technology Licensing, I assess the commercial potential of early-stage inventions. I co-led a project with Microsoft on barriers to U.S. nuclear deployment, and at Wealthing VC Club I built an investment thesis on the nuclear supply chain.<br><br>Reach out to collaborate, talk energy, or just connect!",
     "note": "Clean energy. Stronger communities. A brighter tomorrow.",
     "cta": "Explore my work",
@@ -2083,7 +2083,7 @@
     "timeTitle": "Timeline",
     "contactTitle": "Let's connect.",
     "contactText": "Questions about research, investing, mentorship or the podcast? I'd love to hear from you.",
-    "heroLine": "I make green hydrogen cheaper and longer-lasting, and help clean energy technologies reach the real world through investment and commercialization."
+    "heroLine": "I research catalysts for green hydrogen and explore how new energy technologies make their way from the lab to the real world."
    },
    "research": {
     "eyebrow": "Research",
