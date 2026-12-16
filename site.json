@@ -1,5 +1,5 @@
 {
- "savedAt": 1797451902485,
+ "savedAt": 1797452311999,
  "layout": {
   "nav": {
    "life": [
@@ -2428,14 +2428,71 @@
     "link": "https://dream-project.org/"
    },
    {
-    "name": "SHPE",
-    "text": "The Society of Hispanic Professional Engineers supports Hispanic students and professionals in STEM through scholarships, chapters and conventions. I led SHPE at Rochester and received two SHPE scholarships.",
-    "link": "https://shpe.org/"
-   },
-   {
     "name": "Path2Papers",
     "text": "Helps DACA and undocumented students and graduates find pathways to work authorization and legal status after college.",
     "link": "https://www.path2papers.org/"
+   }
+  ],
+  "advocacy": [
+   {
+    "org": "Pathways to Dreams",
+    "role": "Founder",
+    "dates": "May 2023 – Present",
+    "what": "A summer mentorship program pairing undocumented high school seniors with Stanford graduate students to support college applications."
+   },
+   {
+    "org": "IDEAS at Stanford",
+    "role": "Member",
+    "dates": "",
+    "what": "A student organization that supports the undocumented community at Stanford."
+   },
+   {
+    "org": "Associated Students of Stanford University",
+    "role": "Director of DEI",
+    "dates": "May 2023 – Jun 2024",
+    "what": "Created resource sheets for undocumented students and served on the hiring committee for a Student Success Coordinator dedicated to supporting them."
+   },
+   {
+    "org": "Miles4Migrants · FWD.us",
+    "role": "Intern",
+    "dates": "Jan – May 2021",
+    "what": "Booked 100+ donor-funded flights for refugees and asylum seekers to reunite with their families, and built a new intern onboarding program."
+   },
+   {
+    "org": "UR DREAMers",
+    "role": "Vice President",
+    "dates": "Sept 2018 – May 2022",
+    "what": "Planned advocacy events for undocumented students and connected students facing immigration challenges with legal resources."
+   },
+   {
+    "org": "SHPE, University of Rochester",
+    "role": "President",
+    "dates": "Sept 2018 – May 2022",
+    "what": "Ran weekly professional workshops and fundraised $18,000+ to send students to the SHPE National Convention."
+   },
+   {
+    "org": "Stanford School of Engineering",
+    "role": "Graduate Recruiter",
+    "dates": "Mar 2023 – Nov 2024",
+    "what": "Recruited prospective graduate students at conferences including SHPE and AIChE."
+   },
+   {
+    "org": "Graduate Life Office, Stanford",
+    "role": "Community Associate",
+    "dates": "Mar 2023 – Present",
+    "what": "Organize events and provide support that build connection and inclusion among graduate residents."
+   },
+   {
+    "org": "Summer Undergraduate Research Fellowship",
+    "role": "Mentor",
+    "dates": "Jun – Sept 2024",
+    "what": "Mentored and supervised two summer undergraduate researchers."
+   },
+   {
+    "org": "Summer Undergraduate Research Fellowship",
+    "role": "Admissions committee",
+    "dates": "May – Jun 2023",
+    "what": "Read 100+ applications for a competitive Stanford summer research program."
    }
   ]
  },
@@ -2561,11 +2618,11 @@
     "resIntro": "Scholarships, fellowships and programs for first-generation, low-income and undocumented students. Eligibility rules and deadlines change, so always check each program’s own page before you apply.",
     "mineTitle": "Scholarships & fellowships I’ve received",
     "moreTitle": "More opportunities",
-    "giveTitle": "Resources I’ve built",
+    "giveTitle": "My community & advocacy work",
     "orgsTitle": "Organizations I support",
     "orgsIntro": "Organizations I’ve worked with that I think are especially valuable. If you’re able to, consider donating.",
-    "pull": "Education is a fundamental right.",
-    "badges": "First-generation · Low-income · DACA recipient · From Bolivia"
+    "pull": "Education is a fundamental right, regardless of where you were born, your immigration status, or socioeconomic background.",
+    "roadTitle": "Resources that have helped me along my path"
    },
    "publications": {
     "eyebrow": "Publications",
