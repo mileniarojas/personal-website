@@ -1,5 +1,5 @@
 {
- "savedAt": 1797385160708,
+ "savedAt": 1797385262593,
  "layout": {
   "nav": {
    "life": [
@@ -566,8 +566,8 @@
     "first": false,
     "summary": "",
     "areas": [
-     "durability",
-     "devices"
+     "fundamentals",
+     "durability"
     ],
     "toc": "img/toc/ionomer.jpg",
     "cites": 27,
@@ -637,7 +637,8 @@
     "featured": false,
     "summary": "",
     "areas": [
-     "fundamentals"
+     "fundamentals",
+     "operando"
     ],
     "toc": "img/toc/nioh-xas.jpg",
     "cites": 0,
