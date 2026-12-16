@@ -1,5 +1,5 @@
 {
- "savedAt": 1797453141759,
+ "savedAt": 1797455139005,
  "layout": {
   "nav": {
    "life": [
@@ -2460,7 +2460,7 @@
     "role": "Intern",
     "dates": "Jan – May 2021",
     "what": "Booked 100+ donor-funded flights for refugees and asylum seekers to reunite with their families, and built a new intern onboarding program.",
-    "era": "beyond"
+    "era": "rochester"
    },
    {
     "org": "UR DREAMers",
@@ -2515,11 +2515,6 @@
     "key": "rochester",
     "label": "University of Rochester",
     "sub": "B.S. · 2018 – 2022"
-   },
-   {
-    "key": "beyond",
-    "label": "Beyond campus",
-    "sub": "Nonprofit work"
    }
   ]
  },
