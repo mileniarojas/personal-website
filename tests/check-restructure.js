@@ -27,6 +27,10 @@ const ok = (c, m) => { if (!c) fails.push(m); };
   ok(!(await p.$('#tab-experience #honors')), 'no honors on industry');
   const m = await b.newPage({ viewport: { width: 390, height: 844 } });
   for (const h of ['home', 'research', 'podcast']) { await m.goto(BASE + '#' + h); await m.waitForTimeout(400); const [sw, iw] = await m.evaluate(() => [document.documentElement.scrollWidth, innerWidth]); ok(sw <= iw, `no h-scroll at 390 on ${h} (${sw}>${iw})`); }
+  { await m.goto(BASE + '#resources'); await m.waitForTimeout(400); const [nsw, ncw] = await m.$eval('.links.work-only', e => [e.scrollWidth, e.clientWidth]); ok(nsw <= ncw, `phone menu fits (${nsw}>${ncw})`); }
+  { const q = await b.newPage({ viewport: { width: 1280, height: 900 } }); await q.route(/spotify/, r => r.abort()); await q.goto(BASE + '#podcast'); await q.waitForTimeout(500);
+    const btn = q.locator('#tab-podcast a[href*="open.spotify.com/show/"]'); ok(await btn.isVisible(), 'spotify button visible when embed blocked');
+    const [by, fy] = await q.evaluate(() => [document.querySelector('#tab-podcast a[href*="open.spotify.com/show/"]').getBoundingClientRect().top, document.querySelector('#tab-podcast .pw-spotify').getBoundingClientRect().top]); ok(by < fy, 'spotify button above player'); await q.close(); }
   if (process.env.SHOTS) { await p.goto(BASE + '#home'); await p.waitForTimeout(500); await p.screenshot({ path: process.env.SHOTS + '/home.png', fullPage: true }); await p.goto(BASE + '#podcast'); await p.waitForTimeout(1500); await p.screenshot({ path: process.env.SHOTS + '/podcast.png', fullPage: true }); await m.goto(BASE + '#home'); await m.waitForTimeout(400); await m.screenshot({ path: process.env.SHOTS + '/home-phone.png', fullPage: true }); }
   ok(errs.length === 0, 'console errors: ' + errs.join(' | '));
   await b.close();

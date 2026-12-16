@@ -19,6 +19,7 @@
 .pw-listen { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; }
 @media (max-width: 900px) { .pw-tocs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 560px) { .pw-tocs { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 860px) { body .pill .links.work-only { flex-wrap: wrap; justify-content: center; overflow: visible; row-gap: 2px; } }
 </style><style>body:not(.editing) .rs-fig:not(.has){display:none}</style>
 <style>.pw-open .pw-tag{justify-self:start}</style>
 <style>.pw-home-time{padding-block:48px}</style>
@@ -2115,7 +2116,7 @@ function renderWork() {
   const podEps = EPISODES || [], podLink = SITE.data.podcastLink || "", spotId = (String(SITE.data.podcastSpotify || "").match(/show\/([A-Za-z0-9]+)/) || [])[1];
   panels.podcast.innerHTML = composePanel("podcast", [
     { id: "intro", name: "Intro", html: `<section class="pw-split">${whead("work.podcast")}<div class="pw-photo-note">${wph(wphoto("podcast"), "Podcast photo", "tall", "rings")}</div></section>` },
-    { id: "about", name: "About the show", html: `<section><div class="pw-open">${(SITE.data.podcastInfo || []).map(o => `<article><h4>${esc(o.title)}</h4><p>${esc(o.text)}</p></article>`).join("")}</div>${spotId ? `<div class="pw-spotify"><iframe title="Latest Stanford Hydrogen Innovators Podcast episodes on Spotify" src="https://open.spotify.com/embed/show/${spotId}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>` : ""}<p class="pw-listen">${spotId ? `<a class="pw-btn" href="https://open.spotify.com/show/${spotId}" target="_blank" rel="noopener">Listen on Spotify ↗</a>` : ""}${podLink ? `<a class="pw-more" href="${esc(podLink)}" target="_blank" rel="noopener">About the podcast at Stanford ↗</a>` : ""}</p></section>` },
+    { id: "about", name: "About the show", html: `<section><div class="pw-open">${(SITE.data.podcastInfo || []).map(o => `<article><h4>${esc(o.title)}</h4><p>${esc(o.text)}</p></article>`).join("")}</div><p class="pw-listen">${spotId ? `<a class="pw-btn" href="https://open.spotify.com/show/${spotId}" target="_blank" rel="noopener">Listen on Spotify ↗</a>` : ""}${podLink ? `<a class="pw-more" href="${esc(podLink)}" target="_blank" rel="noopener">About the podcast at Stanford ↗</a>` : ""}</p>${spotId ? `<div class="pw-spotify"><iframe title="Latest Stanford Hydrogen Innovators Podcast episodes on Spotify" src="https://open.spotify.com/embed/show/${spotId}" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe></div>` : ""}</section>` },
     { id: "episodes", name: "Episodes", html: podEps.length ? `<section><h3 class="pw-label">Episodes</h3><div class="pw-box">${podEps.map(e => `<article class="pw-pub">${wIcon("mic", "pw-mini")}<div><h4>${e.link ? `<a href="${esc(e.link)}" target="_blank" rel="noopener">${esc(e.title)}</a>` : esc(e.title)}</h4><span class="pw-meta">${esc([e.guest, e.date].filter(Boolean).join(" · "))}</span></div></article>`).join("")}</div></section>` : "" },
     { id: "cta", name: "Suggest a guest", html: `<section><div class="pw-cta">${pt("work.podcast.ctaTitle", "h3")}${pt("work.podcast.ctaText", "p")}<a class="pw-btn light" href="#contact" data-tab="contact">Get in touch →</a>${SPRIG}</div></section>` }
   ]);
