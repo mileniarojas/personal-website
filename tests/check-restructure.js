@@ -9,7 +9,7 @@ const ok = (c, m) => { if (!c) fails.push(m); };
   const errs = []; p.on('pageerror', e => errs.push(e.message)); p.on('console', m => { if (m.type() === 'error' && !/spotify|Failed to load resource/i.test(m.text())) errs.push(m.text()); });
   await p.goto(BASE); await p.waitForTimeout(800);
   const labels = await p.$$eval('.links.work-only a', as => as.filter(a => a.offsetParent).map(a => a.textContent.trim()));
-  ok(JSON.stringify(labels) === JSON.stringify(['Home', 'Research', 'Industry', 'Community', 'Podcast', 'Awards & News', 'For Students', 'Contact me']), 'nav labels: ' + JSON.stringify(labels));
+  ok(JSON.stringify(labels) === JSON.stringify(['Home', 'Research', 'Industry', 'Community', 'Podcast', 'Awards & News', 'For Students', 'Contact']), 'nav labels: ' + JSON.stringify(labels));
   const toc = await p.$$eval('#tab-home .pw-toc', as => as.map(a => a.dataset.tab));
   ok(JSON.stringify(toc) === JSON.stringify(['research', 'experience', 'impact', 'podcast', 'awards', 'resources']), 'home toc: ' + JSON.stringify(toc));
   ok(await p.$('#tab-home a[data-tab="contact"]'), 'home contact link');
