@@ -1,5 +1,5 @@
 {
- "savedAt": 1797391684557,
+ "savedAt": 1797392268612,
  "layout": {
   "nav": {
    "life": [
@@ -477,7 +477,10 @@
     "toc": "img/toc/nifeco.jpg",
     "cites": 4,
     "tocCredit": "Figure 1: Rojas Mendoza et al., EES Catal. 2026 (CC BY-NC 4.0)",
-    "pdf": "files/papers/RojasMendoza-2026-EESCatal-NiFeCo-zero-gap-AEMWE.pdf"
+    "pdf": "files/papers/RojasMendoza-2026-EESCatal-NiFeCo-zero-gap-AEMWE.pdf",
+    "plain": "Electrolyzers split water into hydrogen, and the best ones rely on scarce iridium. We made catalysts from abundant nickel, iron and cobalt and ran them for 24 hours at industrial current. Nickel-rich catalysts slowly needed more voltage, while cobalt-rich ones stayed steady but wore down the surrounding polymer.",
+    "why": "Shows how catalyst composition and water feed affect stability, so iridium-free electrolyzers can be designed to last.",
+    "use": "Lower-cost green hydrogen for steelmaking, fertilizer and energy storage."
    },
    {
     "year": 2026,
@@ -497,7 +500,10 @@
     "toc": "img/toc/round-robin.jpg",
     "cites": 6,
     "tocCredit": "Figure: Kreider, Rojas Mendoza et al., Front. Energy Res. 2026 (CC BY 4.0)",
-    "pdf": "files/papers/Kreider-RojasMendoza-2026-FrontEnergyRes-round-robin-AEMWE.pdf"
+    "pdf": "files/papers/Kreider-RojasMendoza-2026-FrontEnergyRes-round-robin-AEMWE.pdf",
+    "plain": "Five teams from universities, national labs and industry built the same electrolyzer from commercial parts and tested it the same way. Results matched closely in a mild alkaline solution, but in pure water the voltage differed by up to 476 mV between labs. We traced the gaps to electrolyte purity, contamination and temperature control.",
+    "why": "Gives the field a shared baseline, so performance claims from different labs can be compared and trusted.",
+    "use": "Testing standards for electrolyzer developers, and a reference point for investors judging new results."
    },
    {
     "year": 2026,
@@ -516,7 +522,10 @@
     "toc": "img/toc/cobalt.jpg",
     "cites": 7,
     "tocCredit": "Figure 2b: Aleman et al., Adv. Energy Mater. 2025 © Wiley-VCH",
-    "pdf": "files/papers/Aleman-2025-AdvEnergyMater-cobalt-acid-stability.pdf"
+    "pdf": "files/papers/Aleman-2025-AdvEnergyMater-cobalt-acid-stability.pdf",
+    "plain": "Cobalt is cheap but dissolves in acid. We mixed a small amount of cobalt into silver, palladium or gold films and tracked dissolution in real time. The mixed films let cobalt survive a much wider voltage range, with under 1% lost, while keeping catalytic activity.",
+    "why": "Points to ways of using less precious metal in acidic devices without giving up stability.",
+    "use": "More affordable fuel cells and acidic electrolyzers."
    },
    {
     "year": 2026,
@@ -534,7 +543,10 @@
     "toc": "img/toc/pd-orr.jpg",
     "cites": 0,
     "tocCredit": "TOC graphic: Vargas et al., ACS Catal. 2026 © ACS",
-    "pdf": "files/papers/Vargas-2026-ACSCatal-Pd-ORR.pdf"
+    "pdf": "files/papers/Vargas-2026-ACSCatal-Pd-ORR.pdf",
+    "plain": "Palladium catalysts make fuel-cell reactions run, but they slowly dissolve. We tested how different acids affect this, watching the surface with several X-ray and microscopy methods at once. The acid's makeup strongly changed how fast palladium dissolved, and stability tracked closely with performance.",
+    "why": "Shows that choosing the right electrolyte can make catalysts both last longer and work better.",
+    "use": "Electrolyte and catalyst design for longer-lasting fuel cells."
    },
    {
     "year": 2025,
@@ -553,7 +565,10 @@
     "toc": "img/toc/iron-eor.jpg",
     "cites": 25,
     "tocCredit": "Figure 1: Crago et al., J. Am. Chem. Soc. 2025 © ACS",
-    "pdf": "files/papers/Crago-2025-JACS-iron-impurities-Ni-ethanol-oxidation.pdf"
+    "pdf": "files/papers/Crago-2025-JACS-iron-impurities-Ni-ethanol-oxidation.pdf",
+    "plain": "Nickel catalysts can turn ethanol into useful products instead of making oxygen, which takes less energy. We found that trace iron from impurities barely affects this, while adding iron on purpose cuts the current in half. We also directly measured when unwanted oxygen production starts.",
+    "why": "Clarifies how small impurities change catalyst behavior, which helps labs interpret results and design better catalysts.",
+    "use": "Electrolyzers that make hydrogen alongside valuable chemicals."
    },
    {
     "year": 2025,
@@ -572,7 +587,10 @@
     "toc": "img/toc/ionomer.jpg",
     "cites": 27,
     "tocCredit": "Figure 1: Rios Amador et al., Energy Environ. Sci. 2025 © RSC",
-    "pdf": "files/papers/RiosAmador-2025-EES-ionomer-degradation.pdf"
+    "pdf": "files/papers/RiosAmador-2025-EES-ionomer-degradation.pdf",
+    "plain": "Low-cost electrolyzers could run on impure water like seawater, but a key polymer inside them breaks down. We identified two ways it degrades: attack by reactive radicals and chlorination from salt. Adding a radical-scavenging molecule largely prevented the first.",
+    "why": "Explains why electrolyzers fail on impure water and offers a route to protect them.",
+    "use": "Hydrogen production from seawater or other low-purity water sources."
    },
    {
     "year": 2026,
@@ -590,7 +608,10 @@
     "toc": "img/toc/hafnia.jpg",
     "cites": 0,
     "tocCredit": "Figure 1: Kwak et al., ChemRxiv 2026 (CC BY-NC-ND 4.0)",
-    "pdf": "files/papers/Kwak-2026-ChemRxiv-hafnia-organic-interlayers.pdf"
+    "pdf": "files/papers/Kwak-2026-ChemRxiv-hafnia-organic-interlayers.pdf",
+    "plain": "In pure-water electrolyzers, the catalyst slowly damages the polymer next to it. We coated the catalyst with an ultrathin hybrid hafnia layer that lets ions through but keeps the polymer away. The coating slowed degradation and reduced cobalt loss, with only a small voltage penalty.",
+    "why": "Offers a new tool to make iridium-free electrolyzers durable enough for commercial use.",
+    "use": "Longer-lasting, lower-cost hydrogen electrolyzers."
    },
    {
     "year": "",
@@ -605,7 +626,10 @@
     "areas": [
      "fundamentals"
     ],
-    "toc": ""
+    "toc": "",
+    "plain": "This study looks at the boundary between a catalyst and the polymer coating around it, and how tuning that boundary changes the oxygen reaction that powers fuel cells in acid.",
+    "why": "The catalyst–polymer interface is a lever for improving performance without changing the catalyst itself.",
+    "use": "Better fuel-cell electrodes."
    },
    {
     "year": 2026,
@@ -624,7 +648,10 @@
     "toc": "img/toc/ir-operando.jpg",
     "cites": 3,
     "tocCredit": "Figure: Hannagan et al., Energy Environ. Sci. 2026 © RSC",
-    "pdf": "files/papers/Hannagan-2026-EES-Ir-operando-XAS.pdf"
+    "pdf": "files/papers/Hannagan-2026-EES-Ir-operando-XAS.pdf",
+    "plain": "We built an electrolyzer that works inside a synchrotron X-ray beam while running at industrial current. This let us watch the iridium catalyst change in real time, including new behavior when the device is switched on and off.",
+    "why": "Real devices run on and off with renewable power; this shows how that affects the catalyst and how to test for it.",
+    "use": "Faster, more realistic durability tests for commercial electrolyzers."
    },
    {
     "year": 2026,
@@ -643,7 +670,10 @@
     "toc": "img/toc/nioh-xas.jpg",
     "cites": 0,
     "tocCredit": "TOC graphic: Siboonruang et al., J. Am. Chem. Soc. 2026 © ACS",
-    "pdf": "files/papers/Siboonruang-2026-JACS-NiOOH-XAS.pdf"
+    "pdf": "files/papers/Siboonruang-2026-JACS-NiOOH-XAS.pdf",
+    "plain": "Instead of making oxygen, an electrolyzer can turn plant-derived molecules into plastic precursors. We used X-rays to watch a nickel catalyst during this reaction and found its mechanism changes with voltage, reactant and catalyst thickness.",
+    "why": "Understanding the mechanism guides better catalysts for making valuable chemicals with less energy.",
+    "use": "Producing hydrogen and renewable plastic building blocks at the same time."
    }
   ],
   "episodes": [],
