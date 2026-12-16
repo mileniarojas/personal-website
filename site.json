@@ -1,5 +1,5 @@
 {
- "savedAt": 1797383779738,
+ "savedAt": 1797384063317,
  "layout": {
   "nav": {
    "life": [
@@ -492,8 +492,9 @@
      "testing",
      "devices"
     ],
-    "toc": "",
-    "cites": 6
+    "toc": "img/toc/round-robin.jpg",
+    "cites": 6,
+    "tocCredit": "Figure: Kreider, Rojas Mendoza et al., Front. Energy Res. 2026 (CC BY 4.0)"
    },
    {
     "year": 2026,
@@ -2114,7 +2115,7 @@
    "publications": {
     "eyebrow": "Publications",
     "title": "Publication <em>list</em>",
-    "intro": "Papers on electrocatalysis, water electrolysis and clean chemistry, from published work to manuscripts in progress. My name is in bold. Filter by research area below.",
+    "intro": "Papers on electrocatalysis, water electrolysis and clean chemistry. My name is in bold. Filter by research area below.",
     "ctaTitle": "Let's build something meaningful.",
     "ctaText": "Whether it's research, partnership, mentorship or a new idea, I'm always glad to connect with people working toward a cleaner future."
    },
