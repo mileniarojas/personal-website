@@ -1,5 +1,5 @@
 {
- "savedAt": 1797450688088,
+ "savedAt": 1797451124499,
  "layout": {
   "nav": {
    "life": [
@@ -2065,6 +2065,60 @@
     "link": "https://shpe.org/",
     "stage": "college",
     "note": "Community, conventions and internships"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "TheDream.US Opportunity Scholarship",
+    "audience": "No citizenship required, Low-income, First-gen",
+    "text": "For undocumented students in states where they face barriers to in-state tuition or admission.",
+    "link": "https://www.thedream.us/",
+    "stage": "hs",
+    "note": "For students in “locked-out” states"
+   },
+   {
+    "kind": "Scholarships",
+    "title": "Esperanza Education Fund",
+    "audience": "No citizenship required, Low-income",
+    "text": "Scholarships for immigrant students in the D.C., Maryland and Virginia area, regardless of immigration status.",
+    "link": "https://www.esperanzafund.org/",
+    "stage": "hs",
+    "note": "Immigrant students in DC, MD and VA"
+   },
+   {
+    "kind": "Guides & support",
+    "title": "Pre-Health Dreamers",
+    "audience": "No citizenship required",
+    "text": "Guidance and community for undocumented students pursuing health and science careers and graduate school.",
+    "link": "https://www.phdreamers.org/",
+    "stage": "grad",
+    "note": "Undocumented students headed to health and science careers"
+   },
+   {
+    "kind": "Guides & support",
+    "title": "My (Un)documented Life",
+    "audience": "No citizenship required",
+    "text": "Scholarship lists and guides for undocumented students.",
+    "link": "https://mydocumentedlife.org/",
+    "stage": "any",
+    "note": "Scholarship lists and guides"
+   },
+   {
+    "kind": "Guides & support",
+    "title": "United We Dream",
+    "audience": "No citizenship required",
+    "text": "The largest immigrant youth-led network, with guides on DACA, education and rights.",
+    "link": "https://unitedwedream.org/",
+    "stage": "any",
+    "note": "DACA, education and know-your-rights guides"
+   },
+   {
+    "kind": "Guides & support",
+    "title": "Informed Immigrant",
+    "audience": "No citizenship required",
+    "text": "Up-to-date guides on immigration policy, DACA and finding legal help.",
+    "link": "https://www.informedimmigrant.com/",
+    "stage": "any",
+    "note": "Policy updates and finding legal help"
    }
   ],
   "podcastSpotify": "https://open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE",
@@ -2289,8 +2343,8 @@
    },
    {
     "key": "any",
-    "label": "Any stage",
-    "ask": "Guides & support",
+    "label": "Guides & support",
+    "ask": "Any stage",
     "path": "",
     "helped": []
    }
@@ -2437,7 +2491,6 @@
     "mineTitle": "Scholarships & fellowships I’ve received",
     "moreTitle": "More opportunities",
     "giveTitle": "Resources I’ve built",
-    "tagNote": "Tags show who each program is for: <b>First-gen</b>, <b>Low-income</b>, or <b>No citizenship required</b> (open to students without U.S. citizenship or permanent residency; DACA rules vary, so check each program).",
     "orgsTitle": "Organizations I support",
     "orgsIntro": "Organizations I’ve worked with that I think are especially valuable. If you’re able to, consider donating."
    },
