@@ -1,5 +1,5 @@
 {
- "savedAt": 1797384063317,
+ "savedAt": 1797384588178,
  "layout": {
   "nav": {
    "life": [
@@ -510,8 +510,10 @@
      "durability",
      "fundamentals"
     ],
-    "toc": "",
-    "cites": 7
+    "toc": "img/toc/cobalt.jpg",
+    "cites": 7,
+    "tocCredit": "Figure 2b: Aleman et al., Adv. Energy Mater. 2025 © Wiley-VCH",
+    "pdf": "files/papers/Aleman-2025-AdvEnergyMater-cobalt-acid-stability.pdf"
    },
    {
     "year": 2026,
@@ -527,8 +529,10 @@
      "operando",
      "beyond"
     ],
-    "toc": "",
-    "cites": 0
+    "toc": "img/toc/pd-orr.jpg",
+    "cites": 0,
+    "tocCredit": "TOC graphic: Vargas et al., ACS Catal. 2026 © ACS",
+    "pdf": "files/papers/Vargas-2026-ACSCatal-Pd-ORR.pdf"
    },
    {
     "year": 2025,
@@ -561,8 +565,10 @@
      "durability",
      "devices"
     ],
-    "toc": "",
-    "cites": 27
+    "toc": "img/toc/ionomer.jpg",
+    "cites": 27,
+    "tocCredit": "Figure 1: Rios Amador et al., Energy Environ. Sci. 2025 © RSC",
+    "pdf": "files/papers/RiosAmador-2025-EES-ionomer-degradation.pdf"
    },
    {
     "year": 2026,
@@ -610,8 +616,10 @@
      "operando",
      "devices"
     ],
-    "toc": "",
-    "cites": 3
+    "toc": "img/toc/ir-operando.jpg",
+    "cites": 3,
+    "tocCredit": "Figure: Hannagan et al., Energy Environ. Sci. 2026 © RSC",
+    "pdf": "files/papers/Hannagan-2026-EES-Ir-operando-XAS.pdf"
    },
    {
     "year": 2026,
@@ -627,8 +635,10 @@
      "fundamentals",
      "beyond"
     ],
-    "toc": "",
-    "cites": 0
+    "toc": "img/toc/nioh-xas.jpg",
+    "cites": 0,
+    "tocCredit": "TOC graphic: Siboonruang et al., J. Am. Chem. Soc. 2026 © ACS",
+    "pdf": "files/papers/Siboonruang-2026-JACS-NiOOH-XAS.pdf"
    }
   ],
   "episodes": [],
