@@ -1,5 +1,5 @@
 {
- "savedAt": 1797384588178,
+ "savedAt": 1797384961882,
  "layout": {
   "nav": {
    "life": [
@@ -474,8 +474,10 @@
      "fundamentals",
      "devices"
     ],
-    "toc": "",
-    "cites": 4
+    "toc": "img/toc/nifeco.jpg",
+    "cites": 4,
+    "tocCredit": "Figure 1: Rojas Mendoza et al., EES Catal. 2026 (CC BY-NC 4.0)",
+    "pdf": "files/papers/RojasMendoza-2026-EESCatal-NiFeCo-zero-gap-AEMWE.pdf"
    },
    {
     "year": 2026,
@@ -494,7 +496,8 @@
     ],
     "toc": "img/toc/round-robin.jpg",
     "cites": 6,
-    "tocCredit": "Figure: Kreider, Rojas Mendoza et al., Front. Energy Res. 2026 (CC BY 4.0)"
+    "tocCredit": "Figure: Kreider, Rojas Mendoza et al., Front. Energy Res. 2026 (CC BY 4.0)",
+    "pdf": "files/papers/Kreider-RojasMendoza-2026-FrontEnergyRes-round-robin-AEMWE.pdf"
    },
    {
     "year": 2026,
@@ -548,8 +551,10 @@
      "fundamentals",
      "durability"
     ],
-    "toc": "",
-    "cites": 25
+    "toc": "img/toc/iron-eor.jpg",
+    "cites": 25,
+    "tocCredit": "Figure 1: Crago et al., J. Am. Chem. Soc. 2025 © ACS",
+    "pdf": "files/papers/Crago-2025-JACS-iron-impurities-Ni-ethanol-oxidation.pdf"
    },
    {
     "year": 2025,
@@ -583,8 +588,10 @@
     "areas": [
      "durability"
     ],
-    "toc": "",
-    "cites": 0
+    "toc": "img/toc/hafnia.jpg",
+    "cites": 0,
+    "tocCredit": "Figure 1: Kwak et al., ChemRxiv 2026 (CC BY-NC-ND 4.0)",
+    "pdf": "files/papers/Kwak-2026-ChemRxiv-hafnia-organic-interlayers.pdf"
    },
    {
     "year": "",
