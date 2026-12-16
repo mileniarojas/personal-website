@@ -1,5 +1,5 @@
 {
- "savedAt": 1797449410249,
+ "savedAt": 1797449912201,
  "layout": {
   "nav": {
    "life": [
@@ -1877,35 +1877,45 @@
     "title": "Immigrants Rising: List of Scholarships & Fellowships",
     "audience": "Undocumented",
     "text": "A curated, filterable list of scholarships and fellowships that don't require proof of U.S. citizenship or permanent residency, with eligibility notes for DACA, TPS and in-state tuition.",
-    "link": "https://immigrantsrising.org/resource/list-of-scholarships-and-fellowships/"
+    "link": "https://immigrantsrising.org/resource/list-of-scholarships-and-fellowships/",
+    "stage": "any",
+    "note": "Scholarships with no citizenship requirement"
    },
    {
     "kind": "Scholarships",
     "title": "TheDream.US National Scholarship",
     "audience": "Undocumented, Low-income, First-gen",
     "text": "Scholarships for first-generation immigrant students, with or without DACA or TPS, to attend partner colleges. The 2027–28 application round runs Nov 1, 2026 to Feb 28, 2027. Check their page for current eligibility.",
-    "link": "https://www.thedream.us/scholarships/national-scholarship/"
+    "link": "https://www.thedream.us/scholarships/national-scholarship/",
+    "stage": "hs",
+    "note": "College scholarships for immigrant students"
    },
    {
     "kind": "Scholarships",
     "title": "Golden Door Scholars",
     "audience": "Undocumented",
     "text": "Tuition funding, mentorship and career support for DACA recipients and undocumented students.",
-    "link": "https://goldendoorscholars.org/"
+    "link": "https://goldendoorscholars.org/",
+    "stage": "hs",
+    "note": "Tuition and mentoring for DACA/undocumented students"
    },
    {
     "kind": "Scholarships",
     "title": "MALDEF Scholarship Resource Guide",
     "audience": "Undocumented, Low-income",
     "text": "A free guide for students, parents and educators listing scholarships, including options for immigrant and undocumented students.",
-    "link": "https://www.maldef.org/"
+    "link": "https://www.maldef.org/",
+    "stage": "any",
+    "note": "Free scholarship guide"
    },
    {
     "kind": "College access",
     "title": "QuestBridge National College Match",
     "audience": "Low-income, First-gen",
     "text": "Full four-year scholarships at 55 partner colleges for high-achieving students from low-income backgrounds. Applications are typically due in late September. Students at U.S. high schools can apply, but each partner college sets its own policy for undocumented students, so check before you rank.",
-    "link": "https://www.questbridge.org/apply-to-college/programs/national-college-match"
+    "link": "https://www.questbridge.org/apply-to-college/programs/national-college-match",
+    "stage": "hs",
+    "note": "Full scholarships at 55 colleges"
    },
    {
     "kind": "College access",
@@ -1913,42 +1923,54 @@
     "audience": "First-gen, Low-income",
     "text": "Full-tuition leadership scholarships through partner colleges, nominated through your high school or community organization.",
     "link": "https://www.possefoundation.org/",
-    "mine": "yes"
+    "mine": "yes",
+    "stage": "hs",
+    "note": "Full-tuition leadership scholarships"
    },
    {
     "kind": "College access",
     "title": "Pathways to Dreams",
     "audience": "Undocumented",
     "text": "The summer mentorship program I founded at Stanford, pairing undocumented high school seniors with Stanford graduate students for college applications.",
-    "link": ""
+    "link": "",
+    "stage": "hs",
+    "note": "My mentorship program for undocumented seniors"
    },
    {
     "kind": "Fellowships",
     "title": "Knight-Hennessy Scholars",
     "audience": "Undocumented",
     "text": "Fully funded graduate study at Stanford. Applicants with DACA, or without formal citizenship or documentation, can apply.",
-    "link": "https://knight-hennessy.stanford.edu/"
+    "link": "https://knight-hennessy.stanford.edu/",
+    "stage": "grad",
+    "note": "Fully funded grad study at Stanford, DACA eligible"
    },
    {
     "kind": "Fellowships",
     "title": "Paul & Daisy Soros Fellowships for New Americans",
     "audience": "Immigrants",
     "text": "Merit-based graduate funding for immigrants and children of immigrants.",
-    "link": "https://www.pdsoros.org/"
+    "link": "https://www.pdsoros.org/",
+    "stage": "grad",
+    "note": "Grad funding for immigrants"
    },
    {
     "kind": "Guides & support",
     "title": "Immigrants Rising resource library",
     "audience": "Undocumented",
     "text": "Guides on legal terms, in-state tuition and financial aid policies, and mental health support for undocumented students.",
-    "link": "https://immigrantsrising.org/resources/"
+    "link": "https://immigrantsrising.org/resources/",
+    "stage": "any",
+    "note": "Guides on aid, tuition and wellbeing"
    },
    {
     "kind": "Scholarships",
     "title": "Hispanic Scholarship Fund",
     "audience": "First-gen, Low-income, Undocumented",
     "text": "Scholarships and support services for students of Hispanic heritage. DACA recipients can apply. Check current eligibility.",
-    "link": "https://www.hsf.net/"
+    "link": "https://www.hsf.net/",
+    "stage": "college",
+    "note": "Scholarships for Hispanic students, DACA eligible"
    },
    {
     "kind": "Scholarships",
@@ -1956,7 +1978,9 @@
     "audience": "First-gen, Low-income",
     "text": "Scholarships for Hispanic students in STEM from the Society of Hispanic Professional Engineers.",
     "link": "https://shpe.org/",
-    "mine": "yes"
+    "mine": "yes",
+    "stage": "college",
+    "note": "Scholarships for Hispanic STEM students"
    },
    {
     "kind": "Scholarships",
@@ -1964,35 +1988,45 @@
     "audience": "Undocumented",
     "text": "Scholarships for undocumented students and DACA recipients in Virginia.",
     "link": "https://dream-project.org/scholarship/",
-    "mine": "yes"
+    "mine": "yes",
+    "stage": "hs",
+    "note": "Scholarships for undocumented students in Virginia"
    },
    {
     "kind": "Scholarships",
     "title": "Ascend Educational Fund",
     "audience": "Undocumented, Immigrants",
     "text": "Scholarships for immigrant students in New York, regardless of immigration status.",
-    "link": "https://ascendfundny.org/"
+    "link": "https://ascendfundny.org/",
+    "stage": "hs",
+    "note": "Scholarships for immigrant students in New York"
    },
    {
     "kind": "Scholarships",
     "title": "The Gates Scholarship",
     "audience": "Low-income, First-gen",
     "text": "Full cost-of-attendance scholarships for high-achieving, Pell-eligible high school seniors from minority backgrounds. Requires U.S. citizenship, national or permanent resident status.",
-    "link": "https://www.thegatesscholarship.org/"
+    "link": "https://www.thegatesscholarship.org/",
+    "stage": "hs",
+    "note": "Full scholarships; citizens and permanent residents"
    },
    {
     "kind": "Scholarships",
     "title": "Jack Kent Cooke College Scholarship",
     "audience": "Low-income, First-gen",
     "text": "Large last-dollar scholarships plus advising for high-achieving high school seniors with financial need.",
-    "link": "https://www.jkcf.org/"
+    "link": "https://www.jkcf.org/",
+    "stage": "hs",
+    "note": "Large scholarships for students with need"
    },
    {
     "kind": "Scholarships",
     "title": "Dell Scholars",
     "audience": "Low-income, First-gen",
     "text": "A scholarship plus a laptop, textbook credits and ongoing support for Pell-eligible students in college-readiness programs.",
-    "link": "https://www.dellscholars.org/"
+    "link": "https://www.dellscholars.org/",
+    "stage": "hs",
+    "note": "Scholarship, laptop and support"
    },
    {
     "kind": "Fellowships",
@@ -2000,14 +2034,37 @@
     "audience": "First-gen, Low-income",
     "text": "Funded master’s and Ph.D. study in engineering and science, with paid summer internships at partner employers.",
     "link": "https://www.gemfellowship.org/",
-    "mine": "yes"
+    "mine": "yes",
+    "stage": "grad",
+    "note": "Funded engineering grad school + internships"
    },
    {
     "kind": "College access",
     "title": "McNair Scholars Program",
     "audience": "First-gen, Low-income",
     "text": "A federal program on many campuses that prepares first-generation and low-income undergraduates for Ph.D. programs through research and mentoring. Requires U.S. citizenship or permanent residency.",
-    "link": ""
+    "link": "",
+    "stage": "college",
+    "note": "Prepares first-gen students for Ph.D.s; citizens and permanent residents"
+   },
+   {
+    "kind": "Research",
+    "title": "NSF REU summer research",
+    "audience": "First-gen, Low-income",
+    "text": "Paid summer research programs for undergraduates at universities across the U.S. Eligibility varies by site.",
+    "link": "https://www.nsf.gov/crssprgm/reu/",
+    "stage": "college",
+    "note": "Paid summer research; eligibility varies by site",
+    "mine": "yes"
+   },
+   {
+    "kind": "Community",
+    "title": "SHPE chapters",
+    "audience": "First-gen",
+    "text": "Society of Hispanic Professional Engineers chapters on campus.",
+    "link": "https://shpe.org/",
+    "stage": "college",
+    "note": "Community, conventions and internships"
    }
   ],
   "podcastSpotify": "https://open.spotify.com/show/5zJWIeiaqXqe5r1tQQzyUE",
@@ -2187,6 +2244,62 @@
     "title": "More voices in STEM and clean energy",
     "text": "The people building the clean energy transition should reflect the communities it serves. That means opening doors into research, engineering and industry."
    }
+  ],
+  "roadmap": [
+   {
+    "key": "hs",
+    "label": "High school",
+    "ask": "Applying to college",
+    "path": "First-gen, low-income DACA student applying to college",
+    "helped": [
+     "Posse Foundation Scholarship",
+     "DREAM Scholarship",
+     "Darla Ellis Memorial Scholarship",
+     "Apple Federal Credit Union Scholarship"
+    ]
+   },
+   {
+    "key": "college",
+    "label": "College",
+    "ask": "In college",
+    "path": "B.S. Chemical Engineering, University of Rochester · 2018–2022",
+    "helped": [
+     "SHPE Leadership Scholarship",
+     "SHPE Academic Scholarship",
+     "Tripods NSF REU",
+     "Resnick Sustainability Institute Award",
+     "Greene Center Summer Internship Funding Award",
+     "Forte Foundation Award",
+     "Posse Summer Leadership Award"
+    ]
+   },
+   {
+    "key": "grad",
+    "label": "Grad school",
+    "ask": "Applying to or in grad school",
+    "path": "Ph.D. Chemical Engineering, Stanford · 2022–present",
+    "helped": [
+     "GEM Consortium Fellowship",
+     "EDGE Fellowship",
+     "Stanford Graduate Fellowship",
+     "RAISE Fellowship",
+     "Emerson Consequential Scholars Program",
+     "OpenMinds Next Gen Leaders Program"
+    ]
+   },
+   {
+    "key": "any",
+    "label": "Any stage",
+    "ask": "Guides & support",
+    "path": "",
+    "helped": []
+   }
+  ],
+  "giveBack": [
+   "Founded Pathways to Dreams, mentoring undocumented high school seniors",
+   "Created resource sheets for undocumented students at Stanford",
+   "Vice President, UR DREAMers",
+   "President, SHPE at Rochester"
   ]
  },
  "pages": {
@@ -2298,9 +2411,9 @@
     "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027."
    },
    "impact": {
-    "eyebrow": "Community",
-    "title": "Education equity &amp; <em>access</em>",
-    "intro": "I’m passionate about education equity and access because scholarships, mentors and people who opened doors changed the course of my own education. Talent is everywhere, but opportunity is not, especially for first-generation, low-income and undocumented students. Since 2018, from UR DREAMers and SHPE at Rochester to founding Pathways to Dreams at Stanford, I’ve worked to help students get in, get funded and feel they belong.",
+    "eyebrow": "Community · For students",
+    "title": "Your <em>road map</em>",
+    "intro": "I’m a first-generation, low-income DACA recipient from Bolivia. There weren’t many resources for students like me, so I sought them out from outside organizations, and when they didn’t exist, I made my own. Here’s my path, what helped me at each stage, and resources for wherever you are now.",
     "note": "More access. More voices. A stronger tomorrow.",
     "quote": "Energy solutions are stronger when more people are at the table.",
     "subtitle": "Opening doors to science, engineering and higher education.",
@@ -2310,7 +2423,8 @@
     "resTitle": "Resources",
     "resIntro": "Scholarships, fellowships and programs for first-generation, low-income and undocumented students. Eligibility rules and deadlines change, so always check each program’s own page before you apply.",
     "mineTitle": "Scholarships & fellowships I’ve received",
-    "moreTitle": "More opportunities"
+    "moreTitle": "More opportunities",
+    "giveTitle": "Resources I’ve built"
    },
    "publications": {
     "eyebrow": "Publications",
