@@ -1,5 +1,5 @@
 {
- "savedAt": 1797390652887,
+ "savedAt": 1797390880319,
  "layout": {
   "nav": {
    "life": [
@@ -2002,7 +2002,34 @@
     ]
    }
   ],
-  "openalexAuthor": "A5109766006"
+  "openalexAuthor": "A5109766006",
+  "socials": [
+   {
+    "kind": "cv",
+    "label": "CV",
+    "url": "files/Milenia-Rojas-Mendoza-CV.pdf"
+   },
+   {
+    "kind": "email",
+    "label": "Email",
+    "url": "mailto:mileniarojas@gmail.com"
+   },
+   {
+    "kind": "x",
+    "label": "X",
+    "url": ""
+   },
+   {
+    "kind": "linkedin",
+    "label": "LinkedIn",
+    "url": "https://www.linkedin.com/in/mileniarojas/"
+   },
+   {
+    "kind": "orcid",
+    "label": "ORCID",
+    "url": "https://orcid.org/0000-0002-5532-5991"
+   }
+  ]
  },
  "pages": {
   "home": {
