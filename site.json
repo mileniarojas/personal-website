@@ -1,5 +1,5 @@
 {
- "savedAt": 1797455945996,
+ "savedAt": 1797456256800,
  "layout": {
   "nav": {
    "life": [
@@ -2620,6 +2620,15 @@
     "kind": "Investor deck · 71 slides",
     "text": "Mapped the nuclear ecosystem, its bottlenecks and capital constraints to show where smaller venture investors can play a role.",
     "image": "images/deliverables/wealthing.jpg",
+    "file": ""
+   },
+   {
+    "title": "Metal Hydride Hydrogen Storage: Enabling Firm Renewable Hydrogen Anywhere",
+    "client": "H2IVE",
+    "date": "Jun 2024",
+    "kind": "Investor pitch · 32 slides",
+    "text": "Made the case for solid-state metal hydride hydrogen storage, from the storage gap in green hydrogen and expert interviews to first markets in data-center backup power and green ammonia, plus the business model.",
+    "image": "images/deliverables/h2ive.jpg",
     "file": ""
    }
   ]
