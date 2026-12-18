@@ -1,5 +1,5 @@
 {
- "savedAt": 1797460938426,
+ "savedAt": 1797626005988,
  "layout": {
   "nav": {
    "life": [
@@ -49,6 +49,10 @@
    "home": [
     {
      "id": "quote",
+     "show": false
+    },
+    {
+     "id": "industry",
      "show": false
     }
    ],
@@ -3110,7 +3114,7 @@
     "note": "Science for a cleaner, fairer tomorrow."
    },
    "experience": {
-    "eyebrow": "Industry",
+    "eyebrow": "Experience",
     "title": "Industry &amp; <em>commercialization</em>",
     "intro": "With a background in chemical engineering, I’ve led multidisciplinary teams, conducted technical due diligence, and developed commercialization strategies for emerging technologies.",
     "timeTitle": "Timeline",
