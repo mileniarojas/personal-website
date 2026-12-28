@@ -1,5 +1,5 @@
 {
- "savedAt": 1798440622912,
+ "savedAt": 1798440956913,
  "layout": {
   "nav": {
    "life": [
@@ -1172,7 +1172,7 @@
     "link": "https://deanofstudents.stanford.edu/lyons/2024-james-w-lyons-award-service-awardees/brith-milenia-rojas-mendoza",
     "amount": "",
     "featured": true,
-    "image": "",
+    "image": "images/news/lyons-award-card.jpg",
     "mark": "Lyons"
    },
    {
@@ -3223,6 +3223,15 @@
     "image": "images/news/rising-stars.jpg",
     "url": "https://www.linkedin.com/posts/mileniarojas_huge-thank-you-to-naomi-boness-phd-and-ugcPost-7315508895790034944-bhtE/",
     "via": "LinkedIn"
+   },
+   {
+    "date": "Jun 2024",
+    "tag": "Award",
+    "source": "Stanford Dean of Students",
+    "title": "Named a 2024 James W. Lyons Award for Service recipient",
+    "image": "images/news/lyons-award.jpg",
+    "url": "https://deanofstudents.stanford.edu/lyons/2024-james-w-lyons-award-service-awardees",
+    "via": "Stanford"
    },
    {
     "date": "Apr 2022",
