@@ -1,5 +1,5 @@
 {
- "savedAt": 1798439179690,
+ "savedAt": 1798440622912,
  "layout": {
   "nav": {
    "life": [
@@ -1131,168 +1131,213 @@
     "org": "",
     "year": "2025 – 2026",
     "kind": "Honor",
-    "link": "https://stvp.stanford.edu/emerson-consequential-scholars-program/"
+    "link": "https://stvp.stanford.edu/emerson-consequential-scholars-program/",
+    "amount": "",
+    "featured": true,
+    "image": "images/news/emerson.jpg"
    },
    {
     "title": "OpenMinds Next Gen Leaders Program",
     "org": "",
     "year": "2025 – 2026",
     "kind": "Honor",
-    "link": "https://www.openminds203x.org/resources"
+    "link": "https://www.openminds203x.org/resources",
+    "amount": ""
    },
    {
     "title": "Hydrogen Rising Stars",
     "org": "",
     "year": "Apr 2025",
     "kind": "Honor",
-    "link": "https://info.greenpowerglobal.com/hydrogen-rising-stars-form-2025/"
+    "link": "https://info.greenpowerglobal.com/hydrogen-rising-stars-form-2025/",
+    "amount": "",
+    "featured": true,
+    "image": "images/news/rising-stars.jpg"
    },
    {
     "title": "Chemical Engineering Service Award",
     "org": "Stanford",
     "year": "May 2025",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": "",
+    "featured": true,
+    "image": "images/news/service-award.jpg"
    },
    {
     "title": "James W. Lyons Award for Service",
     "org": "Stanford Dean of Students",
     "year": "Jun 2024",
     "kind": "Honor",
-    "link": "https://deanofstudents.stanford.edu/lyons/2024-james-w-lyons-award-service-awardees/brith-milenia-rojas-mendoza"
+    "link": "https://deanofstudents.stanford.edu/lyons/2024-james-w-lyons-award-service-awardees/brith-milenia-rojas-mendoza",
+    "amount": "",
+    "featured": true,
+    "image": "",
+    "mark": "Lyons"
    },
    {
     "title": "Stanford Alumni Community Impact Award",
     "org": "",
     "year": "May 2024",
     "kind": "Honor",
-    "link": "https://alumni.stanford.edu/students/grad/graduate-awards/"
+    "link": "https://alumni.stanford.edu/students/grad/graduate-awards/",
+    "amount": ""
    },
    {
     "title": "Dean's List",
     "org": "University of Rochester",
     "year": "2018 – 2022",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "Forte Foundation Award",
     "org": "",
     "year": "Nov 2021",
     "kind": "Honor",
-    "link": "https://www.fortefoundation.org/"
+    "link": "https://www.fortefoundation.org/",
+    "amount": ""
    },
    {
     "title": "Engineering Science Poster Symposium, Honorable Mention",
     "org": "",
     "year": "Oct 2021",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "Resnick Sustainability Institute Award",
     "org": "Caltech",
     "year": "Jun 2021",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "Greene Center Summer Internship Funding Award",
     "org": "",
     "year": "Jun 2021",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "FWD.us Special Projects Intern",
     "org": "",
     "year": "Jan 2021",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "Tripods NSF REU",
     "org": "",
     "year": "Jul 2020",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "Posse Summer Leadership Award",
     "org": "",
     "year": "Jun 2020",
     "kind": "Honor",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "RAISE Fellowship",
     "org": "",
     "year": "2024 – Present",
     "kind": "Fellowship",
-    "link": "https://vpge.stanford.edu/fellowships-funding/RAISE"
+    "link": "https://vpge.stanford.edu/fellowships-funding/RAISE",
+    "amount": ""
    },
    {
     "title": "Stanford Graduate Fellowship",
     "org": "",
     "year": "2022 – Present",
     "kind": "Fellowship",
-    "link": "https://vpge.stanford.edu/fellowships-funding/sgf"
+    "link": "https://vpge.stanford.edu/fellowships-funding/sgf",
+    "amount": "",
+    "featured": true,
+    "image": "",
+    "mark": "SGF"
    },
    {
     "title": "GEM Consortium Fellowship",
     "org": "",
     "year": "2022 – Present",
     "kind": "Fellowship",
-    "link": "https://www.gemfellowship.org/gem-fellowship-program/"
+    "link": "https://www.gemfellowship.org/gem-fellowship-program/",
+    "amount": "",
+    "featured": true,
+    "image": "",
+    "mark": "GEM"
    },
    {
     "title": "EDGE Fellowship",
     "org": "",
     "year": "2022 – Present",
     "kind": "Fellowship",
-    "link": "https://vpge.stanford.edu/fellowships-funding/EDGE"
+    "link": "https://vpge.stanford.edu/fellowships-funding/EDGE",
+    "amount": "",
+    "featured": true,
+    "image": "",
+    "mark": "EDGE"
    },
    {
     "title": "Posse Foundation Scholarship",
     "org": "Full-tuition leadership and merit scholarship",
     "year": "2018 – 2022",
     "kind": "Fellowship",
-    "link": "https://www.possefoundation.org/about-posse"
+    "link": "https://www.possefoundation.org/about-posse",
+    "amount": "",
+    "featured": true,
+    "image": "",
+    "mark": "Posse"
    },
    {
     "title": "DREAM Scholarship",
     "org": "",
     "year": "2018 – 2022",
     "kind": "Fellowship",
-    "link": "https://dream-project.org/scholarship/"
+    "link": "https://dream-project.org/scholarship/",
+    "amount": ""
    },
    {
     "title": "Darla Ellis Memorial Scholarship",
     "org": "",
     "year": "2018 – 2022",
     "kind": "Fellowship",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "SHPE Leadership Scholarship",
     "org": "Society of Hispanic Professional Engineers",
     "year": "Jan 2020",
     "kind": "Fellowship",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "SHPE Academic Scholarship",
     "org": "Society of Hispanic Professional Engineers",
     "year": "Jan 2020",
     "kind": "Fellowship",
-    "link": ""
+    "link": "",
+    "amount": ""
    },
    {
     "title": "Apple Federal Credit Union Scholarship",
     "org": "",
     "year": "Jan 2019",
     "kind": "Fellowship",
-    "link": "https://www.applefcu.org/community/applescholarships"
+    "link": "https://www.applefcu.org/community/applescholarships",
+    "amount": ""
    }
   ],
   "experience": [
@@ -3040,7 +3085,155 @@
     "toolsLabel": "Roles"
    }
   ],
-  "expStats": []
+  "expStats": [],
+  "news": [
+   {
+    "date": "Nov 2026",
+    "tag": "Event",
+    "source": "Stanford American Nuclear Society",
+    "title": "Stanford’s new American Nuclear Society chapter launches with 12 companies, 19 speakers and more than 100 students",
+    "image": "images/news/stanford-ans.jpg",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7523190853150965760/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Oct 2026",
+    "tag": "Talk",
+    "source": "Stanford Climate Week",
+    "title": "Presenting “The Nuclear Capital Gap: Beyond the Reactor” at Stanford Climate Week",
+    "image": "images/news/climate-week.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_nuclearenergy-climatetech-venturecapital-share-7515535095525584896-lMw6/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Sep 2026",
+    "tag": "Talk",
+    "source": "Wealthing VC Club",
+    "title": "Webinar: Investing in Nuclear, mapping the next generation of opportunities",
+    "image": "images/news/wealthing-webinar.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_nuclearenergy-nuclearinvestment-advancednuclear-share-7500969796923154432-XD8K/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Jul 2026",
+    "tag": "Event",
+    "source": "Fusion Industry Association",
+    "title": "At the 2026 Global Fusion Industry Report launch in New York City",
+    "image": "",
+    "url": "https://www.linkedin.com/posts/mileniarojas_2026-global-fusion-industry-report-ugcPost-7482993070276329472-awmb/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Jun 2026",
+    "tag": "Award",
+    "source": "Stanford Chemical Engineering",
+    "title": "Honored with the Stanford Chemical Engineering Service Award",
+    "image": "images/news/service-award.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_im-honored-to-share-that-i-received-the-ugcPost-7472390430651883520-Rrs6/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Jun 2026",
+    "tag": "Publication",
+    "source": "Frontiers in Energy Research",
+    "title": "Co-first-author paper: insights from five-lab round-robin testing of AEM water electrolyzers",
+    "image": "img/toc/round-robin.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_frontiers-anion-exchange-membrane-water-share-7472385027385892865-d9_a/",
+    "via": "LinkedIn",
+    "fit": "contain"
+   },
+   {
+    "date": "May 2026",
+    "tag": "Publication",
+    "source": "EES Catalysis",
+    "title": "First first-author paper, selected for EES Catalysis Recent HOT Articles 2026",
+    "image": "img/toc/nifeco.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_nifeco-based-catalysts-in-high-current-zero-gap-share-7462607733339525120-CKuz/",
+    "via": "LinkedIn",
+    "fit": "contain"
+   },
+   {
+    "date": "Apr 2026",
+    "tag": "Event",
+    "source": "OpenMinds",
+    "title": "OpenMinds NextGen Summit 2026 and #OM26 at Stanford Energy",
+    "image": "images/news/nextgen-summit.jpg",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450223097460318208/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Apr 2026",
+    "tag": "Event",
+    "source": "OpenMinds",
+    "title": "Featured on the NextGen Summit 2026 flyer, bringing all three NextGen cohorts to Stanford",
+    "image": "images/news/nextgen-flyer.jpg",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7448395056241119232/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Oct 2025",
+    "tag": "Feature",
+    "source": "OpenMinds",
+    "title": "OpenMinds spotlights my talk on U.S. nuclear deployment with Microsoft at the Telluride Impact Summit",
+    "image": "images/news/telluride-talk.jpg",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7383995924567670784/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Oct 2025",
+    "tag": "Talk",
+    "source": "OpenMinds Impact Summit",
+    "title": "Representing my team on the bottlenecks to U.S. nuclear deployment",
+    "image": "images/news/impact-summit-team.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_openminds-energytransition-nuclearenergy-ugcPost-7381758166507831296-CfQk/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Oct 2025",
+    "tag": "Feature",
+    "source": "OpenMinds",
+    "title": "NextGen leaders present six projects at the OpenMinds Impact Summit",
+    "image": "images/news/nextgen-cohort.jpg",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7381758331725570048/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Oct 2025",
+    "tag": "Event",
+    "source": "OpenMinds",
+    "title": "Another OpenMinds Impact Summit in the books",
+    "image": "images/news/impact-summit.jpg",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7381758353305350146/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Jul 2025",
+    "tag": "Award",
+    "source": "Stanford Technology Ventures Program",
+    "title": "Welcomed into STVP’s Emerson Consequential Scholars PhD cohort",
+    "image": "images/news/emerson.jpg",
+    "url": "https://www.linkedin.com/feed/update/urn:li:activity:7350972206102822912/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Apr 2025",
+    "tag": "Award",
+    "source": "Hydrogen Rising Stars",
+    "title": "Sponsored by Chevron to attend the World Hydrogen North America Summit",
+    "image": "images/news/rising-stars.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_huge-thank-you-to-naomi-boness-phd-and-ugcPost-7315508895790034944-bhtE/",
+    "via": "LinkedIn"
+   },
+   {
+    "date": "Apr 2022",
+    "tag": "Award",
+    "source": "Stanford University",
+    "title": "Starting a Ph.D. at Stanford with the GEM, Stanford Graduate and EDGE fellowships",
+    "image": "images/news/stanford-phd.jpg",
+    "url": "https://www.linkedin.com/posts/mileniarojas_i-am-thrilled-to-announce-that-i-will-be-share-6920820669819539456-CFOh/",
+    "via": "LinkedIn"
+   }
+  ]
  },
  "pages": {
   "home": {
@@ -3308,7 +3501,8 @@
    "awards": {
     "eyebrow": "Awards & news",
     "title": "Recognition and <em>in the news</em>.",
-    "intro": "Honors, fellowships and scholarships from Stanford and beyond, plus profiles and features about my work."
+    "intro": "Honors, fellowships and scholarships from Stanford and beyond, plus profiles and features about my work.",
+    "newsTitle": "In the news"
    },
    "podcast": {
     "eyebrow": "Podcast",
