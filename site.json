@@ -1,5 +1,5 @@
 {
- "savedAt": 1798441062952,
+ "savedAt": 1798501825009,
  "layout": {
   "nav": {
    "life": [
@@ -502,7 +502,7 @@
      "devices"
     ],
     "toc": "img/toc/round-robin.jpg",
-    "cites": 7,
+    "cites": 8,
     "tocCredit": "Figure: Kreider, Rojas Mendoza et al., Front. Energy Res. 2026 (CC BY 4.0)",
     "pdf": "files/papers/Kreider-RojasMendoza-2026-FrontEnergyRes-round-robin-AEMWE.pdf",
     "plain": "Five teams from universities, national labs and industry built the same electrolyzer from commercial parts and tested it the same way. Results matched closely in a mild alkaline solution, but in pure water the voltage differed by up to 476 mV between labs. We traced the gaps to electrolyte purity, contamination and temperature control.",
@@ -567,7 +567,7 @@
      "durability"
     ],
     "toc": "img/toc/iron-eor.jpg",
-    "cites": 25,
+    "cites": 26,
     "tocCredit": "Figure 1: Crago et al., J. Am. Chem. Soc. 2025 © ACS",
     "pdf": "files/papers/Crago-2025-JACS-iron-impurities-Ni-ethanol-oxidation.pdf",
     "plain": "Nickel catalysts can turn ethanol into useful products instead of making oxygen, which takes less energy. We found that trace iron from impurities barely affects this, while adding iron on purpose cuts the current in half. We also directly measured when unwanted oxygen production starts.",
@@ -589,7 +589,7 @@
      "durability"
     ],
     "toc": "img/toc/ionomer.jpg",
-    "cites": 28,
+    "cites": 29,
     "tocCredit": "Figure 1: Rios Amador et al., Energy Environ. Sci. 2025 © RSC",
     "pdf": "files/papers/RiosAmador-2025-EES-ionomer-degradation.pdf",
     "plain": "Low-cost electrolyzers could run on impure water like seawater, but a key polymer inside them breaks down. We identified two ways it degrades: attack by reactive radicals and chlorination from salt. Adding a radical-scavenging molecule largely prevented the first.",
