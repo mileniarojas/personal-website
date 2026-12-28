@@ -1,5 +1,5 @@
 {
- "savedAt": 1797626005988,
+ "savedAt": 1798436316804,
  "layout": {
   "nav": {
    "life": [
@@ -2938,7 +2938,13 @@
     "text": "Mapped permitting, supply-chain and capital bottlenecks for U.S. light-water and small modular reactors, built capacity projections, and laid out an implementation roadmap for policymakers, investors and operators.",
     "image": "images/deliverables/openminds.jpg",
     "file": "",
-    "case": "openminds"
+    "case": "openminds",
+    "slides": [
+     "images/deliverables/slides/openminds-1.jpg",
+     "images/deliverables/slides/openminds-2.jpg",
+     "images/deliverables/slides/openminds-3.jpg"
+    ],
+    "total": 25
    },
    {
     "title": "Investing in Nuclear: Mapping the Next Generation of Opportunities",
@@ -2948,7 +2954,13 @@
     "text": "Mapped the nuclear ecosystem, its bottlenecks and capital constraints to show where smaller venture investors can play a role.",
     "image": "images/deliverables/wealthing.jpg",
     "file": "",
-    "case": "wealthing"
+    "case": "wealthing",
+    "slides": [
+     "images/deliverables/slides/wealthing-1.jpg",
+     "images/deliverables/slides/wealthing-2.jpg",
+     "images/deliverables/slides/wealthing-3.jpg"
+    ],
+    "total": 71
    },
    {
     "title": "Metal Hydride Hydrogen Storage: Enabling Firm Renewable Hydrogen Anywhere",
@@ -2958,7 +2970,13 @@
     "text": "Made the case for solid-state metal hydride hydrogen storage, from the storage gap in green hydrogen and expert interviews to first markets in data-center backup power and green ammonia, plus the business model.",
     "image": "images/deliverables/h2ive.jpg",
     "file": "",
-    "case": "h2ive"
+    "case": "h2ive",
+    "slides": [
+     "images/deliverables/slides/h2ive-1.jpg",
+     "images/deliverables/slides/h2ive-2.jpg",
+     "images/deliverables/slides/h2ive-3.jpg"
+    ],
+    "total": 32
    },
    {
     "title": "Introduction to Quantum Computing Opportunities at Hess",
@@ -2968,7 +2986,13 @@
     "text": "Assessed what quantum computing can and can't yet do for oil and gas operations and optimization, supported a tech pilot with Quantinuum, and recommended next steps.",
     "image": "images/deliverables/hess.jpg",
     "file": "",
-    "case": "hess"
+    "case": "hess",
+    "slides": [
+     "images/deliverables/slides/hess-1.jpg",
+     "images/deliverables/slides/hess-2.jpg",
+     "images/deliverables/slides/hess-3.jpg"
+    ],
+    "total": 59
    },
    {
     "title": "Techfinder marketing abstracts",
