@@ -1,5 +1,5 @@
 {
- "savedAt": 1798438947076,
+ "savedAt": 1798439179690,
  "layout": {
   "nav": {
    "life": [
@@ -3138,14 +3138,14 @@
     "note": "Science for a cleaner, fairer tomorrow."
    },
    "experience": {
-    "eyebrow": "Experience",
-    "title": "Industry &amp; <em>commercialization</em>",
+    "eyebrow": "",
+    "title": "Experience",
     "intro": "Bridging engineering depth and business execution, I’ve led multidisciplinary teams, conducted technical due diligence, and developed investment and commercialization strategies across clean energy, nuclear, and hydrogen.",
     "timeTitle": "Timeline",
     "sideNote": "I read the data behind the claim, then translate it into market size, risk and the next decision.",
     "capTitle": "How I can help",
     "capIntro": "For VC funds, startups and corporate teams working on hydrogen, nuclear and electrochemical technologies.",
-    "casesTitle": "Experience",
+    "casesTitle": "",
     "casesIntro": "Click any role for details.",
     "ctaTitle": "Need a technical eye on a hard-tech deal?",
     "ctaText": "I'm open to technical diligence and advisory work for funds and early-stage hydrogen and nuclear startups, and to full-time roles starting mid-2027.",
